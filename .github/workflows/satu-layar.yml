@@ -1,0 +1,39 @@
+# Signing: the key is never in the repository. With the repository secret SIGNING_KEY (the JSON
+# tools/android/apk.py writes) every build updates the last one in place; without it each build is
+# signed with a key made for it alone, and the app has to be uninstalled before the next is installed.
+name: Build Satu Layar DS
+on:
+  push:
+    branches: [ main, satu-layar ]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: |
+          sudo apt-get update && sudo apt-get install -y cmake ninja-build python3-pil zip openjdk-17-jdk-headless
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install 'ndk;27.2.12479018' 'build-tools;34.0.0' 'platforms;android-34' > /dev/null
+      - name: Build
+        env:
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+          SSR_ANDROID_ABIS: arm64-v8a
+          SSR_ANDROID_PACKAGE: io.github.davidsanjaya14.satulayar
+          SSR_ANDROID_ICON: ${{ github.workspace }}/tools/satulayar/icon.png
+          SSR_ANDROID_ICON_FILL: '1.0'
+        run: |
+          export ANDROID_SDK="$ANDROID_HOME" JAVA_HOME="$JAVA_HOME_17_X64" PATH="$JAVA_HOME_17_X64/bin:$PATH"
+          export SSR_ANDROID_KEY="$RUNNER_TEMP/signing-key.json"
+          if [ -n "$SIGNING_KEY" ]; then printf '%s' "$SIGNING_KEY" > "$SSR_ANDROID_KEY"; fi
+          tools/android/build_all.sh none
+          cp build-android-dist/pokemon-ds-wide-android.apk Satu-Layar-DS.apk
+          "$ANDROID_HOME/build-tools/34.0.0/aapt2" dump badging Satu-Layar-DS.apk | head -20
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete satu-layar --yes --cleanup-tag || true
+          gh release create satu-layar Satu-Layar-DS.apk --prerelease --latest=false --target "$GITHUB_SHA" \
+            --title "Satu Layar DS (test build)" --notes "Unofficial test build of FullDex for Boundless Black 2 on one screen. No ROM included. Source: this branch, GPL-3.0."

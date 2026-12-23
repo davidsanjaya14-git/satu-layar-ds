@@ -1,0 +1,1518 @@
+# Fulldex launcher: Deutsch. One line each: the English, a tab, the Deutsch. {} stands for a name or number.
+Game Options	Spieloptionen
+A theme of your own.	Ein eigenes Design.
+Apply	Anwenden
+Delete	Löschen
+Close	Schließen
+Show In Folder	Im Ordner zeigen
+Favourites First	Favoriten zuerst
+A To Z	Von A bis Z
+Recently Played	Zuletzt gespielt
+Original	Original
+Your Theme's Name	Name deines Designs
+The Other Player's Code	Code des anderen Spielers
+Tab Name	Name des Tabs
+Part Of A Game's Name	Teil eines Spielnamens
+The Game's Own Name	Eigener Name des Spiels
+Join	Beitreten
+Make Tab	Tab erstellen
+Search	Suchen
+Save	Speichern
+Add To Tab	Zu Tab hinzufügen
+You have no tabs of your own yet. Make one and this game goes in it.	Du hast noch keine eigenen Tabs. Erstelle einen, und dieses Spiel kommt hinein.
+Choose a tab to put this game in, or to take it out.	Wähle einen Tab, um dieses Spiel hinzuzufügen oder zu entfernen.
+New Tab	Neuer Tab
+A tab of your own. Deleting it keeps its games.	Ein eigener Tab. Beim Löschen bleiben seine Spiele erhalten.
+Rename Tab	Tab umbenennen
+Move Left	Nach links
+Move Right	Nach rechts
+Hide Tab	Tab ausblenden
+Delete Tab	Tab löschen
+A built-in tab: it can be moved or hidden, never deleted. + shows a hidden one again.	Ein fester Tab: Er kann verschoben oder ausgeblendet, aber nicht gelöscht werden. + zeigt einen ausgeblendeten wieder an.
+Tabs	Tabs
+Make a new tab, or show one you hid.	Erstelle einen neuen Tab oder zeige einen ausgeblendeten wieder an.
+Show A Hidden Tab	Ausgeblendeten Tab zeigen
+Cancel	Abbrechen
+It goes back where it was.	Er kommt wieder an seinen alten Platz.
+Off	Aus
+On	An
+Party	Team
+Box {}	Box {}
+First Free Place	Erster freier Platz
+Next Box	Nächste Box
+Previous Box	Vorherige Box
+Cancel Swap	Tausch abbrechen
+Swap	Tauschen
+Swap And Evolve	Tauschen und entwickeln
+Move To {}	Verschieben nach {}
+Move And Evolve	Verschieben und entwickeln
+Swap With One In {}	Mit einem aus {} tauschen
+Swap With	Tauschen mit
+Now choose the Pokémon in {}	Wähle jetzt das Pokémon in {}
+Could not swap them. {}	Tausch nicht möglich. {}
+Could not move it. {}	Verschieben nicht möglich. {}
+It could not be written: {}	Konnte nicht gespeichert werden: {}
+Traded! {}	Getauscht! {}
+Sent. The save was backed up first.	Gesendet. Der Spielstand wurde vorher gesichert.
+Done: {}	Fertig: {}
+Done.	Fertig.
+A Trainer	Ein Trainer
+Open A Room	Raum öffnen
+Join A Room	Raum beitreten
+Make An Online Code	Online-Code erstellen
+Enter An Online Code	Online-Code eingeben
+Stop	Stopp
+Close The Room	Raum schließen
+Join {}	{} beitreten
+Stop Looking	Suche beenden
+Accept The Gift	Geschenk annehmen
+Accept The Trade	Tausch annehmen
+Not Yet	Noch nicht
+Take Back My Offer	Mein Angebot zurückziehen
+Leave	Verlassen
+Offer For A Trade	Zum Tausch anbieten
+Send As A Gift	Als Geschenk senden
+Online trades are not set up in this build of Fulldex.	Online-Tausch ist in dieser Fulldex-Version nicht eingerichtet.
+It cannot be sent. {}	Kann nicht gesendet werden. {}
+Game Art	Spielbild
+Your Picture	Eigenes Bild
+Custom	Eigene
+Theme	Design
+Delete {}	{} löschen
+Sign In With Google	Mit Google anmelden
+Sync All Now	Jetzt alle synchronisieren
+Sign Out	Abmelden
+Keep This Device's	Den dieses Geräts behalten
+Keep The Cloud's	Den aus der Cloud behalten
+Sync Now	Jetzt synchronisieren
+Cloud saves are not set up.	Cloud-Spielstände sind nicht eingerichtet.
+Could not reach {}	{} nicht erreichbar
+Synced.	Synchronisiert.
+This build of Fulldex has no Google sign-in built in.	In diese Fulldex-Version ist keine Google-Anmeldung eingebaut.
+Could not reach Google. Check the internet connection and try again.	Google nicht erreichbar. Prüfe die Internetverbindung und versuche es erneut.
+Signed in. Syncing your saves...	Angemeldet. Spielstände werden synchronisiert ...
+Sign-in was turned down on the phone.	Die Anmeldung wurde auf dem Handy abgelehnt.
+The code ran out. Choose Sign In again for a new one.	Der Code ist abgelaufen. Wähle erneut Anmelden für einen neuen.
+Sign-in did not work. Try again.	Anmeldung fehlgeschlagen. Versuche es erneut.
+Sign-in cancelled.	Anmeldung abgebrochen.
+Asking Google for a code...	Code wird bei Google angefragt ...
+Signed out. Your saves stay here, and in your Drive.	Abgemeldet. Deine Spielstände bleiben hier und in deinem Drive.
+Could not save the cloud settings.	Cloud-Einstellungen konnten nicht gespeichert werden.
+Syncing...	Synchronisiere ...
+Not Synced Yet	Noch nicht synchronisiert
+Only Here	Nur hier
+Up To Date	Aktuell
+Sent Up	Hochgeladen
+Brought Down	Heruntergeladen
+No Save Yet	Noch kein Spielstand
+Changed On Both	Auf beiden geändert
+Could Not Reach	Nicht erreichbar
+Enjoying Fulldex?	Gefällt dir Fulldex?
+You've played for over 20 hours. Fulldex is free, made by one dude in his spare time: if it's given you some good hours, consider buying me a beer. Scan the code with your phone. Cheers, James	Du hast über 20 Stunden gespielt. Fulldex ist kostenlos, gemacht von einem Typen in seiner Freizeit: Wenn es dir gute Stunden beschert hat, spendier mir doch ein Bier. Scanne den Code mit deinem Handy. Danke, James
+Done	Fertig
+Buy Me A Beer	Spendier mir ein Bier
+Maybe Later	Vielleicht später
+Quit Fulldex?	Fulldex beenden?
+Are you sure you want to quit?	Möchtest du wirklich beenden?
+Quit	Beenden
+Support Fulldex	Fulldex unterstützen
+Thank you! Which would you like to open in your browser?	Danke! Was möchtest du im Browser öffnen?
+What's new in this update	Neu in diesem Update
+Updates	Updates
+Move Pokémon	Pokémon verschieben
+Cloud Saves	Cloud-Spielstände
+Trade	Tausch
+Settings	Einstellungen
+Theme Editor	Design-Editor
+My Themes	Meine Designs
+Theme Library	Design-Bibliothek
+Launcher	Launcher
+About	Info
+Hidden	Ausgeblendet
+Not Playable	Nicht spielbar
+Needs Decrypting	Muss entschlüsselt werden
+Still Encrypted: Use A Decrypted Copy	Noch verschlüsselt: nimm eine entschlüsselte Kopie
+Ready	Bereit
+No ROMs found yet. Put your ROMs in the roms folder beside Fulldex.	Noch keine ROMs gefunden. Lege deine ROMs in den Ordner roms neben Fulldex.
+Size	Größe
+Found	Gefunden
+None Yet	Noch keine
+Game Code	Spielcode
+Save File	Spielstanddatei
+File	Datei
+Folder	Ordner
+Show In List Again	Wieder in der Liste zeigen
+Hide From List	Aus der Liste ausblenden
+Open Folder	Ordner öffnen
+Not Linked	Nicht verbunden
+Same Wi-Fi	Gleiches WLAN
+Room {}	Raum {}
+Waiting	Wartet
+Looking For Rooms	Suche nach Räumen
+Linked With {}	Verbunden mit {}
+Code {}	Code {}
+Waiting Online	Wartet online
+Game	Spiel
+Link	Verbindung
+Egg	Ei
+Lv {}	Lv. {}
+Sending	Sende
+Offered	Angeboten
+Nothing yet	Noch nichts
+Trade with a friend, or send Pokémon to another of your own devices, on the same Wi-Fi.	Tausche mit einem Freund oder sende Pokémon an ein anderes deiner Geräte im selben WLAN.
+Same Wi-Fi: one device chooses Open A Room, the other Join A Room. Online: one makes a code, the other enters it. Then each offers a Pokémon, or sends one as a gift.	Gleiches WLAN: Ein Gerät wählt Raum öffnen, das andere Raum beitreten. Online: Einer erstellt einen Code, der andere gibt ihn ein. Dann bietet jeder ein Pokémon an oder sendet eines als Geschenk.
+Your code:	Dein Code:
+The other player chooses Hub, Trade, Enter An Online Code, and types it. Share it on Discord or in a message. It works for a few minutes.	Der andere Spieler wählt Hub, Tausch, Online-Code eingeben und tippt ihn ein. Teile ihn auf Discord oder in einer Nachricht. Er gilt ein paar Minuten.
+This device: {}	Dieses Gerät: {}
+Looking for rooms on this network. Open one on the other device.	Suche nach Räumen in diesem Netzwerk. Öffne einen auf dem anderen Gerät.
+Rooms on this network are listed below: choose one to join.	Räume in diesem Netzwerk stehen unten: Wähle einen zum Beitreten.
+Waiting for {}	Warte auf {}
+Their game can't take it: {}	Ihr Spiel kann es nicht annehmen: {}
+Your game can't take it: {}	Dein Spiel kann es nicht annehmen: {}
+You Send	Du sendest
+You Offer	Du bietest
+You said yes. {}	Du hast zugestimmt. {}
+Leave the link to change the game.	Verlasse die Verbindung, um das Spiel zu wechseln.
+The game to trade from and into.	Das Spiel, aus dem und in das getauscht wird.
+Next Box and Previous Box go through its boxes; Party shows the Pokémon with you.	Nächste Box und Vorherige Box blättern durch die Boxen; Team zeigt die Pokémon, die du dabeihast.
+Link with the other device first: the Link row above.	Verbinde dich zuerst mit dem anderen Gerät: die Zeile Verbindung oben.
+Offer it for a trade (one each way, both say yes), or send it as a gift.	Biete es zum Tausch an (je eins pro Seite, beide stimmen zu) oder sende es als Geschenk.
+No Picture	Kein Bild
+Page {} Of {}	Seite {} von {}
+No Themes Yet	Noch keine Designs
+Save This Look on My Themes makes one.	Dieses Aussehen speichern in Meine Designs erstellt eins.
+Press A to apply it or delete it.	Drücke A zum Anwenden oder Löschen.
+Choose it to apply it, show its file, or delete it.	Wähle es zum Anwenden, Anzeigen der Datei oder Löschen.
+Colours, pictures, blur and the rest of the launcher's look	Farben, Bilder, Unschärfe und der Rest des Launcher-Aussehens
+Save this look, switch between your looks, share them as files	Aussehen speichern, wechseln und als Dateien teilen
+Theme Gallery	Design-Galerie
+Themes other players have shared, ready to try	Von anderen Spielern geteilte Designs zum Ausprobieren
+Soon	Bald
+Change the launcher's look: the accent, the panels, the sidebar and the top bar, the buttons, the background, its blur and dim, and the glass's grain. Each can be a colour or a picture.	Ändere das Aussehen des Launchers: Akzent, Felder, Seitenleiste und obere Leiste, Tasten, Hintergrund mit Unschärfe und Abdunklung sowie die Körnung des Glases. Alles kann eine Farbe oder ein Bild sein.
+Keep the look you have now as a theme, with its pictures, and switch between your themes. Each is one .zip file you can send to a friend.	Speichere dein jetziges Aussehen mit seinen Bildern als Design und wechsle zwischen deinen Designs. Jedes ist eine .zip-Datei, die du einem Freund schicken kannst.
+Save This Look	Dieses Aussehen speichern
+Keep the look you have now as a theme	Speichere dein jetziges Aussehen als Design
+Import A Theme	Design importieren
+From the themes folder on the SD card	Aus dem Ordner themes auf der SD-Karte
+A .zip theme someone sent you	Ein .zip-Design, das dir jemand geschickt hat
+All your saved themes, as pictures	Alle gespeicherten Designs als Bilder
+Keeps your accent, panels, bars, buttons, background, blur, dim and grain, with their pictures (up to 4K), as one .zip in the themes folder, with a picture of your Home screen wearing it.	Speichert Akzent, Felder, Leisten, Tasten, Hintergrund, Unschärfe, Abdunklung und Körnung mit ihren Bildern (bis 4K) als eine .zip im Ordner themes, mit einem Bild deines Startbildschirms in diesem Design.
+You name it next. A theme can be up to 20 MB.	Als Nächstes gibst du ihm einen Namen. Ein Design kann bis zu 20 MB groß sein.
+Put .zip themes in /switch/pokemon-ds-wide/themes/ on the SD card and they show in this list.	Lege .zip-Designs in /switch/pokemon-ds-wide/themes/ auf der SD-Karte ab, dann erscheinen sie in dieser Liste.
+Choose a .zip theme someone sent you. It is copied into your themes folder and shows in this list.	Wähle ein .zip-Design, das dir jemand geschickt hat. Es wird in deinen Ordner themes kopiert und erscheint in dieser Liste.
+All your saved themes as pictures of Home wearing them, a page at a time. Choose one to apply it.	Alle gespeicherten Designs als Bilder des Startbildschirms, Seite für Seite. Wähle eins zum Anwenden.
+No themes yet: Save This Look makes one.	Noch keine Designs: Dieses Aussehen speichern erstellt eins.
+Accent	Akzent
+Panels	Felder
+Sidebar	Seitenleiste
+Top Bar	Obere Leiste
+Buttons	Tasten
+Background	Hintergrund
+Grain	Körnung
+Cloud Badges	Cloud-Symbole
+The frame round what is chosen, and its glow	Der Rahmen um die Auswahl und sein Leuchten
+The glass panels: a colour or a picture, see-through to solid	Die Glasfelder: Farbe oder Bild, durchsichtig bis deckend
+The bar down the left: a colour or a picture	Die Leiste links: Farbe oder Bild
+The bar along the top: a colour or a picture	Die Leiste oben: Farbe oder Bild
+Play, Continue, the chosen tab and the button marks at the bottom	Spielen, Weiter, der gewählte Tab und die Tastensymbole unten
+Game art, your own picture or a colour; its blur and dim	Spielbild, eigenes Bild oder Farbe; mit Unschärfe und Abdunklung
+The fine speckle in the glass panels	Die feine Körnung in den Glasfeldern
+A cloud on the cards of games whose saves sync	Eine Wolke auf Spielen, deren Spielstände synchronisiert werden
+Picture	Bild
+The fine speckle in the frosted glass panels: 0% makes them smooth, 25% is as they were, 100% is four times as strong.	Die feine Körnung in den Milchglasfeldern: 0 % macht sie glatt, 25 % ist wie bisher, 100 % ist viermal so stark.
+Show	Zeigen
+Preset	Vorlage
+Hue	Farbton
+Saturation	Sättigung
+Brightness	Helligkeit
+Opacity {}	Deckkraft {}
+Blur {}	Unschärfe {}
+Dim {}	Abdunklung {}
+Grain {}	Körnung {}
+None	Keins
+Up and down choose a row, left and right change it.	Hoch und runter wählen eine Zeile, links und rechts ändern sie.
+Arrows choose and change, or click.	Pfeiltasten wählen und ändern, oder klicke.
+The colour of the frame round what is chosen, and its glow, on every page of the launcher.	Die Farbe des Rahmens um die Auswahl und seines Leuchtens, auf jeder Seite des Launchers.
+A colour or a picture over every glass panel. Opacity sets how much: low lets the background through, 100% makes them solid.	Eine Farbe oder ein Bild über jedem Glasfeld. Deckkraft legt fest, wie stark: niedrig lässt den Hintergrund durch, 100 % macht sie deckend.
+A colour or a picture for the sidebar, see-through to solid.	Eine Farbe oder ein Bild für die Seitenleiste, durchsichtig bis deckend.
+A colour or a picture for the bar along the top, see-through to solid.	Eine Farbe oder ein Bild für die obere Leiste, durchsichtig bis deckend.
+Used for Play and Continue, the chosen tab, and the button marks along the bottom (Choose, Back and the rest). Their words and marks turn dark or light to stay readable.	Für Spielen und Weiter, den gewählten Tab und die Tastensymbole unten (Auswählen, Zurück und die übrigen). Schrift und Symbole werden dunkel oder hell, damit sie lesbar bleiben.
+Game Art: the chosen game's picture. Your Picture: one of your own. Colour: one colour. Plain: a calm blue. Its page also sets how blurred and how dim it is.	Spielbild: das Bild des gewählten Spiels. Eigenes Bild: ein Bild von dir. Farbe: eine Farbe. Schlicht: ein ruhiges Blau. Auf seiner Seite stellst du auch Unschärfe und Abdunklung ein.
+The fine speckle in the frosted glass panels: 0% makes them smooth, 25% is as they were.	Die feine Körnung in den Milchglasfeldern: 0 % macht sie glatt, 25 % ist wie bisher.
+With Cloud Saves on, a cloud shows in the corner of each game whose save syncs. Amber: it changed on two devices and needs a choice.	Mit Cloud-Spielständen erscheint eine Wolke in der Ecke jedes Spiels, dessen Spielstand synchronisiert wird. Bernstein: auf zwei Geräten geändert, du musst wählen.
+Press A to change it.	Drücke A zum Ändern.
+Press A to open its page.	Drücke A, um die Seite zu öffnen.
+Choose it to change it.	Wähle es zum Ändern.
+Choose it to open its page.	Wähle es, um die Seite zu öffnen.
+Keep your saves the same on every device	Gleiche Spielstände auf jedem Gerät
+Signing In	Anmeldung
+Syncing	Synchronisiert
+With a friend online or on the same Wi-Fi, or to another of your devices	Mit einem Freund online oder im selben WLAN, oder an ein anderes deiner Geräte
+Linked	Verbunden
+Room Open	Raum offen
+Looking	Suche
+Fulldex Discord	Fulldex-Discord
+Find people to trade with, get help and hear what's coming	Finde Tauschpartner, hol dir Hilfe und erfahre, was kommt
+Between your own games, as a trade would	Zwischen deinen eigenen Spielen, wie bei einem Tausch
+Saved To	Gespeichert in
+This Device	Dieses Gerät
+Saves sync when a game starts and when it closes, and the DS games after each save too. Open it to sync now, see each game, or choose which save to keep.	Spielstände werden beim Start und Beenden eines Spiels synchronisiert, DS-Spiele zusätzlich nach jedem Speichern. Öffne es, um jetzt zu synchronisieren, jedes Spiel zu sehen oder zu wählen, welcher Spielstand bleibt.
+Keep your saves the same on every device: play on your PC, then carry on on the Switch.	Gleiche Spielstände auf jedem Gerät: Spiel am PC und mach auf der Switch weiter.
+Open it to sign in with Google. Your saves go to your own Drive, in a folder called Fulldex Cloud Saves.	Öffne es, um dich mit Google anzumelden. Deine Spielstände kommen in dein eigenes Drive, in einen Ordner namens Fulldex Cloud Saves.
+Trade with a friend, online or on the same Wi-Fi, or send Pokémon to another of your own devices: a PC and a Switch, say.	Tausche mit einem Freund, online oder im selben WLAN, oder sende Pokémon an ein anderes deiner Geräte, zum Beispiel von PC zu Switch.
+Trades follow the real games' rules: one each way, both say yes, and those that evolve by trading evolve, Karrablast and Shelmet too. Each save is backed up before it is written.	Tausche folgen den Regeln der echten Spiele: je eins pro Seite, beide stimmen zu, und Tausch-Entwicklungen finden statt, auch Laukaps und Schnuthelm. Jeder Spielstand wird vorher gesichert.
+Join the Fulldex Discord: find someone to trade with, get help with a game, report a bug and see what's coming next.	Tritt dem Fulldex-Discord bei: Finde Tauschpartner, hol dir Hilfe bei einem Spiel, melde Fehler und sieh, was als Nächstes kommt.
+Scan the code with your phone's camera.	Scanne den Code mit der Kamera deines Handys.
+Choose it to open Discord in your browser, or scan the code with your phone.	Wähle es, um Discord im Browser zu öffnen, oder scanne den Code mit deinem Handy.
+Move a Pokémon from one of your games to another, as a trade between them would.	Verschiebe ein Pokémon von einem deiner Spiele in ein anderes, wie bei einem Tausch.
+They can go to a newer game, never an older one. Fulldex says first what one would lose on the way, and backs up both saves before it writes them.	Sie können in ein neueres Spiel, nie in ein älteres. Fulldex sagt vorher, was dabei verloren ginge, und sichert beide Spielstände vor dem Speichern.
+Games With A Save	Spiele mit Spielstand
+That game's save could not be read.	Der Spielstand dieses Spiels konnte nicht gelesen werden.
+Choose two different games.	Wähle zwei verschiedene Spiele.
+From	Von
+To	Nach
+Swap In	Eintauschen
+Put In	Ablegen
+Swapping {}	Tausche {}
+Can Swap, Evolves	Tauschbar, entwickelt sich
+Can Swap	Tauschbar
+Can Move, Evolves	Verschiebbar, entwickelt sich
+Can Move	Verschiebbar
+Can't Swap	Nicht tauschbar
+Can't Move	Nicht verschiebbar
+Take From	Nehmen aus
+Send To	Senden an
+This save could not be read. {}	Dieser Spielstand konnte nicht gelesen werden. {}
+Trainer	Trainer
+Generation	Generation
+Pokémon can be looked at in this game but not moved in or out yet.	Pokémon können in diesem Spiel angesehen, aber noch nicht hinein- oder herausverschoben werden.
+Choose the game to take Pokémon from.	Wähle das Spiel, aus dem Pokémon genommen werden.
+Choose the game to send them to. They can go to a newer game, never an older one, as in the real games.	Wähle das Spiel, an das sie gehen. Sie können in ein neueres Spiel, nie in ein älteres, wie in den echten Spielen.
+Choose the box in {}	Wähle die Box in {}
+Where it goes in {}	Wohin es in {} kommt
+Level	Level
+Swap For {}	Tauschen gegen {}
+To {}	Nach {}
+They can swap, and keep everything.	Sie können tauschen und behalten alles.
+It can move, and keeps everything.	Es kann verschoben werden und behält alles.
+They can swap, but on the way:	Sie können tauschen, aber dabei:
+It can move, but on the way:	Es kann verschoben werden, aber dabei:
+It can't go to that game.	Es kann nicht in dieses Spiel.
+Moving Pokémon is not in this build of Fulldex.	Pokémon verschieben ist in dieser Fulldex-Version nicht enthalten.
+Chosen	Gewählt
+Account	Konto
+On your phone or computer, go to	Geh auf deinem Handy oder Computer zu
+Fulldex is waiting for you to say yes. It only sees the saves it puts in your Drive.	Fulldex wartet auf deine Zustimmung. Es sieht nur die Spielstände, die es in dein Drive legt.
+Saves go to your own Google Drive, in a folder called Fulldex Cloud Saves. Fulldex sees only the files it made there.	Spielstände kommen in dein eigenes Google Drive, in einen Ordner namens Fulldex Cloud Saves. Fulldex sieht nur die Dateien, die es dort angelegt hat.
+If a save changed on two devices, Fulldex asks which one to keep, and puts the other in the backups.	Wenn ein Spielstand auf zwei Geräten geändert wurde, fragt Fulldex, welcher bleibt, und legt den anderen in die Sicherungen.
+Synced Folder	Synchronisierter Ordner
+Choose a game in the list to sync it on its own, or to choose which save to keep.	Wähle ein Spiel in der Liste, um es einzeln zu synchronisieren oder zu wählen, welcher Spielstand bleibt.
+Cloud saves are off. Sign in on the Cloud Saves row first.	Cloud-Spielstände sind aus. Melde dich zuerst in der Zeile Cloud-Spielstände an.
+Not synced yet. Choose Sync Now to send it up, or bring down a newer one.	Noch nicht synchronisiert. Wähle Jetzt synchronisieren, um ihn hochzuladen oder einen neueren herunterzuladen.
+This save is the same here and in the cloud.	Dieser Spielstand ist hier und in der Cloud gleich.
+This save was sent up to the cloud.	Dieser Spielstand wurde in die Cloud hochgeladen.
+There is no save for this game yet, here or in the cloud.	Für dieses Spiel gibt es noch keinen Spielstand, weder hier noch in der Cloud.
+Could not reach the cloud. The save here is kept, and syncs next time.	Cloud nicht erreichbar. Der Spielstand hier bleibt und wird beim nächsten Mal synchronisiert.
+Unknown	Unbekannt
+Not Checked Yet	Noch nicht geprüft
+This Version: {}	Diese Version: {}
+Checking...	Prüfe ...
+Fulldex Is Up To Date	Fulldex ist aktuell
+Version {}	Version {}
+A New Version Is Ready	Eine neue Version ist bereit
+You Have {}	Du hast {}
+Downloading...	Lade herunter ...
+New: {}	Neu: {}
+Installed	Installiert
+The new version starts when you close the list	Die neue Version startet, wenn du die Liste schließt
+Could Not Check	Prüfung fehlgeschlagen
+Check For Updates	Nach Updates suchen
+Fulldex looks for a new version on GitHub	Fulldex sucht auf GitHub nach einer neuen Version
+What's New	Neuigkeiten
+The changes in each version are listed on its release page on GitHub.	Die Änderungen jeder Version stehen auf ihrer Release-Seite auf GitHub.
+Your ROMs, saves and settings stay when Fulldex updates.	Deine ROMs, Spielstände und Einstellungen bleiben beim Update erhalten.
+The version before is kept, in case you need to go back.	Die vorherige Version bleibt erhalten, falls du zurückmusst.
+On this device, Open Download takes you to the release page to get it.	Auf diesem Gerät führt dich Download öffnen zur Release-Seite.
+The rest, and the downloads, are on the release page.	Der Rest und die Downloads sind auf der Release-Seite.
+Working...	Arbeite ...
+Install Now	Jetzt installieren
+Open Download	Download öffnen
+Check Now	Jetzt prüfen
+Release Page	Release-Seite
+Fulldex checks once each time it starts. Your ROMs, saves and settings stay when it updates, and the version before is kept.	Fulldex prüft einmal bei jedem Start. Deine ROMs, Spielstände und Einstellungen bleiben beim Update erhalten, und die vorherige Version wird behalten.
+Fulldex checks once each time it starts.	Fulldex prüft einmal bei jedem Start.
+Support	Unterstützen
+Credits	Mitwirkende
+Report A Bug	Fehler melden
+Found something wrong? Copy the details, then paste them into Discord or a GitHub issue. Say which game, which device, and what happened just before.	Etwas kaputt? Kopiere die Details und füge sie in Discord oder ein GitHub-Problem ein. Sag, welches Spiel, welches Gerät und was kurz davor passiert ist.
+A screenshot helps too. Nothing is sent until you paste it.	Ein Screenshot hilft auch. Nichts wird gesendet, bis du es einfügst.
+Version, device, settings and the last 200 lines of game.log	Version, Gerät, Einstellungen und die letzten 200 Zeilen von game.log
+Open the GitHub issues page	Die GitHub-Problemliste öffnen
+DIAGNOSTICS COPIED	DIAGNOSE KOPIERT
+SAVED TO diagnostics.txt	GESPEICHERT IN diagnostics.txt
+COULD NOT SAVE DIAGNOSTICS	DIAGNOSE KONNTE NICHT GESPEICHERT WERDEN
+Paste it into your report.	Füge es in deinen Bericht ein.
+Attach diagnostics.txt to your report.	Hänge diagnostics.txt an deinen Bericht an.
+Licences	Lizenzen
+Website	Webseite
+Fulldex doesn't include any games. Play with ROMs from games you own.	Fulldex enthält keine Spiele. Spiele mit ROMs von Spielen, die du besitzt.
+Open it on your phone or PC	Öffne es auf deinem Handy oder PC
+Choose it to open it in your browser	Wähle es, um es im Browser zu öffnen
+Hi, I'm James, AKA Mamesj, the mind behind Fulldex. I'm just a dude who wanted to play some Pokémon and got a bit carried away.	Hi, ich bin James, alias Mamesj, der Kopf hinter Fulldex. Ich bin nur ein Typ, der ein bisschen Pokémon spielen wollte und sich dabei etwas mitreißen ließ.
+Fulldex is free and always will be. If it's given you some good hours, a coffee or a beer is always appreciated, never expected.	Fulldex ist kostenlos und bleibt es. Wenn es dir gute Stunden beschert hat, freue ich mich immer über einen Kaffee oder ein Bier, erwarte es aber nie.
+Scan a code with your phone's camera.	Scanne einen Code mit der Kamera deines Handys.
+Choose Support to open Buy Me A Coffee, or scan a code with your phone.	Wähle Unterstützen, um Buy Me A Coffee zu öffnen, oder scanne einen Code mit deinem Handy.
+Credits And Acknowledgements	Mitwirkende und Danksagungen
+The single-screen and widescreen view Fulldex grew from	Die Ein-Bildschirm- und Breitbildansicht, aus der Fulldex entstand
+The DS emulation	Die DS-Emulation
+Companion readers and text decoders	Begleiter-Leser und Textdecoder
+Function names from their decompilations	Funktionsnamen aus ihren Dekompilierungen
+The built-in DS cheats, via libretro-database	Die eingebauten DS-Cheats, über libretro-database
+How the HOME Menu icons are made	Wie die HOME-Menü-Symbole entstehen
+Cheats menu ideas (PR #16)	Ideen für das Cheat-Menü (PR #16)
+Everyone who reported bugs and helped test	Alle, die Fehler gemeldet und beim Testen geholfen haben
+Thank you	Danke
+Copy Diagnostics	Diagnose kopieren
+Not affiliated with or endorsed by Nintendo, Game Freak, The Pokémon Company or the melonDS project. Pokémon is a trademark of its owners. The full licence texts are on the GitHub page.	Nicht verbunden mit oder unterstützt von Nintendo, Game Freak, The Pokémon Company oder dem melonDS-Projekt. Pokémon ist eine Marke ihrer Inhaber. Die vollständigen Lizenztexte stehen auf der GitHub-Seite.
+Downloads, the latest changes and the full instructions are on the GitHub page.	Downloads, die neuesten Änderungen und die vollständige Anleitung stehen auf der GitHub-Seite.
+Tips are welcome but never expected: see Support, at the top of this page.	Trinkgeld ist willkommen, aber nie erwartet: siehe Unterstützen oben auf dieser Seite.
+Coming Soon	Bald verfügbar
+Continue	Weiter
+Play	Spielen
+Continue Playing	Weiterspielen
+Ready To Play	Spielbereit
+Cloud Save: Changed On Both	Cloud-Spielstand: auf beiden geändert
+Cloud Save	Cloud-Spielstand
+Save Found	Spielstand gefunden
+New Game	Neues Spiel
+Your Games	Deine Spiele
+Results For "{}"	Ergebnisse für „{}“
+No Games Match "{}"	Keine Spiele passen zu „{}“
+Add Games To This Tab From A Game's Menu (A On A Game)	Füge Spiele über das Spielmenü zu diesem Tab hinzu (A auf einem Spiel)
+Add Games To Home From A Game's Menu (A On A Game)	Füge Spiele über das Spielmenü zu Start hinzu (A auf einem Spiel)
+No Romhacks Yet	Noch keine Romhacks
+No {} Games Yet	Noch keine {}-Spiele
+No Games Yet: Add Your ROMs On The ROMs Page	Noch keine Spiele: Füge deine ROMs auf der ROM-Seite hinzu
+Sort: {}	Sortierung: {}
+Remove {}	{} entfernen
+Remove From List hides it here and keeps the ROM in your folder. Your saves are never deleted.	Aus Liste entfernen blendet es hier aus und lässt die ROM in deinem Ordner. Deine Spielstände werden nie gelöscht.
+Remove From List	Aus Liste entfernen
+Delete ROM File	ROM-Datei löschen
+Delete The ROM File?	ROM-Datei löschen?
+This deletes {}	Dies löscht {}
+Change Picture	Bild ändern
+Pictures stay on this device. Only use pictures you have permission to use.	Bilder bleiben auf diesem Gerät. Nutze nur Bilder, für die du die Erlaubnis hast.
+Import A Picture	Bild importieren
+Find Artwork Online	Bild online suchen
+Plain Card	Schlichte Karte
+Restore Original	Original wiederherstellen
+Rename {}	{} umbenennen
+Type a new name. Leave it empty to go back to the game's own name.	Gib einen neuen Namen ein. Lass ihn leer, um zum eigenen Namen des Spiels zurückzukehren.
+Home	Start
+All	Alle
+Romhacks	Romhacks
+Plain	Schlicht
+Colour	Farbe
+Choose	Auswählen
+Back	Zurück
+Quit	Beenden
+Tabs	Tabs
+Play	Spielen
+Sort	Sortierung
+Favourite	Favorit
+Rename	Umbenennen
+Manage Saves	Spielstände verwalten
+Add To Home	Zu Start hinzufügen
+Remove From Home	Von Start entfernen
+Add To Phone Home Screen	Zum Startbildschirm des Handys hinzufügen
+Remove Game	Spiel entfernen
+Choose a theme	Design wählen
+# The notes along the bottom.
+COULD NOT SAVE THE TABS	Tabs konnten nicht gespeichert werden
+TAKEN OUT OF {}	Aus {} entfernt
+ADDED TO {}	Zu {} hinzugefügt
+TAB SHOWN AGAIN	Tab wieder angezeigt
+AS FAR LEFT AS IT GOES	Ganz links
+AS FAR RIGHT AS IT GOES	Ganz rechts
+ONE TAB MUST STAY SHOWN	Ein Tab muss sichtbar bleiben
+TAB HIDDEN. + SHOWS IT AGAIN	Tab ausgeblendet. + zeigt ihn wieder an
+TAB DELETED. ITS GAMES ARE KEPT	Tab gelöscht. Seine Spiele bleiben erhalten
+TAB MADE	Tab erstellt
+SEARCH CLEARED	Suche gelöscht
+TAB RENAMED	Tab umbenannt
+THE THEME GALLERY IS COMING SOON	Die Design-Galerie kommt bald
+TYPE A NAME FOR THE THEME (LETTERS AND NUMBERS)	Gib einen Namen für das Design ein (Buchstaben und Zahlen)
+SAVING...	Speichere ...
+OVER 20 MB: USE SMALLER PICTURES	Über 20 MB: Nutze kleinere Bilder
+COULD NOT SAVE THE THEME	Design konnte nicht gespeichert werden
+SAVED: {}	Gespeichert: {}
+COULD NOT READ THAT THEME	Dieses Design konnte nicht gelesen werden
+THAT IS NOT A FULLDEX THEME	Das ist kein Fulldex-Design
+THEME ON: {}	Design aktiv: {}
+COULD NOT COPY THE THEME	Design konnte nicht kopiert werden
+IMPORTED: {}	Importiert: {}
+COULD NOT DELETE IT	Konnte nicht gelöscht werden
+DELETED: {}	Gelöscht: {}
+ADDED TO HOME	Zu Start hinzugefügt
+REMOVED FROM HOME	Von Start entfernt
+COULD NOT SAVE HOME	Start konnte nicht gespeichert werden
+COULD NOT SAVE THE LIST	Liste konnte nicht gespeichert werden
+BACK IN THE LIST	Wieder in der Liste
+HIDDEN FROM THE LIST	Aus der Liste ausgeblendet
+COULD NOT USE THAT PICTURE	Dieses Bild kann nicht verwendet werden
+{}: COMING SOON	{}: bald verfügbar
+THIS GAME'S SAVES CANNOT BE MANAGED HERE YET	Die Spielstände dieses Spiels können hier noch nicht verwaltet werden
+THIS DOWNLOAD DOES NOT HAVE THIS GAME	Dieser Download enthält dieses Spiel nicht
+THIS GAME IS NOT ONE THAT THIS PLAYS	Dieses Spiel wird hiermit nicht unterstützt
+REMOVED FROM THE LIST. THE ROM IS STILL IN YOUR FOLDER	Aus der Liste entfernt. Die ROM ist noch in deinem Ordner
+COULD NOT DELETE THE ROM FILE	ROM-Datei konnte nicht gelöscht werden
+ROM FILE DELETED. ITS SAVES ARE KEPT	ROM-Datei gelöscht. Ihre Spielstände bleiben erhalten
+SAVES FOLDER OPENED	Spielstand-Ordner geöffnet
+SAVE RESTORED. THE ONE BEFORE IS KEPT AS A .BEFORE-RESTORE COPY	Spielstand wiederhergestellt. Der vorherige bleibt als .before-restore-Kopie erhalten
+THAT PICTURE COULD NOT BE READ: PNG OR JPG ONLY	Dieses Bild konnte nicht gelesen werden: nur PNG oder JPG
+PICTURE CHANGED	Bild geändert
+COULD NOT KEEP THE PICTURE	Bild konnte nicht gespeichert werden
+OPENED IN YOUR BROWSER: SAVE A PICTURE, THEN IMPORT IT HERE	Im Browser geöffnet: Speichere ein Bild und importiere es dann hier
+COULD NOT SAVE THE PICTURE	Bild konnte nicht gespeichert werden
+PLAIN CARD	Schlichte Karte
+ORIGINAL PICTURE BACK	Originalbild wiederhergestellt
+COULD NOT SAVE THE NAME	Name konnte nicht gespeichert werden
+NAME RESET	Name zurückgesetzt
+RENAMED	Umbenannt
+OPEN THE DOWNLOAD IN YOUR BROWSER	Öffne den Download in deinem Browser
+REMOVED FROM THE LIST. THE ROM IS STILL ON THE SD CARD	Aus der Liste entfernt. Die ROM ist noch auf der SD-Karte
+FIND ARTWORK ON YOUR PHONE OR PC	Suche Bilder auf deinem Handy oder PC
+SCAN THE CODE WITH YOUR PHONE	Scanne den Code mit deinem Handy
+OPEN IT ON YOUR PHONE OR PC	Öffne es auf deinem Handy oder PC
+COULD NOT SAVE THE SETTINGS	Einstellungen konnten nicht gespeichert werden
+# Counts, and the colours' names.
+{#} Games	{#} Spiele
+{#} Game	{#} Spiel
+{#} Saves	{#} Spielstände
+{#} Save	{#} Spielstand
+{#} Themes	{#} Designs
+{#} Theme	{#} Design
+{#} of {#} up to date	{#} von {#} aktuell
+{#} of {#}	{#} von {#}
+Clear	Klar
+Dark	Dunkel
+White	Weiß
+Red	Rot
+Blue	Blau
+Green	Grün
+Purple	Lila
+Gold	Gold
+Pink	Pink
+Teal	Türkis
+Your Picture	Eigenes Bild
+Default Look	Standard-Aussehen
+Frosted glass over the game's art, as Fulldex starts	Milchglas über dem Spielbild, wie beim Start von Fulldex
+Go back to frosted glass over the game's art, as Fulldex starts? Your themes stay in the library: save this look first to keep it.	Zurück zu Milchglas über dem Spielbild, wie beim Start von Fulldex? Deine Designs bleiben in der Bibliothek: Speichere dieses Aussehen vorher, um es zu behalten.
+Use The Default Look	Standard-Aussehen verwenden
+Puts back the look Fulldex starts with: frosted glass over the chosen game's art, white highlights, the usual blur and dim.	Stellt das Aussehen wieder her, mit dem Fulldex startet: Milchglas über dem Bild des gewählten Spiels, weiße Hervorhebungen, die übliche Unschärfe und Abdunklung.
+Your saved themes and pictures stay. Save This Look first if you want to come back to the look you have now.	Deine gespeicherten Designs und Bilder bleiben. Speichere vorher dieses Aussehen, wenn du zu deinem jetzigen Aussehen zurückkehren möchtest.
+THE DEFAULT LOOK IS BACK	Das Standard-Aussehen ist zurück
+Font	Schrift
+Text Size	Textgröße
+The letters everywhere in the launcher	Die Buchstaben überall im Launcher
+How big the writing is	Wie groß die Schrift ist
+How big the writing is in the launcher, from 85% to 120%. Each font is already sized to fill a line as the others do.	Wie groß die Schrift im Launcher ist, von 85 % bis 120 %. Jede Schrift ist schon so bemessen, dass sie eine Zeile wie die anderen füllt.
+The letters everywhere in the launcher: 30 to choose from, clean, rounded, bold, retro, fun, handwritten and easy to read. The pause menu keeps its own.	Die Buchstaben überall im Launcher: 30 zur Auswahl, schlicht, rund, kräftig, retro, verspielt, handschriftlich und gut lesbar. Das Pausenmenü behält seine eigene.
+How big the writing is in the launcher, from 85% to 120%.	Wie groß die Schrift im Launcher ist, von 85 % bis 120 %.
+Size {}	Größe {}
+In Use	Aktiv
+Clean	Schlicht
+Rounded	Rund
+Bold	Kräftig
+Retro	Retro
+Fun	Verspielt
+Handwritten	Handschrift
+Easy To Read	Gut lesbar
+Serif	Serifen
+Press A to use a font. B goes back to the Theme Editor.	Drücke A, um eine Schrift zu verwenden. B führt zurück zum Design-Editor.
+Choose a font to use it. Back goes to the Theme Editor.	Wähle eine Schrift, um sie zu verwenden. Zurück führt zum Design-Editor.
+FONT: {}	Schrift: {}
+Enter A Theme Code	Design-Code eingeben
+Share A Theme	Ein Design teilen
+Share	Teilen
+Try It	Ausprobieren
+Keep	Behalten
+Go Back	Zurück
+Keep This Theme?	Dieses Design behalten?
+Choose a theme to try it on. You keep it or go back.	Wähle ein Design zum Ausprobieren. Du behältst es oder gehst zurück.
+LOADING...	LADEN...
+NO GALLERY ADDRESS IS SET UP IN THIS BUILD	DIESE VERSION HAT KEINE GALERIE-ADRESSE
+COULD NOT REACH THE GALLERY	GALERIE NICHT ERREICHBAR
+NOTHING SHARED YET. BE THE FIRST: SHARE A THEME	NOCH NICHTS GETEILT. SEI DER ERSTE: TEILE EIN DESIGN
+A CODE IS 8 LETTERS AND NUMBERS, LIKE K7QM-X2RD	EIN CODE HAT 8 BUCHSTABEN UND ZAHLEN, WIE K7QM-X2RD
+DOWNLOADING...	WIRD HERUNTERGELADEN...
+THAT CODE DOES NOT WORK	DIESER CODE FUNKTIONIERT NICHT
+THAT THEME IS WAITING TO BE APPROVED. TRY AGAIN LATER.	DIESES DESIGN WARTET AUF FREIGABE. VERSUCH ES SPÄTER NOCH MAL.
+THAT THEME WAS NOT APPROVED	DIESES DESIGN WURDE NICHT FREIGEGEBEN
+THAT THEME WAS TAKEN DOWN	DIESES DESIGN WURDE ZURÜCKGEZOGEN
+THE GALLERY GAVE AN ANSWER IT SHOULD NOT	DIE GALERIE HAT UNERWARTET GEANTWORTET
+COULD NOT SAVE IT	KONNTE NICHT GESPEICHERT WERDEN
+TRYING: {}	PROBIERE: {}
+BACK TO YOUR OWN LOOK	ZURÜCK BEI DEINEM LOOK
+KEPT IN MY THEMES: {}	IN MEINE DESIGNS GESPEICHERT: {}
+SHARING...	WIRD GETEILT...
+SHARED. YOUR CODE: {}. IT SHOWS FOR EVERYONE ONCE APPROVED.	GETEILT. DEIN CODE: {}. ER ERSCHEINT FÜR ALLE, SOBALD ES FREIGEGEBEN IST.
+TOO MANY SHARES FOR NOW. TRY AGAIN LATER.	ZURZEIT ZU VIELE EINSENDUNGEN. VERSUCH ES SPÄTER NOCH MAL.
+NOT ACCEPTED: {}	NICHT ANGENOMMEN: {}
+THE GALLERY DID NOT TAKE IT ({})	DIE GALERIE HAT ES NICHT ANGENOMMEN ({})
+SAVE A THEME FIRST: LAUNCHER, MY THEMES, SAVE THIS LOOK	SPEICHERE ZUERST EIN DESIGN: LAUNCHER, MEINE DESIGNS, DIESEN LOOK SPEICHERN
+Pick one of your themes. It is looked at before it shows for others. Share only pictures that are yours.	Wähle eines deiner Designs. Es wird geprüft, bevor andere es sehen. Teile nur Bilder, die dir gehören.
+By {}. Try It puts it on your launcher; then you keep it or go back.	Von {}. Ausprobieren legt es auf deinen Launcher; dann behältst du es oder gehst zurück.
+{} is on. Keep it in My Themes, or go back to your own look.	{} ist aktiv. Behalte es in Meine Designs oder geh zurück zu deinem Look.
+THEME CODE	DESIGN-CODE
+A Theme Code	Ein Design-Code
+Get It	Holen
+Online	Online
+Browse themes other players have shared, try one on before you keep it, enter a theme code from a friend, or share one of your own.	Stöbere in Designs, die andere Spieler geteilt haben, probiere sie aus, bevor du sie behältst, gib den Design-Code eines Freundes ein oder teile eines von dir.
+The launcher's fonts	Die Schriften des Launchers
+Each font's copyright notice and the full licence text are in FONT-LICENSES.txt, in the fonts folder of the download and on the GitHub page.	Der Urheberrechtshinweis jeder Schrift und der volle Lizenztext stehen in FONT-LICENSES.txt, im Ordner fonts des Downloads und auf der GitHub-Seite.
+Display	Anzeige
+Sound	Ton
+Graphics	Grafik
+Controls	Steuerung
+Optional Features	Optionale Funktionen
+Release Notes	Versionshinweise
+Game Save	Spielstand
+Restore A Backup	Sicherung wiederherstellen
+Export Save	Spielstand exportieren
+Import Save	Spielstand importieren
+Play From Quick Save	Ab Schnellspeicherung spielen
+Undo Delete	Löschen rückgängig
+Open Saves Folder	Speicherordner öffnen
+Delete Save	Spielstand löschen
+Delete Slot	Platz löschen
+Save States	Speicherzustände
+They stay on this device	Sie bleiben auf diesem Gerät
+Healthy	In Ordnung
+Problem	Problem
+Synced	Synchronisiert
+Different	Unterschiedlich
+Not Synced	Nicht synchronisiert
+Not Reached	Nicht erreicht
+Cloud Off	Cloud aus
+A copy in the exports folder	Eine Kopie im Exportordner
+A file you choose, or from the import folder	Eine Datei deiner Wahl oder aus dem Importordner
+From the import folder beside your saves	Aus dem Importordner neben deinen Spielständen
+The slot deleted last comes back	Der zuletzt gelöschte Platz kommt zurück
+None yet: the game makes it	Noch keiner: das Spiel legt ihn an
+None yet: one is made each time the game starts	Noch keine: bei jedem Spielstart wird eine angelegt
+Empty	Leer
+A: play from it or delete it	A: davon spielen oder löschen
+Save to it from the game's menu	Im Spielmenü darauf speichern
+Choose a slot to play from it, or delete it. Save to the slots from the game's menu.	Wähle einen Platz, um davon zu spielen oder ihn zu löschen. Gespeichert wird im Spielmenü.
+Fulldex backs up this save every time the game starts and before anything here changes it. Your ROM is never changed.	Fulldex sichert diesen Spielstand bei jedem Spielstart und bevor hier etwas daran geändert wird. Dein ROM wird nie verändert.
+The GBA games keep one save state each, made and loaded from the game's menu. Save state slots are for the DS games.	Die GBA-Spiele haben je einen Speicherzustand, im Spielmenü gespeichert und geladen. Plätze gibt es für die DS-Spiele.
+3DS games have no save states: they save from the game's own menu. Save state slots are for the DS games.	3DS-Spiele haben keine Speicherzustände: Sie speichern im Menü des Spiels. Plätze gibt es für die DS-Spiele.
+Keep This One	Diesen behalten
+Choose A File...	Datei wählen...
+Restore Backup	Sicherung wiederherstellen
+Play Anyway	Trotzdem spielen
+This Save Has A Problem	Dieser Spielstand hat ein Problem
+Fulldex backs up this save every time the game starts, and before anything here changes it. Choose one to go back to it.	Fulldex sichert diesen Spielstand bei jedem Spielstart und bevor hier etwas daran geändert wird. Wähle eine Sicherung, um zu ihr zurückzukehren.
+Asks first. A backup is kept	Fragt vorher. Eine Sicherung bleibt
+Slot {}	Platz {}
+Play From Slot {}	Ab Platz {} spielen
+Saved {}	Gespeichert {}
+SAVES FOLDER	SPEICHERORDNER
+BESIDE THE ROMS	NEBEN DEN ROMS
+COULD NOT CREATE THE PICTURE FOLDER	DER BILDERORDNER KONNTE NICHT ERSTELLT WERDEN
+COULD NOT KEEP THE SAVE FOLDER	DER SPEICHERORDNER KONNTE NICHT BEHALTEN WERDEN
+COULD NOT OPEN THIS ROM	DIESE ROM KONNTE NICHT GEÖFFNET WERDEN
+COULD NOT SAVE THE PICTURE CHOICE	DIE BILDAUSWAHL KONNTE NICHT GESPEICHERT WERDEN
+COULD NOT SAVE THE ROM FOLDER	DER ROM-ORDNER KONNTE NICHT GESPEICHERT WERDEN
+Choose A Picture	Bild auswählen
+Choose ROMs Folder	ROM-Ordner auswählen
+Choose the folder containing your ROMs	Wähle den Ordner mit deinen ROMs
+Choose the folder for your saves (they are copied there)	Wähle den Ordner für deine Spielstände (sie werden dorthin kopiert)
+DS GAMES: A RETRO LOOK OVER THE PICTURE. LCD GRID ADDS A FAINT PIXEL GRID. THE SAME CHOICE IS AVAILABLE IN THE GAME'S DISPLAY MENU.	DS-SPIELE: EIN RETRO-LOOK ÜBER DEM BILD. LCD-RASTER FÜGT EIN FEINES PIXELRASTER HINZU. DIESELBE AUSWAHL GIBT ES IM ANZEIGE-MENÜ DES SPIELS.
+DS SCREEN FILTER	DS-BILDSCHIRMFILTER
+FAST FORWARD BUTTON	VORSPULTASTE
+FILE NOT IMPORTED	DATEI NICHT IMPORTIERT
+GBA GAMES: A FAINT GRID BETWEEN THE PIXELS. AUTO KEEPS YOUR EXISTING GBA SETTING. CHANGES IN THE GAME'S DISPLAY MENU ARE REMEMBERED HERE.	GBA-SPIELE: EIN FEINES RASTER ZWISCHEN DEN PIXELN. AUTO BEHÄLT DEINE BISHERIGE GBA-EINSTELLUNG. ÄNDERUNGEN IM ANZEIGE-MENÜ DES SPIELS WERDEN HIER GEMERKT.
+GBA LCD EFFECT	GBA-LCD-EFFEKT
+Grid Only	Nur Raster
+HOLD	HALTEN
+HOLD: RELEASE TO STOP. TOGGLE: PRESS ONCE TO START AND AGAIN TO STOP. APPLIES TO KEYBOARD, CONTROLLER AND ON-SCREEN FAST FORWARD.	HALTEN: LOSLASSEN ZUM STOPPEN. UMSCHALTEN: EINMAL DRÜCKEN ZUM STARTEN, NOCHMAL ZUM STOPPEN. GILT FÜR TASTATUR, CONTROLLER UND DAS VORSPULEN AUF DEM BILDSCHIRM.
+HOLD: RELEASE TO STOP. TOGGLE: PRESS ONCE TO START AND AGAIN TO STOP. FOR THE KEYBOARD AND A CONTROLLER; THE >> BUTTON ON THE SCREEN IS ALWAYS A TAP ON, A TAP OFF.	HALTEN: LOSLASSEN ZUM STOPPEN. UMSCHALTEN: EINMAL DRÜCKEN ZUM STARTEN, NOCHMAL ZUM STOPPEN. FÜR TASTATUR UND CONTROLLER; DIE TASTE >> AUF DEM BILDSCHIRM WIRD IMMER MIT EINEM TIPPEN EIN- UND MIT EINEM WEITEREN AUSGESCHALTET.
+LCD GRID	LCD-RASTER
+LOAD	LADEN
+More Files	Weitere Dateien
+More Folders	Weitere Ordner
+NOT FOR THIS VERSION OF THE GAME.	NICHT FÜR DIESE VERSION DES SPIELS.
+No ROMs found yet. Choose the folder containing your ROMs.	Noch keine ROMs gefunden. Wähle den Ordner mit deinen ROMs.
+Parent Folder	Übergeordneter Ordner
+Previous Files	Vorherige Dateien
+Previous Folders	Vorherige Ordner
+QUIT GAME?	SPIEL BEENDEN?
+RESET GAME?	SPIEL ZURÜCKSETZEN?
+ROM FOLDER CANNOT BE READ	DER ROM-ORDNER KANN NICHT GELESEN WERDEN
+ROM FOLDER CHANGED	ROM-ORDNER GEÄNDERT
+ROM FOLDER IS NOT AVAILABLE	DER ROM-ORDNER IST NICHT VERFÜGBAR
+SCANLINES	ABTASTLINIEN
+THE WIDESCREEN PATCH DOESN'T FIT	DER BREITBILD-PATCH PASST NICHT
+TOGGLE	UMSCHALTEN
+Use This Folder	Diesen Ordner verwenden
+# 3DS: Put On My Switch, Put On My Phone
+Put On My Switch	Auf meine Switch
+Put On My Phone	Auf mein Handy
+# 3DS: Put On My iPhone
+Put On My iPhone	Auf mein iPhone
+Copy To Your iPhone	Aufs iPhone kopieren
+Building {} For Your iPhone	{} wird für dein iPhone erstellt
+Adding it to FullDex for iPhone	Wird zu FullDex für iPhone hinzugefügt
+{} For Your iPhone Is Ready	{} für dein iPhone ist bereit
+It is in the folder that opens: {}, FullDex for iPhone and iPad with the game built in.	Es liegt im Ordner, der sich öffnet: {}, FullDex für iPhone und iPad mit dem eingebauten Spiel.
+Install it on your iPhone or iPad the way you installed FullDex, over the one you have: your games and saves stay.	Installiere es auf deinem iPhone oder iPad so, wie du FullDex installiert hast, über das vorhandene: deine Spiele und Spielstände bleiben.
+Then {} runs at full speed.	Dann läuft {} mit voller Geschwindigkeit.
+Couldn't find FullDex for iPhone. Download the iPhone version of FullDex (the .ipa file) to this PC's Downloads folder and try again.	FullDex für iPhone wurde nicht gefunden. Lade die iPhone-Version von FullDex (die .ipa-Datei) in den Downloads-Ordner dieses PCs und versuch es erneut.
+This FullDex for iPhone has no 3DS games yet. Download the newer one to this PC's Downloads folder and try again.	Dieses FullDex für iPhone hat noch keine 3DS-Spiele. Lade die neuere Version in den Downloads-Ordner dieses PCs und versuch es erneut.
+Couldn't add it to FullDex for iPhone. Try again; if it fails again, please report it with this PC's log.	Konnte es nicht zu FullDex für iPhone hinzufügen. Versuch es erneut; wenn es wieder fehlschlägt, melde es bitte mit dem Log dieses PCs.
+{} IS READY FOR YOUR IPHONE	{} IST BEREIT FÜR DEIN IPHONE
+MAKING {} FOR YOUR IPHONE: THE GAME'S OPTIONS SHOW HOW IT IS GOING	{} WIRD FÜR DEIN IPHONE ERSTELLT: DIE SPIELOPTIONEN ZEIGEN, WIE WEIT ES IST
+Pick Where It Goes	Ziel wählen
+Build	Erstellen
+Copy To Your Phone	Aufs Handy kopieren
+Put {} On Your Switch	{} auf deine Switch
+Take the SD card out of your Switch and put it in this PC: FullDex finds it and does the rest. It uses your own dump and takes 5 to 10 minutes.	Nimm die SD-Karte aus deiner Switch und steck sie in diesen PC: FullDex findet sie und macht den Rest. Es nutzt deinen eigenen Dump und dauert 5 bis 10 Minuten.
+The first time, FullDex also downloads the Switch tools (about 90 MB).	Beim ersten Mal lädt FullDex auch die Switch-Werkzeuge herunter (etwa 90 MB).
+The first time, FullDex also downloads the Switch tools (about 110 MB).	Beim ersten Mal lädt FullDex auch die Switch-Werkzeuge herunter (etwa 110 MB).
+The first time, FullDex also downloads the Switch tools (about 35 MB).	Beim ersten Mal lädt FullDex auch die Switch-Werkzeuge herunter (etwa 35 MB).
+No SD card found yet: put it in and it shows up here.	Noch keine SD-Karte gefunden: steck sie rein, dann erscheint sie hier.
+SD Card ({})	SD-Karte ({})
+Save To A Folder Instead	Stattdessen in einen Ordner
+Keep Using FullDex	FullDex weiter nutzen
+Open The Folder	Ordner öffnen
+Try Again	Erneut versuchen
+Building {} For Your Switch	{} wird für deine Switch erstellt
+Building {} For Your Phone	{} wird für dein Handy erstellt
+Leave the SD card in. You can keep using FullDex: the game's options show how it is going.	Lass die SD-Karte drin. Du kannst FullDex weiter nutzen: die Spieloptionen zeigen, wie weit es ist.
+You can keep using FullDex: the game's options show how it is going.	Du kannst FullDex weiter nutzen: die Spieloptionen zeigen, wie weit es ist.
+Getting the Switch tools (once)	Switch-Werkzeuge werden geladen (einmalig)
+Getting the tools (once)	Werkzeuge werden geladen (einmalig)
+Building the game from your dump	Das Spiel wird aus deinem Dump erstellt
+Making the shaders	Shader werden erstellt
+Saving it in a folder	Wird in einem Ordner gespeichert
+Copying it to the SD card ({})	Wird auf die SD-Karte kopiert ({})
+About a minute left	Noch etwa eine Minute
+About {#} minutes left	Noch etwa {} Minuten
+{} Is On Your SD Card	{} ist auf deiner SD-Karte
+{} Is Ready For Your Switch	{} ist bereit für deine Switch
+{} For Your Phone Is Ready	{} für dein Handy ist bereit
+Now, on your Switch: put the SD card back in, open FullDex and pick {} in the 3DS Beta tab.	Jetzt auf deiner Switch: steck die SD-Karte wieder rein, öffne FullDex und wähle {} im Tab 3DS Beta.
+Also added {#} shaders your Switch found while you played, so those spots no longer stutter.	Außerdem wurden {} Shader hinzugefügt, die deine Switch beim Spielen gefunden hat, damit diese Stellen nicht mehr ruckeln.
+Next time you put the card in this PC, Put On My Switch picks up any new shaders.	Wenn du die Karte das nächste Mal in diesen PC steckst, holt Auf meine Switch neue Shader dazu.
+Copy the folder {} into /switch/ on your Switch's SD card (it has the game and your dump in it).	Kopiere den Ordner {} nach /switch/ auf der SD-Karte deiner Switch (darin sind das Spiel und dein Dump).
+Then open FullDex on your Switch and pick {} in the 3DS Beta tab.	Öffne dann FullDex auf deiner Switch und wähle {} im Tab 3DS Beta.
+# DS: Put On This PC, the native Windows programs (Platinum, HeartGold, SoulSilver, Black, White)
+Put On This PC	Auf diesen PC
+Building {} For This PC	{} wird für diesen PC erstellt
+Making the PC program	Das PC-Programm wird erstellt
+{} Is Ready On This PC	{} ist bereit auf diesem PC
+Play {} as usual: it now runs as a native PC game.	Spiel {} wie gewohnt: es läuft jetzt als natives PC-Spiel.
+{} IS READY ON THIS PC	{} IST BEREIT AUF DIESEM PC
+MAKING {} FOR THIS PC: THE GAME'S OPTIONS SHOW HOW IT IS GOING	{} WIRD FÜR DIESEN PC ERSTELLT: DIE SPIELOPTIONEN ZEIGEN, WIE WEIT ES IST
+# DS: Put On My Switch for the native Switch programs (English Black, HeartGold, SoulSilver)
+Take the SD card out of your Switch and put it in this PC: FullDex makes {} a native Switch game from your own ROM and puts it on the card. It takes about 10 minutes.	Nimm die SD-Karte aus deiner Switch und steck sie in diesen PC: FullDex macht {} aus deinem eigenen ROM zu einem nativen Switch-Spiel und legt es auf die Karte. Das dauert etwa 10 Minuten.
+The first time, FullDex also downloads the tools it needs (about 800 MB).	Beim ersten Mal lädt FullDex auch die nötigen Werkzeuge herunter (etwa 800 MB).
+Building the game from your ROM	Das Spiel wird aus deinem ROM erstellt
+Making the Switch program	Das Switch-Programm wird erstellt
+Now, on your Switch: put the SD card back in, open FullDex and play {} as usual: it now runs as a native Switch game.	Jetzt auf deiner Switch: steck die SD-Karte wieder rein, öffne FullDex und spiel {} wie gewohnt: es läuft jetzt als natives Switch-Spiel.
+Copy the folder {} into /switch/ on your Switch's SD card.	Kopiere den Ordner {} nach /switch/ auf der SD-Karte deiner Switch.
+Then open FullDex on your Switch and play {} as usual: it now runs as a native Switch game.	Öffne dann FullDex auf deiner Switch und spiel {} wie gewohnt: es läuft jetzt als natives Switch-Spiel.
+This ROM can't be used: it needs a clean dump of {} in English.	Dieses ROM kann nicht verwendet werden: es braucht einen sauberen Dump von {} (englische Version).
+This ROM can't be used: it needs a clean, unmodified dump of {}.	Dieses ROM kann nicht verwendet werden: es braucht einen sauberen, unveränderten Dump von {}.
+Copy {}.so to your phone (USB cable, Google Drive, anything).	Kopiere {}.so auf dein Handy (USB-Kabel, Google Drive, egal wie).
+Then in FullDex on your phone, open {}'s Game Options and choose Use Game Code From PC.	Öffne dann in FullDex auf deinem Handy die Spieloptionen von {} und wähle Spielcode vom PC verwenden.
+Couldn't Finish	Konnte nicht fertig werden
+Couldn't download the tools. Check the internet connection and try again.	Die Werkzeuge konnten nicht geladen werden. Prüfe die Internetverbindung und versuch es erneut.
+Couldn't unpack the tools.	Die Werkzeuge konnten nicht entpackt werden.
+The tools download was not complete. Try again.	Der Download der Werkzeuge ist unvollständig. Versuch es erneut.
+Couldn't put the tools in place.	Die Werkzeuge konnten nicht abgelegt werden.
+Not enough space: it needs {} GB free and there is {} GB.	Nicht genug Platz: es braucht {} GB frei und es gibt {} GB.
+Couldn't copy it. Is the SD card still in, and not locked?	Konnte nicht kopieren. Steckt die SD-Karte noch und ist sie nicht gesperrt?
+The tools are missing. Try again to download them.	Die Werkzeuge fehlen. Versuch es erneut, um sie zu laden.
+Building it didn't work. Try again; if it fails again, please report it with this PC's log.	Das Erstellen hat nicht geklappt. Versuch es erneut; wenn es wieder scheitert, melde es bitte mit dem Log dieses PCs.
+Stopped. Nothing was finished.	Angehalten. Nichts wurde fertig.
+Nothing else on your SD card was changed.	Sonst wurde auf deiner SD-Karte nichts geändert.
+{} IS READY FOR YOUR SWITCH	{} IST BEREIT FÜR DEINE SWITCH
+{} IS READY FOR YOUR PHONE	{} IST BEREIT FÜR DEIN HANDY
+COULDN'T FINISH {}: CHOOSE IT AGAIN IN THE GAME'S OPTIONS	{} KONNTE NICHT FERTIG WERDEN: WÄHLE ES ERNEUT IN DEN SPIELOPTIONEN
+Set Up {} On A Windows PC	{} auf einem Windows-PC einrichten
+The Switch can't build 3DS games itself. FullDex on a Windows PC does it in 5 to 10 minutes, from your own dump.	Die Switch kann 3DS-Spiele nicht selbst erstellen. FullDex auf einem Windows-PC macht das in 5 bis 10 Minuten aus deinem eigenen Dump.
+1. Put this SD card in your PC.	1. Steck diese SD-Karte in deinen PC.
+2. In FullDex on the PC, open {}'s Game Options and choose Put On My Switch.	2. Öffne in FullDex auf dem PC die Spieloptionen von {} und wähle Auf meine Switch.
+3. Put the card back here: {} is ready to play.	3. Steck die Karte wieder hier rein: {} ist bereit zum Spielen.
+OK	OK
+Needs A One-Time Setup	Braucht eine einmalige Einrichtung
+# 3DS on phones: getting a game ready
+Get {} Ready	{} vorbereiten
+A one-time step so it runs at full speed.	Ein einmaliger Schritt, damit es mit voller Geschwindigkeit läuft.
+A Windows PC does it in 5 to 10 minutes; this phone in about 25 (keep it plugged in, it gets warm).	Ein Windows-PC schafft das in 5 bis 10 Minuten, dieses Handy in etwa 25 (lass es am Strom, es wird warm).
+Until then it plays through an emulator: slower, and busy scenes can stutter.	Bis dahin läuft es über einen Emulator: langsamer, und volle Szenen können ruckeln.
+With A Windows PC (Recommended)	Mit einem Windows-PC (empfohlen)
+On This Phone (About 25 Minutes)	Auf diesem Handy (etwa 25 Minuten)
+Play Now With The Emulator	Jetzt mit dem Emulator spielen
+Get {} Ready On A Windows PC	{} auf einem Windows-PC vorbereiten
+1. In FullDex on your PC, open {}'s Game Options and choose Put On My Phone.	1. Öffne in FullDex auf deinem PC die Spieloptionen von {} und wähle Auf mein Handy.
+2. Copy the file it makes into your ROMs folder here.	2. Kopiere die erstellte Datei hier in deinen ROM-Ordner.
+3. FullDex finds it by itself and {} runs at full speed.	3. FullDex findet sie von selbst und {} läuft mit voller Geschwindigkeit.
+Copy {}.so to your phone, into the same folder as your ROMs (USB cable, Google Drive, anything).	Kopiere {}.so auf dein Handy, in denselben Ordner wie deine ROMs (USB-Kabel, Google Drive, egal wie).
+Copy the folder {} to your phone, into the same folder as your ROMs (USB cable, Google Drive, anything).	Kopiere den Ordner {} auf dein Handy, in denselben Ordner wie deine ROMs (USB-Kabel, Google Drive, egal wie).
+FullDex on your phone finds it by itself and the game runs at full speed.	FullDex auf deinem Handy findet sie von selbst und das Spiel läuft mit voller Geschwindigkeit.
+ADDING {} TO FULLDEX (ONE TIME, ABOUT 2 GB): THEN IT BUILDS	{} WIRD ZU FULLDEX HINZUGEFÜGT (EINMALIG, ETWA 2 GB): DANACH WIRD ES ERSTELLT
+{}: NOT A 3DS GAME FULLDEX PLAYS (X, Y, OMEGA RUBY, ALPHA SAPPHIRE, SUN, MOON, ULTRA SUN, ULTRA MOON)	{}: KEIN VON FULLDEX UNTERSTÜTZTES 3DS-SPIEL (X, Y, OMEGA RUBY, ALPHA SAPPHIRE, SUN, MOON, ULTRA SUN, ULTRA MOON)
+THAT FILE IS NOT A 3DS GAME FULLDEX PLAYS	DIESE DATEI IST KEIN VON FULLDEX UNTERSTÜTZTES 3DS-SPIEL
+ADDING {} TO FULLDEX (ONE TIME, ABOUT 4 GB): THEN IT BUILDS	{} WIRD ZU FULLDEX HINZUGEFÜGT (EINMALIG, ETWA 4 GB): DANACH WIRD ES ERSTELLT
+ADDING {} TO FULLDEX (ONE TIME, ABOUT 2 GB): IT STARTS WHEN READY	{} WIRD ZU FULLDEX HINZUGEFÜGT (EINMALIG, ETWA 2 GB): ES STARTET, SOBALD ES BEREIT IST
+ADDING {} TO FULLDEX (ONE TIME, ABOUT 4 GB): IT STARTS WHEN READY	{} WIRD ZU FULLDEX HINZUGEFÜGT (EINMALIG, ETWA 4 GB): ES STARTET, SOBALD ES BEREIT IST
+Add ROM	ROM hinzufügen
+ADD ROM	ROM HINZUFÜGEN
+{}: ADD YOUR .3DS DUMP TO YOUR ROMS FOLDER	{}: LEGE DEINEN .3DS-DUMP IN DEINEN ROM-ORDNER
+{}: ADD YOUR DS ROM TO YOUR ROMS FOLDER	{}: LEGE DEINE DS-ROM IN DEINEN ROM-ORDNER
+ROMS FOLDER	ROM-ORDNER
+WHERE FULLDEX LOOKS FOR YOUR ROMS, AND IN THE FOLDERS INSIDE IT.	WO FULLDEX NACH DEINEN ROMS SUCHT, AUCH IN DEN ORDNERN DARIN.
+CHOOSE TO PICK ANOTHER FOLDER.	WÄHLEN, UM EINEN ANDEREN ORDNER ZU NEHMEN.
+THE ROMS PAGE HAS THIS TOO.	DIE ROMS-SEITE KANN DAS AUCH.
+# 1.7.1: file, shortcut, 3DS setup and cloud messages
+A FILE IS BLOCKED BY {}	EINE DATEI WIRD BLOCKIERT DURCH {}
+CANNOT CHECK {}	{} KANN NICHT GEPRÜFT WERDEN
+CANNOT COPY INTO LINKED PATH {}	KANN NICHT IN DEN VERKNÜPFTEN PFAD {} KOPIEREN
+CANNOT COPY LINKED PATH {}	VERKNÜPFTER PFAD {} KANN NICHT KOPIERT WERDEN
+CANNOT COPY LINKED OR UNREADABLE PATH {}	VERKNÜPFTER ODER UNLESBARER PFAD {} KANN NICHT KOPIERT WERDEN
+CANNOT MAKE {}	{} KANN NICHT ERSTELLT WERDEN
+CANNOT READ {}	{} KANN NICHT GELESEN WERDEN
+CANNOT READ THE CURRENT SAVES FOLDER	DER AKTUELLE SPIELSTANDORDNER KANN NICHT GELESEN WERDEN
+CANNOT READ THE CURRENT FOLDER	DER AKTUELLE ORDNER KANN NICHT GELESEN WERDEN
+CANNOT RESOLVE THAT FOLDER	DIESER ORDNER KANN NICHT GEFUNDEN WERDEN
+CHOOSE A FOLDER OUTSIDE THE CURRENT FOLDER	WÄHLE EINEN ORDNER AUSSERHALB DES AKTUELLEN ORDNERS
+COULD NOT COPY {}	{} KONNTE NICHT KOPIERT WERDEN
+NOT MOVED: CANNOT READ ALL CURRENT FILES	NICHT VERSCHOBEN: NICHT ALLE AKTUELLEN DATEIEN LESBAR
+NOT MOVED: SOURCE AND DESTINATION ARE THE SAME FILE: {}	NICHT VERSCHOBEN: QUELLE UND ZIEL SIND DIESELBE DATEI: {}
+NO DESKTOP SHORTCUT FOR THIS GAME	KEINE DESKTOP-VERKNÜPFUNG FÜR DIESES SPIEL
+COULD NOT REMOVE THE APP SHORTCUT	APP-VERKNÜPFUNG KONNTE NICHT ENTFERNT WERDEN
+COULD NOT REMOVE THE APPS MENU SHORTCUT	VERKNÜPFUNG IM APP-MENÜ KONNTE NICHT ENTFERNT WERDEN
+COULD NOT REMOVE THE DESKTOP SHORTCUT	DESKTOP-VERKNÜPFUNG KONNTE NICHT ENTFERNT WERDEN
+COULD NOT REMOVE THE SHORTCUT	VERKNÜPFUNG KONNTE NICHT ENTFERNT WERDEN
+REMOVED FROM YOUR APPS MENU	AUS DEINEM APP-MENÜ ENTFERNT
+REMOVED FROM YOUR APPS MENU AND DESKTOP	AUS DEINEM APP-MENÜ UND VOM DESKTOP ENTFERNT
+COULDN'T CHECK ITS PREPARATION RESULT	DAS ERGEBNIS DER VORBEREITUNG KONNTE NICHT GEPRÜFT WERDEN
+COULDN'T READ ITS PREPARATION OUTPUT	DIE AUSGABE DER VORBEREITUNG KONNTE NICHT GELESEN WERDEN
+CANNOT READ THE SAVE IN THE SYNC FOLDER	DER SPIELSTAND IM SYNCHRONISIERUNGSORDNER KANN NICHT GELESEN WERDEN
+CLOUD SAVES ARE STILL BUSY: THIS GAME WILL NOT SYNC THIS SESSION	CLOUD-SPIELSTÄNDE SIND NOCH BESCHÄFTIGT: DIESES SPIEL WIRD IN DIESER SITZUNG NICHT SYNCHRONISIERT
+# 1.7.1: first start setup and Add ROMs
+Welcome To FullDex	Willkommen bei FullDex
+A few quick questions to set FullDex up for this device. Every answer can be changed later in Settings.	Ein paar kurze Fragen, um FullDex für dieses Gerät einzurichten. Jede Antwort kann später in den Einstellungen geändert werden.
+Start	Los geht's
+Skip For Now	Jetzt überspringen
+Your Screens	Deine Bildschirme
+Does this device have a second screen, like the AYN Thor or the Ayaneo Flip DS?	Hat dieses Gerät einen zweiten Bildschirm, wie das AYN Thor oder das Ayaneo Flip DS?
+One Screen	Ein Bildschirm
+Two Screens	Zwei Bildschirme
+The DS Screens	Die DS-Bildschirme
+How should a DS game's two screens be shown?	Wie sollen die zwei Bildschirme eines DS-Spiels gezeigt werden?
+One Widescreen Picture (Recommended)	Ein Breitbild (empfohlen)
+Side By Side	Nebeneinander
+One Above The Other	Übereinander
+Your Screen	Dein Bildschirm
+DS games can fill your screen, or keep the DS's own shape with bars at the sides.	DS-Spiele können deinen Bildschirm füllen oder die Form des DS behalten, mit Rändern an den Seiten.
+Fill My Screen (Recommended)	Bildschirm füllen (empfohlen)
+Keep The DS Shape (4:3)	DS-Form behalten (4:3)
+How You Play	Wie du spielst
+What will you mostly play with? With a controller, the right stick can move a cursor on the touch screen.	Womit spielst du meistens? Mit einem Controller kann der rechte Stick einen Zeiger auf dem Touchscreen bewegen.
+Touch Screen	Touchscreen
+Controller	Controller
+Keyboard And Mouse	Tastatur und Maus
+Add Your Games	Deine Spiele hinzufügen
+Done	Fertig
+Add ROMs	ROMs hinzufügen
+Put your ROMs (.nds, .gba and .3ds files) in a folder on this device, then choose that folder. They show up here by themselves.	Lege deine ROMs (.nds-, .gba- und .3ds-Dateien) in einen Ordner auf diesem Gerät und wähle dann diesen Ordner. Sie erscheinen hier von selbst.
+Put your ROMs in the roms folder beside FullDex on your SD card. They show up here by themselves.	Lege deine ROMs in den roms-Ordner neben FullDex auf deiner SD-Karte. Sie erscheinen hier von selbst.
+Put your ROMs (.nds, .gba and .3ds files) in your ROMs folder, or choose another. They show up here by themselves.	Lege deine ROMs (.nds-, .gba- und .3ds-Dateien) in deinen ROM-Ordner oder wähle einen anderen. Sie erscheinen hier von selbst.
+SET UP AGAIN	NEU EINRICHTEN
+THE FIRST START'S QUESTIONS AGAIN: YOUR SCREENS, THE PICTURE'S SHAPE, HOW YOU PLAY AND WHERE YOUR ROMS GO.	DIE FRAGEN DES ERSTEN STARTS NOCHMAL: DEINE BILDSCHIRME, DIE FORM DES BILDES, WIE DU SPIELST UND WO DEINE ROMS LIEGEN.
+Game Info	Spielinfo
+File, size, CRC32 and SHA-1, for a question or a bug report	Datei, Größe, CRC32 und SHA-1, für eine Frage oder einen Fehlerbericht
+Save As A Text File	Als Textdatei speichern
+Saved as {}, in the exports folder beside your saves.	Gespeichert als {}, im Ordner exports neben deinen Spielständen.
+Could not save it in the exports folder.	Konnte nicht im Ordner exports gespeichert werden.
+Not found	Nicht gefunden
+Backups	Sicherungen
+Quick Save	Schnellspeicher
+Saves Location	Speicherort
+A Word: Turbo, Rebind, Language...	Ein Wort: Turbo, Belegung, Sprache ...
+Search Settings	Einstellungen durchsuchen
+# Spotlight and Handheld layouts
+Spotlight	Rampenlicht
+Handheld	Handheld
+Tiles	Kacheln
+Last Played	Zuletzt gespielt
+Today	Heute
+Yesterday	Gestern
+{#} Days Ago	Vor {#} Tagen
+Trainer {}	Trainer {}
+{#} Caught	{#} gefangen
+1 Hour Played	1 Stunde gespielt
+1 Minute Played	1 Minute gespielt
+{#} Hours Played	{#} Stunden gespielt
+{#} Minutes Played	{#} Minuten gespielt
+{#} Caught In All Games	{#} gefangen in allen Spielen
+Library	Bibliothek
+Add And Manage ROMs	ROMs hinzufügen und verwalten
+Controls, Screens And Sound	Steuerung, Bildschirme und Ton
+Layout And Themes	Layout und Designs
+Help And Credits	Hilfe und Mitwirkende
+Trade And Move Pokémon	Pokémon tauschen und verschieben
+All Games	Alle Spiele
+How the home screen is set out. Sidebar has Continue Playing above the games. Grid Only hides that banner and uses the space for more rows. Tiles has a game carousel. Spotlight has your games in a row along the top, the chosen one filling the screen. Handheld has two rows of games and round buttons, with All Games for the rest. Choose it to switch, or use left and right.	Wie der Startbildschirm aufgebaut ist. Seitenleiste zeigt Weiterspielen über den Spielen. Nur Raster blendet dieses Banner aus und nutzt den Platz für mehr Reihen. Kacheln hat ein Spielekarussell. Rampenlicht zeigt deine Spiele in einer Reihe oben, das gewählte füllt den Bildschirm. Handheld hat zwei Reihen Spiele und runde Tasten, mit Alle Spiele für den Rest. Wähle es zum Wechseln oder nutze links und rechts.
+Last Played {}	Zuletzt gespielt: {}
+Time Played	Spielzeit
+{#} Hours	{#} Stunden
+1 Hour	1 Stunde
+{#} Minutes	{#} Minuten
+Pokédex	Pokédex
+Finding a cover on SteamGridDB	Suche ein Cover auf SteamGridDB
+Loading the Theme Gallery	Lade die Theme-Galerie
+Today, {}	Heute, {}
+Yesterday, {}	Gestern, {}
+To add an HD texture pack, drag its folder or zip file onto this window.	Um ein HD-Texturpaket hinzuzufügen, zieh seinen Ordner oder seine ZIP-Datei auf dieses Fenster.
+Remove The Texture Packs	Texturpakete entfernen
+HD texture pack {}: checking it	HD-Texturpaket {}: wird geprüft
+HD texture pack {}: no pictures in it	HD-Texturpaket {}: keine Bilder darin
+HD texture pack {}: {#} pictures	HD-Texturpaket {}: {} Bilder
+Adding the HD texture packs	HD-Texturpakete werden hinzugefügt
+Also added the HD texture packs: {#} pictures.	Außerdem wurden die HD-Texturpakete hinzugefügt: {} Bilder.
+Copy the folder {}-hd-textures beside it: the game finds its HD textures there.	Kopiere den Ordner {}-hd-textures daneben: dort findet das Spiel seine HD-Texturen.
+Couldn't add the HD texture pack. Is there room for it?	Das HD-Texturpaket konnte nicht hinzugefügt werden. Ist genug Platz dafür?
+Preparing {}	{} wird vorbereitet
+Couldn't Prepare {}	{} konnte nicht vorbereitet werden
+{} Is Ready	{} ist bereit
+The one-time setup is done. The game is starting.	Die einmalige Einrichtung ist fertig. Das Spiel startet.
+A one-time setup so the game runs at full speed. It starts by itself when it is done.	Eine einmalige Einrichtung, damit das Spiel mit voller Geschwindigkeit läuft. Es startet von selbst, wenn sie fertig ist.
+Copying the dump	Dump wird kopiert
+Unpacking the compiler	Compiler wird entpackt
+Getting ready	Wird vorbereitet
+Translating the game's code	Der Code des Spiels wird übersetzt
+Building the game's code	Der Code des Spiels wird erstellt
+Finishing	Abschluss
+Working out the time left	Restzeit wird berechnet
+About {#} hours left	Noch etwa {} Stunden
+{#} of {#} files	{} von {} Dateien
+Elapsed {}	Vergangen: {}
+# 3DS: an HD texture pack for playing here (game options, HD Texture Pack), and Put On My Switch / Phone's drop line
+HD Texture Pack	HD-Texturpaket
+HD Texture Pack For {}	HD-Texturpaket für {}
+An HD texture pack swaps the game's textures for sharper ones made by fans.	Ein HD-Texturpaket ersetzt die Texturen des Spiels durch schärfere, die Fans gemacht haben.
+It is optional: {} plays as normal without one.	Es ist freiwillig: {} läuft auch ohne eins ganz normal.
+To add one, drag the pack's folder or zip file onto this window.	Um eins hinzuzufügen, zieh den Ordner oder die ZIP-Datei des Pakets auf dieses Fenster.
+Turn it off at any time in the game's menu: 3DS, HD textures.	Ausschalten kannst du es jederzeit im Menü des Spiels: 3DS, HD-Texturen.
+Looking for an installed pack	Suche nach einem installierten Paket
+No HD texture pack installed	Kein HD-Texturpaket installiert
+Installed: {#} pictures	Installiert: {} Bilder
+Add The Pack	Paket hinzufügen
+Remove The Installed Pack	Installiertes Paket entfernen
+Clear The Dropped Packs	Abgelegte Pakete verwerfen
+Removing The HD Texture Pack	HD-Texturpaket wird entfernt
+Adding The HD Texture Pack	HD-Texturpaket wird hinzugefügt
+A big pack takes a minute or two.	Ein großes Paket dauert ein, zwei Minuten.
+{#} of {#} pictures	{} von {} Bildern
+HD Texture Pack Removed	HD-Texturpaket entfernt
+{} plays with its own textures again.	{} läuft wieder mit seinen eigenen Texturen.
+{} Has Its HD Textures	{} hat seine HD-Texturen
+Added {#} pictures. You see them the next time you play {}.	{} Bilder hinzugefügt. Du siehst sie, wenn du das nächste Mal {} spielst.
+Couldn't remove the HD texture pack. Is the game still open?	Das HD-Texturpaket konnte nicht entfernt werden. Ist das Spiel noch offen?
+Optional: drag an HD texture pack's folder or zip file onto this window to add it.	Optional: Zieh den Ordner oder die ZIP-Datei eines HD-Texturpakets auf dieses Fenster, um es hinzuzufügen.
+# Android, a 3DS game: Launch With OpenGL (#323), and the notes its start gives
+Launch With OpenGL	Mit OpenGL starten
+THIS VERSION OF THE 3DS GAMES CANNOT LAUNCH WITH OPENGL	DIESE VERSION DER 3DS-SPIELE KANN NICHT MIT OPENGL STARTEN
+STARTING WITH OPENGL	STARTET MIT OPENGL
+WAIT FOR THE GAME TO FINISH	WARTE, BIS DAS SPIEL FERTIG IST
+CHOOSE THE GAME ONCE FIRST: THAT ADDS IT TO FULLDEX	WÄHLE DAS SPIEL ZUERST EINMAL AUS: DAMIT KOMMT ES IN FULLDEX
+Christmas Snow	Weihnachtsschnee
+Snow on the game list in December, with a snowflake button beside Search	Schnee auf der Spieleliste im Dezember, mit einer Schneeflocken-Taste neben der Suche
+In December, snow falls on the game list's background and slowly builds up behind the cards.	Im Dezember fällt Schnee auf den Hintergrund der Spieleliste und sammelt sich langsam hinter den Karten.
+On: a snowflake button sits beside Search to stop the snow and start it again. Off: no snow and no button, all year. Choose it to switch.	An: Eine Schneeflocken-Taste neben der Suche hält den Schnee an und lässt ihn wieder fallen. Aus: kein Schnee und keine Taste, das ganze Jahr. Wähle es zum Umschalten.
+Saves	Spielstände
+Regions	Regionen
+View	Ansicht
+Unseen	Ungesehen
+Seen	Gesehen
+Caught	Gefangen
+Grid	Raster
+List	Liste
+Counted	Gezählt
+Not Counted	Nicht gezählt
+A ROM hack	Ein ROM-Hack
+Can't be read	Nicht lesbar
+None to show	Nichts anzuzeigen
+Not seen yet	Noch nicht gesehen
+Caught in	Gefangen in
+Seen in	Gesehen in
+HP	KP
+Attack	Angriff
+Defense	Verteidigung
+Sp. Atk	Sp.-Angr.
+Sp. Def	Sp.-Vert.
+Speed	Initiative
+type:Normal	Normal
+type:Fighting	Kampf
+type:Flying	Flug
+type:Poison	Gift
+type:Ground	Boden
+type:Rock	Gestein
+type:Bug	Käfer
+type:Ghost	Geist
+type:Steel	Stahl
+type:Fire	Feuer
+type:Water	Wasser
+type:Grass	Pflanze
+type:Electric	Elektro
+type:Psychic	Psycho
+type:Ice	Eis
+type:Dragon	Drache
+type:Dark	Unlicht
+type:Fairy	Fee
+dex:caught	gefangen
+dex:seen	gesehen
+dex:in all	insgesamt
+Partial	Unvollständig
+From:	Aus:
+Left out:	Nicht gezählt:
+Combined Pokédex ideas (PR #169)	Ideen für den gemeinsamen Pokédex (PR #169)
+No saves found yet	Noch keine Spielstände
+Choose which saves count in the Pokédex. A save that isn't yours, or a test, can be left out.	Wähle, welche Spielstände im Pokédex zählen. Ein fremder Spielstand oder ein Test kann ausgelassen werden.
+A save found later counts until you say otherwise.	Ein später gefundener Spielstand zählt, bis du es änderst.
+A counted save can't be read, so the counts are partial.	Ein gezählter Spielstand ist nicht lesbar, die Zahlen sind daher unvollständig.
+Choose which regions count in the National total. A region left out is still shown on its own.	Wähle, welche Regionen im nationalen Gesamtwert zählen. Eine ausgelassene Region wird weiter einzeln gezeigt.
+None caught yet	Noch keins gefangen
+Play (Native)	Spielen (nativ)
+Play (Emulator)	Spielen (Emulator)
+Delete Native Build	Native Version löschen
+Delete {}'s Native Build?	Native Version von {} löschen?
+FullDex goes back to playing {} in the emulator, as it did before it was built. Your save stays. Put On This PC builds it again whenever you like.	FullDex spielt {} wieder im Emulator, wie vor dem Erstellen. Dein Spielstand bleibt. Mit „Auf diesen PC“ kannst du es jederzeit neu erstellen.
+THE PATCH IS TOO LARGE	DER PATCH IST ZU GROSS
+NONE OF YOUR ROMS IS THE DUMP THIS PATCH WAS MADE FOR	KEINE IHRER ROMS IST DER DUMP, FÜR DEN DIESER PATCH ERSTELLT WURDE
+Patch: {}	PATCH: {}
+Choose your ROMs (.nds, .gba, .gb or .zip) from Files, iCloud Drive or another app, or open one with FullDex. They can also go in the Files app: On My iPhone (or iPad) > Pokemon Fulldex > roms.	Wähle deine ROMs (.nds, .gba, .gb oder .zip) aus Dateien, iCloud Drive oder einer anderen App, oder öffne eine mit FullDex. Sie können auch in die Dateien-App: Auf meinem iPhone (oder iPad) > Pokemon Fulldex > roms.
+Choose ROMs	ROMs auswählen
+Add Games To This Tab From A Game's Menu (Tap A Game)	Füge Spiele über das Spielmenü zu diesem Tab hinzu (auf ein Spiel tippen)
+Add Games To Home From A Game's Menu (Tap A Game)	Füge Spiele über das Spielmenü zu Start hinzu (auf ein Spiel tippen)
+A link that starts this game is copied. In the Shortcuts app, make a new shortcut with the Open URLs action, paste the link, then choose Add to Home Screen from the shortcut's menu.	Ein Link, der dieses Spiel startet, ist kopiert. Erstelle in der Kurzbefehle-App einen neuen Kurzbefehl mit der Aktion „URLs öffnen“, füge den Link ein und wähle dann im Menü des Kurzbefehls „Zum Home-Bildschirm“.
+Open Shortcuts	Kurzbefehle öffnen
+Tap a row to change it, or drag its slider.	Tippe auf eine Zeile, um sie zu ändern, oder ziehe ihren Regler.
+Tap Picture to choose one of your photos.	Tippe auf Bild, um eines deiner Fotos zu wählen.
+The code is copied and Google's page is open: paste the code there, allow Fulldex, then come back.	Der Code ist kopiert und Googles Seite ist offen: füge den Code dort ein, erlaube Fulldex und komm dann zurück.
+Save Folder	Spielstand-Ordner
+No Other Game Folders	Keine anderen Spielordner
+Not For This Game	Nicht für dieses Spiel
+Save Folder Changed	Spielstand-Ordner geändert
+Bank	Bank
+Boxes	Boxen
+The Bank keeps your Pokémon outside your games, in the saves folder. A Pokémon leaves it only for a game of its own generation or a newer one.	Die Bank bewahrt deine Pokémon außerhalb deiner Spiele im Spielstand-Ordner auf. Ein Pokémon verlässt sie nur in ein Spiel seiner Generation oder einer neueren.
+{} moved to {} ({}). The game's save was backed up first.	{} wurde nach {} verschoben ({}). Der Spielstand wurde vorher gesichert.
+{} moved to {} ({}). Both saves were backed up first.	{} wurde nach {} verschoben ({}). Beide Spielstände wurden vorher gesichert.
+THERE IS NO ROOM IN THE BANK	IN DER BANK IST KEIN PLATZ MEHR
+POKEMON EVOLVE IN A GAME, NOT IN THE BANK	POKÉMON ENTWICKELN SICH IM SPIEL, NICHT IN DER BANK
+THE BANK KEEPS POKEMON: IT DOES NOT TRADE THEM	DIE BANK BEWAHRT POKÉMON AUF: SIE TAUSCHT SIE NICHT
+Summary	Übersicht
+Close Summary	Übersicht schließen
+Copy As Showdown Text	Als Showdown-Text kopieren
+Nature	Wesen
+Ability	Fähigkeit
+Item	Item
+Met	Getroffen
+Stats	Werte
+Moves	Attacken
+IV	DV
+EV	FP
+Lv	Lv.
+Shiny	Schillernd
+Sort By Number	Nach Nummer sortieren
+Sort By Level	Nach Level sortieren
+Sort By IVs	Nach DV sortieren
+Sort By Type	Nach Typ sortieren
+The box is sorted.	Die Box ist sortiert.
+The box is sorted. The save was backed up first.	Die Box ist sortiert. Der Spielstand wurde vorher gesichert.
+Could not sort the box. {}	Die Box konnte nicht sortiert werden. {}
+Copied as Showdown text, and saved in the showdown folder.	Als Showdown-Text kopiert und im Ordner showdown gespeichert.
+Saved as Showdown text in the showdown folder.	Als Showdown-Text im Ordner showdown gespeichert.
+Could not save the Showdown text.	Der Showdown-Text konnte nicht gespeichert werden.
+An egg has no Showdown text.	Ein Ei hat keinen Showdown-Text.
+CHOOSE A BOX TO SORT	WÄHLE EINE BOX ZUM SORTIEREN
+IVs / EVs	DV / FP
+Sort This Box	Diese Box sortieren
+Select	Auswählen
+Unselect	Abwählen
+Clear Selection	Auswahl aufheben
+Selected	Ausgewählt
+Move {} Selected To {}	{} ausgewählte nach {} verschieben
+{} Pokémon moved to {}. Both saves were backed up first.	{} Pokémon nach {} verschoben. Beide Spielstände wurden vorher gesichert.
+{} Pokémon moved to {}. The game's save was backed up first.	{} Pokémon nach {} verschoben. Der Spielstand wurde vorher gesichert.
+{} could not move.	{} konnten nicht verschoben werden.
+None of them could move there.	Keines konnte dorthin verschoben werden.
+Could not move them. {}	Sie konnten nicht verschoben werden. {}
+Owned	Im Besitz
+Not Owned	Nicht im Besitz
+Edit	Bearbeiten
+Turn On Editing	Bearbeiten einschalten
+Turn Off Editing	Bearbeiten ausschalten
+Max IVs	DV maximieren
+Clear EVs	FP zurücksetzen
+Level 100	Level 100
+Max Friendship	Freundschaft maximieren
+Next Nature	Nächstes Wesen
+Other Ability	Andere Fähigkeit
+Nothing Looks Wrong	Nichts sieht falsch aus
+Changed.	Geändert.
+Changed. The save was backed up first.	Geändert. Der Spielstand wurde vorher gesichert.
+Could not change it. {}	Es konnte nicht geändert werden. {}
+Editing is off. Pokémon changed here may not be allowed in online battles or trades.	Bearbeiten ist aus. Hier geänderte Pokémon sind in Online-Kämpfen oder -Tauschen eventuell nicht erlaubt.
+Editing is on. The save is backed up before each change.	Bearbeiten ist an. Der Spielstand wird vor jeder Änderung gesichert.
+Editing is off.	Bearbeiten ist aus.
+An IV above 31	Ein DV über 31
+An EV above 255	Ein FP über 255
+More than 510 EVs in all	Mehr als 510 FP insgesamt
+A level outside 1 to 100	Ein Level außerhalb von 1 bis 100
+A level below the one it was met at	Ein Level unter dem beim Treffen
+The same move twice	Dieselbe Attacke zweimal
+No first move	Keine erste Attacke
+A Pokémon this game does not have	Ein Pokémon, das es in diesem Spiel nicht gibt
+Mystery Gift	Geheimgeschehen
+Wonder Cards from the mystery-gift folder beside your saves	Wunderkarten aus dem Ordner mystery-gift neben deinen Spielständen
+Open Mystery Gift Folder	Ordner für Geheimgeschehen öffnen
+There is no save for {} yet: play it and save once, then add a gift.	Für {} gibt es noch keinen Spielstand: spiele und speichere einmal, dann füge ein Geschenk hinzu.
+There is no Wonder Card for this game in the mystery-gift folder beside your saves. Put Wonder Card files there (.pcd or .wc4 for Diamond, Pearl, Platinum, HeartGold and SoulSilver; .pgf for Black, White, Black 2 and White 2), then choose Mystery Gift again.	Im Ordner mystery-gift neben deinen Spielständen ist keine Wunderkarte für dieses Spiel. Lege dort Wunderkarten-Dateien ab (.pcd oder .wc4 für Diamant, Perl, Platin, HeartGold und SoulSilver; .pgf für Schwarz, Weiß, Schwarz 2 und Weiß 2) und wähle dann erneut Geheimgeschehen.
+Choose a Wonder Card. {} gets it as Mystery Gift gives it: the deliveryman hands it over. Your save is backed up first.	Wähle eine Wunderkarte. {} bekommt sie wie per Geheimgeschehen: der Bote überreicht sie. Dein Spielstand wird vorher gesichert.
+Choose a Wonder Card. {} gets it as Mystery Gift gives it: the deliveryman hands it over. Your save is backed up first, and goes up to the cloud.	Wähle eine Wunderkarte. {} bekommt sie wie per Geheimgeschehen: der Bote überreicht sie. Dein Spielstand wird vorher gesichert und in die Cloud geladen.
+{} is waiting for you: the deliveryman hands it over. Your save before it is in the backups.	{} wartet auf dich: der Bote überreicht es. Dein Spielstand von vorher ist in den Sicherungen.
+No gift added: {}	Kein Geschenk hinzugefügt: {}
+Rename Box	Box umbenennen
+Nickname	Spitzname
+BOX NAME	BOXNAME
+The Box's Name	Der Name der Box
+The Pokémon's Nickname	Der Spitzname des Pokémon
+The box is renamed.	Die Box ist umbenannt.
+Could not rename it. {}	Es konnte nicht umbenannt werden. {}
+Next Box and Previous Box go through the Bank's boxes; there is always an empty one at the end.	Nächste Box und Vorherige Box blättern durch die Boxen der Bank; am Ende ist immer eine leere.
+Nuzlocke Report	Nuzlocke-Bericht
+Where each Pokémon was met: the first in each place, and the rest	Wo jedes Pokémon getroffen wurde: das erste an jedem Ort und die übrigen
+Saved as {}	Gespeichert als {}
+Could not save the report.	Der Bericht konnte nicht gespeichert werden.
+The Hub cannot read this save's Pokémon, or it has none yet.	Der Hub kann die Pokémon dieses Spielstands nicht lesen, oder er hat noch keine.
+{} Pokémon met in {} places.	{} Pokémon an {} Orten getroffen.
+Trainer Card	Trainerpass
+Name, ID, money, badges and time played; money and items with editing on	Name, ID, Geld, Orden und Spielzeit; Geld und Items mit eingeschaltetem Bearbeiten
+ID {}	ID {}
+Money {}	Geld {}
+Badges {}	Orden {}
+Played {}	Gespielt {}
+{} items of {} kinds	{} Items von {} Arten
+To change money or items, turn on editing: Move Pokémon, a Pokémon's Summary, Edit.	Um Geld oder Items zu ändern, schalte Bearbeiten ein: Pokémon verschieben, die Übersicht eines Pokémon, Bearbeiten.
+Max Money	Geld maximieren
+Refill Items	Items auffüllen
+Money set to the most. Your save before it is in the backups.	Geld auf das Maximum gesetzt. Dein Spielstand von vorher ist in den Sicherungen.
+{} items refilled to 99. Your save before it is in the backups.	{} Items auf 99 aufgefüllt. Dein Spielstand von vorher ist in den Sicherungen.
+Every item is at 99 already.	Alle Items sind schon bei 99.
+Not changed: {}	Nicht geändert: {}
+The Hub cannot read this save's trainer card.	Der Hub kann den Trainerpass dieses Spielstands nicht lesen.
+Pick Up	Aufnehmen
+Put Here	Hier ablegen
+Put Back	Zurücklegen
+Holding {}: choose where it goes.	Du hältst {}: wähle, wohin es kommt.
+{} moved.	{} verschoben.
+{} moved. The saves were backed up first.	{} verschoben. Die Spielstände wurden vorher gesichert.
+Enter: put it here	Enter: hier ablegen
+Esc: put it back	Esc: zurücklegen
+Enter: pick up	Enter: aufnehmen
+Right: more	Rechts: mehr
+Right Box	Rechte Box
+Left Box	Linke Box
+An Empty Place	Ein freier Platz
+Enter puts {} here.	Enter legt {} hier ab.
+Pick a Pokémon up with Enter and put it down here, in this game or the other.	Nimm ein Pokémon mit Enter auf und lege es hier ab, in diesem Spiel oder im anderen.
+THE PARTY IS ARRANGED IN THE GAME	DAS TEAM WIRD IM SPIEL SORTIERT
+Looks Right	Sieht richtig aus
+Check It	Prüfen
+Game Tools	Spielwerkzeuge
+Mystery Gift, Trainer Card, Nuzlocke Report and backups	Geheimgeschehen, Trainerpass, Nuzlocke-Bericht und Sicherungen
+{} Games	{} Spiele
+{} Game	{} Spiel
+Each game's own tools: give it a Mystery Gift from your Wonder Card files, see its Trainer Card, make a Nuzlocke Report of where every Pokémon was met, and go back to a backup.	Die Werkzeuge jedes Spiels: gib ihm ein Geheimgeschehen aus deinen Wunderkarten-Dateien, sieh dir seinen Trainerpass an, erstelle einen Nuzlocke-Bericht, wo jedes Pokémon getroffen wurde, und kehre zu einer Sicherung zurück.
+Open it to choose a game.	Öffne es, um ein Spiel zu wählen.
+No game has a save yet	Noch kein Spiel hat einen Spielstand
+Choose a game for its tools: Mystery Gift, the Trainer Card, the Nuzlocke Report, and its backups, exports and imports.	Wähle ein Spiel für seine Werkzeuge: Geheimgeschehen, den Trainerpass, den Nuzlocke-Bericht und seine Sicherungen, Exporte und Importe.
+Changing money or items needs editing turned on (Move Pokémon, a Pokémon, Edit). Each save is backed up before anything is written.	Geld oder Items ändern braucht eingeschaltetes Bearbeiten (Pokémon verschieben, ein Pokémon, Bearbeiten). Jeder Spielstand wird vorher gesichert.
+A ROM hack's save is only read here: its items and data can be its own.	Der Spielstand eines ROM-Hacks wird hier nur gelesen: seine Items und Daten können eigene sein.
+Your Pokémon in every game and the Bank: move, sort, check and edit	Deine Pokémon aus jedem Spiel und der Bank: verschieben, sortieren, prüfen und bearbeiten
+Your Pokémon in every game and the Bank, box by box: pick one up and put it down in another game, the Bank or another box; see its summary; sort and edit.	Deine Pokémon aus jedem Spiel und der Bank, Box für Box: nimm eins auf und lege es in einem anderen Spiel, der Bank oder einer anderen Box ab; sieh dir seine Übersicht an; sortiere und bearbeite.
+Changing money or items needs editing turned on (Bank, a Pokémon, Edit). Each save is backed up before anything is written.	Geld oder Items ändern braucht eingeschaltetes Bearbeiten (Bank, ein Pokémon, Bearbeiten). Jeder Spielstand wird vorher gesichert.
+To change money or items, turn on editing: Bank, a Pokémon, Edit.	Um Geld oder Items zu ändern, schalte Bearbeiten ein: Bank, ein Pokémon, Bearbeiten.
+A ROM hack's save is only looked at here: its Pokémon can't be picked up.	Der Spielstand eines ROM-Hacks wird hier nur angesehen: seine Pokémon können nicht aufgenommen werden.
+The save did not read back as written, so it was put back as it was	Der Spielstand ließ sich nicht wie geschrieben zurücklesen und wurde deshalb wiederhergestellt
+The save did not read back as written: restore its backup	Der Spielstand ließ sich nicht wie geschrieben zurücklesen: Stelle seine Sicherung wieder her
+Snapshots	Schnappschüsse
+None yet: copies you keep until you delete them	Noch keine: Kopien, die bleiben, bis du sie löschst
+1 kept	1 behalten
+{} kept	{} behalten
+Take A Snapshot	Schnappschuss machen
+Go Back To {}	Zurück zu {}
+Go Back To {}?	Zurück zu {}?
+A snapshot is a copy of this save that stays until you delete it, while backups come and go. Take one before a big choice and go back to it at any time.	Ein Schnappschuss ist eine Kopie dieses Spielstands, die bleibt, bis du sie löschst, während Sicherungen kommen und gehen. Mach einen vor einer großen Entscheidung und kehre jederzeit dahin zurück.
+There is no save to take a snapshot of yet.	Es gibt noch keinen Spielstand für einen Schnappschuss.
+Could not take a snapshot.	Schnappschuss nicht möglich.
+Snapshot taken. It stays in the snapshots folder beside your saves until you delete it.	Schnappschuss gemacht. Er bleibt im Ordner snapshots neben deinen Spielständen, bis du ihn löschst.
+That snapshot is not there any more.	Dieser Schnappschuss ist nicht mehr da.
+The snapshot cannot be read.	Der Schnappschuss kann nicht gelesen werden.
+Your save as it is now goes to the backups first, so Restore A Backup can bring it back.	Dein jetziger Spielstand kommt zuerst in die Sicherungen, damit „Sicherung wiederherstellen“ ihn zurückholen kann.
+Not restored: your save could not be backed up first.	Nicht wiederhergestellt: Dein Spielstand konnte vorher nicht gesichert werden.
+Not restored: {}	Nicht wiederhergestellt: {}
+Back to the snapshot from {}. Your save before it is in the backups.	Zurück beim Schnappschuss vom {}. Dein Spielstand davor ist in den Sicherungen.
+Copy {} Selected To {}	{} ausgewählte nach {} kopieren
+{} Pokémon copied to {}.	{} Pokémon nach {} kopiert.
+{} Pokémon copied to {}. The save there was backed up first.	{} Pokémon nach {} kopiert. Der Spielstand dort wurde vorher gesichert.
+Could not copy them. {}	Sie konnten nicht kopiert werden. {}
+None of them could be copied there.	Keines konnte dorthin kopiert werden.
+{} could not be copied.	{} konnten nicht kopiert werden.
+Release {} Selected	{} ausgewählte freilassen
+Yes, Release {}	Ja, {} freilassen
+Keep Them	Behalten
+Leaves its {} behind	Lässt {} zurück
+Forgets {}	Vergisst {}
+Move it anyway?	Trotzdem verschieben?
+Yes, Move It	Ja, verschieben
+Keep It Here	Hier lassen
+Released Pokémon are gone from the save for good. It is backed up first.	Freigelassene Pokémon sind endgültig aus dem Spielstand verschwunden. Er wird vorher gesichert.
+{} Pokémon released.	{} Pokémon freigelassen.
+{} Pokémon released. The save was backed up first.	{} Pokémon freigelassen. Der Spielstand wurde vorher gesichert.
+{} could not be released.	{} konnten nicht freigelassen werden.
+Could not release them. {}	Sie konnten nicht freigelassen werden. {}
+None of them could be released. {}	Keines konnte freigelassen werden. {}
+The last Pokémon in the party cannot be released	Das letzte Pokémon im Team kann nicht freigelassen werden
+Lock This Box	Diese Box sperren
+Unlock This Box	Diese Box entsperren
+Box locked. Nothing in it can be moved, released, edited or sorted, and nothing new goes in, until you unlock it.	Box gesperrt. Nichts darin kann verschoben, freigelassen, bearbeitet oder sortiert werden, und nichts Neues kommt hinein, bis du sie entsperrst.
+Box unlocked.	Box entsperrt.
+That box is locked	Diese Box ist gesperrt
+{} (Locked)	{} (gesperrt)
+Next Wallpaper	Nächster Hintergrund
+Previous Wallpaper	Vorheriger Hintergrund
+Wallpaper {} of {}. The save was backed up first.	Hintergrund {} von {}. Der Spielstand wurde vorher gesichert.
+Could not change the wallpaper. {}	Der Hintergrund konnte nicht geändert werden. {}
+Choose A Game On The Main Screen	Wähle ein Spiel auf dem Hauptbildschirm
+Ball	Ball
+Never	Nie
+Import Showdown Text	Showdown-Text importieren
+From The Clipboard	Aus der Zwischenablage
+{} added to {}. The save was backed up first.	{} wurde zu {} hinzugefügt. Der Spielstand wurde vorher gesichert.
+Could not import it. {}	Import nicht möglich. {}
+Could not import it: {} is not known.	Import nicht möglich: {} ist unbekannt.
+Could not import it: {} is not in this game.	Import nicht möglich: {} gibt es in diesem Spiel nicht.
+Could not import it: {} is not one of its abilities.	Import nicht möglich: {} ist keine seiner Fähigkeiten.
+Choose one of your games to import into	Wähle eines deiner Spiele für den Import
+No Pokémon is named in that text	Der Text nennt kein Pokémon
+No Showdown text found. Copy a set first, or put .txt files in the showdown folder.	Kein Showdown-Text gefunden. Kopiere zuerst ein Set oder lege .txt-Dateien in den Ordner showdown.
+Change A Move	Attacke ändern
+Held Item	Getragenes Item
+Set Level	Level festlegen
+No Held Item	Kein Item
+Search Again	Erneut suchen
+Move {}: {}	Attacke {}: {}
+Nothing matches {}.	Nichts passt zu {}.
+Move	Attacke
+Part Of A Move's Name	Teil des Attackennamens
+Part Of An Item's Name	Teil des Itemnamens
+A Level From 1 To 100	Ein Level von 1 bis 100
+It already knows that move	Es kennt diese Attacke schon
+A level is 1 to 100	Ein Level liegt zwischen 1 und 100
+That move is not in this game	Diese Attacke gibt es in diesem Spiel nicht
+That item is not in this game	Dieses Item gibt es in diesem Spiel nicht
+Set IVs	DV festlegen
+Set EVs	FP festlegen
+IVs	DV
+EVs	FP
+Six Numbers In Stat Order, Or One For All	Sechs Zahlen in Statuswert-Reihenfolge oder eine für alle
+Type one number or six	Geben Sie eine Zahl oder sechs ein
+Each number is 0 to 31	Jede Zahl liegt zwischen 0 und 31
+Each number is at most 255	Jede Zahl ist höchstens 255
+Each number is at most 252	Jede Zahl ist höchstens 252
+The six add up to at most 510	Die sechs ergeben zusammen höchstens 510
+IVs And EVs	DV und FP
+Space	Leerzeichen
+Shiny, Ball And More	Schillernd, Ball und mehr
+Make It Shiny	Schillernd machen
+Make It Not Shiny	Nicht schillernd machen
+Next Ball	Nächster Ball
+Give Pokérus	Pokérus geben
+Remove Pokérus	Pokérus entfernen
+Trainer Name	Trainername
+Met Level	Fanglevel
+The Original Trainer's Name	Der Name des ursprünglichen Trainers
+The Level It Was Met At, 0 To 100	Das Level beim Fang, 0 bis 100
+A name is 1 to 7 letters	Ein Name hat 1 bis 7 Zeichen
+A name is 1 to 12 letters	Ein Name hat 1 bis 12 Zeichen
+A met level is 0 to 100	Das Fanglevel liegt zwischen 0 und 100
+This game has no balls to choose	Dieses Spiel hat keine Bälle zur Auswahl
+Met Place	Fangort
+Met Date	Fangdatum
+Part Of A Place's Name	Teil eines Ortsnamens
+Year, Month And Day, Like 2008-03-15	Jahr, Monat und Tag, etwa 2008-03-15
+That place is not in this game	Diesen Ort gibt es in diesem Spiel nicht
+This game keeps no met date	Dieses Spiel speichert kein Fangdatum
+A date is a real day from 2000 to 2099	Ein Datum ist ein echter Tag zwischen 2000 und 2099
+Check Its Moves	Attacken prüfen
+The Bank has no game to check its moves against. Check it in a game's box.	Die Bank hat kein Spiel, an dem sich die Attacken prüfen lassen. Prüfen Sie es in der Box eines Spiels.
+The Bank has no game to check its moves against.	Die Bank hat kein Spiel, an dem sich die Attacken prüfen lassen.
+Check it in a game's box.	Prüfen Sie es in der Box eines Spiels.
+The move check reads a DS game of Gen 4 or 5 for now.	Die Attackenprüfung liest vorerst ein DS-Spiel der 4. oder 5. Generation.
+Could not read the game's data from its ROM.	Die Spieldaten konnten nicht aus dem ROM gelesen werden.
+Every move it knows can be learned in this game.	Alle seine Attacken können in diesem Spiel erlernt werden.
+No way found to learn {}. An event or a trade may have taught it.	Kein Weg gefunden, {} zu erlernen. Ein Event oder ein Tausch kann es erklären.
+No way found to learn {}.	Kein Weg gefunden, {} zu erlernen.
+An event or a trade may have taught it.	Ein Event oder ein Tausch kann es erklären.
+Held Item: {}	Getragenes Item: {}
+Level: {}	Level: {}
+Ball: {}	Ball: {}
+Trainer Name: {}	Trainer: {}
+Met Place: {}	Fangort: {}
+Met Date: {}	Fangdatum: {}
+Met Level: {}	Fanglevel: {}
+IVs: {}	DV: {}
+EVs: {}	FP: {}
+No way found to learn {}	Kein Weg gefunden, {} zu erlernen
+HP, Atk, Def, SpA, SpD, Spe, Or One For All	KP, Ang, Ver, SpA, SpV, Ini, oder eine für alle
+An ability this Pokémon cannot have	Eine Fähigkeit, die dieses Pokémon nicht haben kann
+A gender this Pokémon cannot have	Ein Geschlecht, das dieses Pokémon nicht haben kann
+A gender its personality value does not give	Ein Geschlecht, das sein Persönlichkeitswert nicht ergibt
+A ball its game does not have	Ein Ball, den sein Spiel nicht hat
+A met place its game does not have	Ein Fangort, den sein Spiel nicht hat
+Fix It	Beheben
+Fixed 1 thing.	1 Sache behoben.
+Fixed {} things.	{} Sachen behoben.
+Nothing here can be fixed for you	Hier kann nichts für Sie behoben werden
+About It	Allgemein
+Where It Came From	Herkunft
+Friendship	Freundschaft
+Pokérus	Pokérus
+Move 1	Attacke 1
+Move 2	Attacke 2
+Move 3	Attacke 3
+Move 4	Attacke 4
+Yes	Ja
+No	Nein
+Type a new nickname.	Geben Sie einen neuen Spitznamen ein.
+Type a new value. What it can be is shown beside the box.	Geben Sie einen neuen Wert ein. Was er sein kann, steht neben dem Feld.
+Type a new value.	Geben Sie einen neuen Wert ein.
+What it can be is shown beside the box.	Was er sein kann, steht neben dem Feld.
+The next nature. In Gen 3 and 4 the nature comes from the personality value, so it is not changed there.	Das nächste Wesen. In Gen 3 und 4 ergibt es sich aus dem Persönlichkeitswert und wird dort nicht geändert.
+Its other ability, from Gen 5 on.	Seine andere Fähigkeit, ab Gen 5.
+Search by part of its name, then choose one of those found.	Suchen Sie nach einem Teil des Namens und wählen Sie dann einen Treffer.
+Sets friendship to the most, 255.	Setzt die Freundschaft auf das Maximum, 255.
+Turns shininess on or off, keeping its nature, gender and ability.	Schaltet Schillern an oder aus; Wesen, Geschlecht und Fähigkeit bleiben.
+Gives Pokérus or takes it away.	Gibt Pokérus oder nimmt ihn weg.
+The next ball its game has.	Der nächste Ball seines Spiels.
+Every IV to 31.	Alle DV auf 31.
+Every EV to 0.	Alle FP auf 0.
+Fixes the ability, the gender and the ball. Moves and the rest stay for you to decide.	Behebt Fähigkeit, Geschlecht und Ball. Attacken und den Rest entscheiden Sie.
+Stops changes until you turn editing on again.	Sperrt Änderungen, bis Sie das Bearbeiten wieder einschalten.
+Back to the Summary.	Zurück zur Übersicht.
+Change Many	Mehrere ändern
+Max IVs For Each	DV für alle maximieren
+Clear EVs For Each	FP aller zurücksetzen
+Max Friendship For Each	Freundschaft aller maximieren
+Set Level For Each	Level für alle festlegen
+Fix Each One It Can	Alles Behebbare beheben
+Changes go to every Pokémon in this box.	Die Änderungen gelten für alle Pokémon in dieser Box.
+Changes go to the {} selected.	Die Änderungen gelten für die {} ausgewählten.
+Changed 1 Pokémon.	1 Pokémon geändert.
+Changed {} Pokémon.	{} Pokémon geändert.
+Nothing needed changing.	Nichts musste geändert werden.
+{} could not change.	{} konnten nicht geändert werden.
+The move check reads a GBA or DS game for now.	Die Attackenprüfung liest vorerst ein GBA- oder DS-Spiel.
+Find A Pokémon	Pokémon finden
+Find A Pokemon	Pokémon finden
+A Name, A Move, A Trainer Or Shiny	Ein Name, eine Attacke, ein Trainer oder schillernd
+Found it.	Gefunden.
+shiny	schillernd
+Open The Bag	Beutel öffnen
+Items	Items
+Key Items	Basis-Items
+TMs And HMs	TM und VM
+Mail	Briefe
+Medicine	Medizin
+Berries	Beeren
+Poké Balls	Pokébälle
+Battle Items	Kampf-Items
+Candies	Bonbons
+Z-Crystals	Kristalle Z
+Treasures	Schätze
+PC Items	PC-Items
+Other Items	Andere Items
+Items Bank	Item-Bank
+Next Page	Nächste Seite
+Previous Page	Vorherige Seite
+Add An Item	Item hinzufügen
+Change The Number	Anzahl ändern
+Put In The Items Bank	In die Item-Bank legen
+HOW MANY	WIE VIELE
+How Many	Wie viele
+A Number; 0 Takes It Away	Eine Zahl; 0 entfernt es
+Added.	Hinzugefügt.
+Put in the Items Bank.	In die Item-Bank gelegt.
+Taken into this game.	In dieses Spiel geholt.
+Could not write the Items Bank.	Die Item-Bank konnte nicht geschrieben werden.
+Turn on editing to change the bag.	Schalten Sie das Bearbeiten ein, um den Beutel zu ändern.
+That is more than the pocket holds	Das ist mehr, als die Tasche fasst
+That pocket is full	Diese Tasche ist voll
+There is nothing there	Dort ist nichts
+Type a number	Geben Sie eine Zahl ein
+Bag	Beutel
+Pockets	Taschen
+Items kept here can go into any of your games that has them.	Items hier können in jedes Ihrer Spiele, das sie hat.
+Choose a pocket, then an item to change how many or to put it in the Items Bank.	Wählen Sie eine Tasche, dann ein Item, um die Anzahl zu ändern oder es in die Item-Bank zu legen.
+Lay Out A Living Dex	Lebenden Pokédex anlegen
+Yes, Lay It Out	Ja, anlegen
+This puts the whole Bank in Pokédex order: one of each kind in its own place, every other one after. The Bank is backed up first.	Das ordnet die ganze Bank nach dem Pokédex: eins von jeder Art an seinem Platz, alle anderen danach. Die Bank wird vorher gesichert.
+Laid out {} kinds in Pokédex order.	{} Arten nach dem Pokédex geordnet.
+Nothing is missing.	Es fehlt nichts.
+Missing {}: {}.	Es fehlen {}: {}.
+{} more after them.	{} weitere danach.
+Could not lay it out.	Konnte nicht angelegt werden.
+The Bank is empty	Die Bank ist leer
+The move check reads a GBA, DS or 3DS game for now.	Die Attackenprüfung liest vorerst ein GBA-, DS- oder 3DS-Spiel.
+Missing {}: {} and more.	Es fehlen {}: {} und weitere.
+The save was backed up first.	Der Spielstand wurde vorher gesichert.
+Both saves were backed up first.	Beide Spielstände wurden vorher gesichert.
+The saves were backed up first.	Die Spielstände wurden vorher gesichert.
+The game's save was backed up first.	Der Spielstand wurde vorher gesichert.
+Placed {} Pokémon in Pokédex order.	{} Pokémon nach dem Pokédex geordnet.
+{} did not fit and are still in the Items Bank.	{} passten nicht hinein und bleiben in der Item-Bank.
+THE POCKET HOLDS NO MORE OF IT	DIE TASCHE FASST NICHT MEHR DAVON
+Most In A Stack	Höchstens pro Platz
+This pocket is empty.	Diese Tasche ist leer.
+Nothing is in the Items Bank yet.	In der Item-Bank ist noch nichts.
+Nothing matches.	Nichts gefunden.
+Change The Number sets how many (0 takes it out). Put In The Items Bank keeps it for your other games.	Anzahl ändern legt fest, wie viele (0 nimmt es heraus). In die Item-Bank legen bewahrt es für deine anderen Spiele auf.
+Items kept here can go into any of your games that has them. A: take it into this game.	Items hier können in jedes deiner Spiele, das sie hat. A: in dieses Spiel übernehmen.
+A: add one to its pocket.	A: eins in seine Tasche legen.
+Choose a pocket, or the Items Bank.	Wähle eine Tasche oder die Item-Bank.
+A: change how many, or put it in the Items Bank. B: back to the pockets.	A: Anzahl ändern oder in die Item-Bank legen. B: zurück zu den Taschen.
+Turn on editing to change the bag. B: back to the pockets.	Schalte Bearbeiten ein, um den Beutel zu ändern. B: zurück zu den Taschen.
+Saves found in other emulators are listed first, the newest at the top.	Spielstände aus anderen Emulatoren stehen zuerst, der neueste oben.
+A file you choose, the import folder, or another emulator's save	Eine gewählte Datei, der Importordner oder ein anderer Emulator
+From the import folder, or another emulator's save	Aus dem Importordner oder einem anderen Emulator
+Import {}?	{} importieren?
+It replaces {}'s save.	Er ersetzt den Spielstand von {}.
+Yours is backed up first, so Restore A Backup can bring it back.	Deiner wird vorher gesichert, damit „Sicherung wiederherstellen“ ihn zurückholen kann.
+Yours is backed up first, so Restore A Backup can bring it back, and the new one goes up to the cloud.	Deiner wird vorher gesichert, damit „Sicherung wiederherstellen“ ihn zurückholen kann, und der neue kommt in die Cloud.
+Imported {}.	{} importiert.
+Not imported: {}.	Nicht importiert: {}.
+It cannot be read.	Er kann nicht gelesen werden.
+Not imported: your save could not be backed up first.	Nicht importiert: Dein Spielstand konnte vorher nicht gesichert werden.
+Choose the save to bring in.	Wähle den Spielstand, den du übernehmen willst.
+Your save as it is now is backed up first.	Dein jetziger Spielstand wird vorher gesichert.
+Your save as it is now is backed up first, and the new one goes up to the cloud.	Dein jetziger Spielstand wird vorher gesichert, und der neue kommt in die Cloud.
+Put a .sav (or a DeSmuME .dsv) in the import folder beside your saves, then choose it here.	Lege eine .sav (oder eine .dsv von DeSmuME) in den Importordner neben deinen Spielständen und wähle sie hier.
+Your save before it is in the backups.	Dein vorheriger Spielstand ist in den Sicherungen.
+Where To Catch	Fundorte
+Reading your games...	Deine Spiele werden gelesen...
+Not in the wild in your games.	In deinen Spielen nicht in freier Wildbahn.
+Grass	Gras
+Dark Grass	Hohes Gras
+Rustling Grass	Raschelndes Gras
+Surf	Surfer
+Rippling Water	Wellendes Wasser
+Fishing	Angeln
+Rippling Fishing	Angeln im wellenden Wasser
+Morning Grass	Gras (Morgen)
+Day Grass	Gras (Tag)
+Night Grass	Gras (Nacht)
+Rock Smash	Zertrümmerer
+Old Rod	Angel
+Good Rod	Profiangel
+Super Rod	Superangel
+Grass / Cave	Gras / Höhle
+Night Fishing Replacement	Angeln bei Nacht
+Poké Radar	Pokéradar
+With A GBA Game	Mit GBA-Spiel
+Swarm	Massenauftreten
+more place	weiterer Ort
+more places	weitere Orte
+Met at {} at Lv {}, where it lives in this game.	Getroffen: {} mit Lv. {}, wo es in diesem Spiel lebt.
+It is not in the wild in this game, so its met place was left as it was.	Es lebt in diesem Spiel nicht in freier Wildbahn, daher blieb sein Fundort unverändert.
+{} added to {}.	{} zu {} hinzugefügt.
+Its personality and IVs were set as a wild one's would be (IVs lowered by {} points in all).	Persönlichkeitswert und IVs wurden wie bei einem wilden Pokémon gesetzt (IVs insgesamt um {} Punkte gesenkt).
+Its personality was set as a wild one's would be; its IVs stayed the same.	Der Persönlichkeitswert wurde wie bei einem wilden Pokémon gesetzt; die IVs blieben gleich.
+Hatch Eggs Soon	Eier Bald Schlüpfen Lassen
+Eggs ready to hatch: {}.	Eier kurz vor dem Schlüpfen: {}.
+There are no eggs in your boxes to hatch.	In deinen Boxen sind keine Eier zum Ausbrüten.
+Its personality and IVs were set as a wild one's would be (IVs lowered by 1 point).	Persönlichkeitswert und IVs wurden wie bei einem wilden Pokémon gesetzt (IVs um 1 Punkt gesenkt).
+Horde	Horde
+Wild	Wild
+SOS Battle	SOS-Kampf
+Hall Of Fame	Ruhmeshalle
+The teams that became Champion	Die Teams, die Champ wurden
+No team has entered the Hall of Fame yet.	Noch kein Team ist in der Ruhmeshalle.
+Teams in the Hall of Fame: {}.	Teams in der Ruhmeshalle: {}.
+The latest: {}.	Das letzte: {}.
+The first: {}.	Das erste: {}.
+Roaming Pokémon	Umherstreifendes Pokémon
+The legendary Pokémon that roams the region	Das legendäre Pokémon, das durch die Region streift
+No Pokémon roams in this game yet.	In diesem Spiel streift noch kein Pokémon umher.
+{} roams the region at Lv {}.	{} streift auf Level {} durch die Region.
+{} no longer roams: it was caught or defeated.	{} streift nicht mehr umher: Es wurde gefangen oder besiegt.
+Day Care	Pension
+Who is in the Day Care, and its egg; an egg made ready with editing on	Wer in der Pension ist und ihr Ei; ein Ei bereit mit eingeschaltetem Bearbeiten
+Event Flags	Ereignis-Flags
+Story, gifts and legendary Pokémon, as PKHeX names them; changed with editing on	Geschichte, Geschenke und legendäre Pokémon, mit den Namen von PKHeX; änderbar mit eingeschaltetem Bearbeiten
+Nobody is in the Day Care.	Niemand ist in der Pension.
+{} Lv {}, left at Lv {}	{} Lv. {}, abgegeben mit Lv. {}
+{} Lv {}	{} Lv. {}
+An egg is waiting at the Day Care.	In der Pension wartet ein Ei.
+These two can have an egg.	Diese beiden können ein Ei bekommen.
+These two cannot have an egg together.	Diese beiden können zusammen kein Ei bekommen.
+Egg Ready Now	Ei jetzt bereit
+To make an egg ready, turn on editing: Bank, a Pokémon, Edit.	Um ein Ei bereitzumachen, schalte Bearbeiten ein: Bank, ein Pokémon, Bearbeiten.
+An egg is waiting: take it from the Day Care man.	Ein Ei wartet: Hol es beim Pensionsleiter ab.
+Legendary Pokémon	Legendäre Pokémon
+Story	Geschichte
+Gifts And Trades	Geschenke und Tausche
+Events	Ereignisse
+Useful	Nützliches
+Named flags: {#}, {#} of them on.	Benannte Flags: {}, davon {} an.
+Choose one to turn it on or off.	Wähle eines, um es ein- oder auszuschalten.
+Changing one can confuse the story: your save is backed up first.	Eines zu ändern kann die Geschichte durcheinanderbringen: Dein Spielstand wird zuerst gesichert.
+To change one, turn on editing: Bank, a Pokémon, Edit.	Um eines zu ändern, schalte Bearbeiten ein: Bank, ein Pokémon, Bearbeiten.
+Page {#} of {#}.	Seite {} von {}.
+Turned on: {}.	Eingeschaltet: {}.
+Turned off: {}.	Ausgeschaltet: {}.
+These two cannot have an egg together	Diese beiden können zusammen kein Ei bekommen
+No such flag in this game	Dieses Spiel hat dieses Flag nicht
+Teams: {#}, the newest first.	Teams: {}, das neueste zuerst.
+Entry {#}	Eintrag {}
+Newest	Neuestes
+Roaming	Streift umher
+Caught Or Defeated	Gefangen oder besiegt
+Left at Lv {}	Abgegeben mit Lv. {}
+Male	Männlich
+Female	Weiblich
+Leave a second Pokémon to have an egg.	Gib ein zweites Pokémon ab, um ein Ei zu bekommen.
+A: turn it on or off.	A: ein- oder ausschalten.
+This game has no named flags.	Dieses Spiel hat keine benannten Flags.
+Find A Flag	Flag finden
+Part Of A Flag's Name, Or Nothing For All	Teil eines Flag-Namens, oder nichts für alle
+Route 117	Route 117
+Battle Resort	Kampfresort
+POKEMON FROM THE FIRST TWO GENERATIONS ONLY MOVE ON TO GENERATION 7 GAMES, AS IN THE ORIGINAL GAMES	POKEMON DER ERSTEN BEIDEN GENERATIONEN GEHEN NUR IN SPIELE DER 7. GENERATION, WIE IN DEN ORIGINALSPIELEN
+Each number is 0 to 15	Jede Zahl liegt zwischen 0 und 15
+Each number is at most 65535	Jede Zahl ist höchstens 65535
+This game keeps no friendship	Dieses Spiel speichert keine Freundschaft
+Making the 3D world	Die 3D-Welt wird erstellt
+# 3DS on PC: a game not built yet, or the emulator
+This PC does it in 5 to 10 minutes.	Dieser PC schafft das in 5 bis 10 Minuten.
+Until then it can play through the emulator, without widescreen or 60 fps.	Bis dahin kann es über den Emulator laufen, ohne Breitbild und 60 FPS.
+Get It Ready Now (5 To 10 Minutes)	Jetzt vorbereiten (5 bis 10 Minuten)
+AN HD TEXTURE PACK: CHOOSE ITS 3DS GAME IN THE LIST, THEN DROP IT AGAIN	EIN HD-TEXTURPAKET: WÄHLE SEIN 3DS-SPIEL IN DER LISTE UND ZIEHE ES ERNEUT HINEIN

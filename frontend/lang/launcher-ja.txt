@@ -1,0 +1,1518 @@
+# Fulldex launcher: 日本語. One line each: the English, a tab, the 日本語. {} stands for a name or number.
+Game Options	ゲームオプション
+A theme of your own.	あなただけのテーマ。
+Apply	適用
+Delete	削除
+Close	閉じる
+Show In Folder	フォルダで表示
+Favourites First	お気に入りを先に
+A To Z	名前順(A〜Z)
+Recently Played	最近プレイした順
+Original	オリジナル
+Your Theme's Name	テーマの名前
+The Other Player's Code	相手のコード
+Tab Name	タブの名前
+Part Of A Game's Name	ゲーム名の一部
+The Game's Own Name	ゲーム本来の名前
+Join	参加
+Make Tab	タブを作る
+Search	検索
+Save	保存
+Add To Tab	タブに追加
+You have no tabs of your own yet. Make one and this game goes in it.	自分のタブはまだありません。作るとこのゲームが入ります。
+Choose a tab to put this game in, or to take it out.	このゲームを入れる、または外すタブを選んでください。
+New Tab	新しいタブ
+A tab of your own. Deleting it keeps its games.	自分だけのタブ。削除してもゲームは残ります。
+Rename Tab	タブ名を変更
+Move Left	左へ移動
+Move Right	右へ移動
+Hide Tab	タブを隠す
+Delete Tab	タブを削除
+A built-in tab: it can be moved or hidden, never deleted. + shows a hidden one again.	標準のタブ：移動や非表示はできますが、削除はできません。+ で隠したタブを再表示します。
+Tabs	タブ
+Make a new tab, or show one you hid.	新しいタブを作る、または隠したタブを表示します。
+Show A Hidden Tab	隠したタブを表示
+Cancel	キャンセル
+It goes back where it was.	元の場所に戻ります。
+Off	オフ
+On	オン
+Party	手持ち
+Box {}	ボックス {}
+First Free Place	最初の空き
+Next Box	次のボックス
+Previous Box	前のボックス
+Cancel Swap	交換を取り消す
+Swap	交換
+Swap And Evolve	交換して進化
+Move To {}	{} へ移動
+Move And Evolve	移動して進化
+Swap With One In {}	{} の1匹と交換
+Swap With	交換相手
+Now choose the Pokémon in {}	{} のポケモンを選んでください
+Could not swap them. {}	交換できませんでした。{}
+Could not move it. {}	移動できませんでした。{}
+It could not be written: {}	書き込めませんでした：{}
+Traded! {}	交換成功！{}
+Sent. The save was backed up first.	送信しました。先にセーブをバックアップしました。
+Done: {}	完了：{}
+Done.	完了。
+A Trainer	トレーナー
+Open A Room	ルームを開く
+Join A Room	ルームに参加
+Make An Online Code	オンラインコードを作る
+Enter An Online Code	オンラインコードを入力
+Stop	停止
+Close The Room	ルームを閉じる
+Join {}	{} に参加
+Stop Looking	検索をやめる
+Accept The Gift	贈り物を受け取る
+Accept The Trade	交換を受ける
+Not Yet	まだ
+Take Back My Offer	オファーを取り下げる
+Leave	退出
+Offer For A Trade	交換を申し込む
+Send As A Gift	贈り物として送る
+Online trades are not set up in this build of Fulldex.	このバージョンのFulldexではオンライン交換は使えません。
+It cannot be sent. {}	送れません。{}
+Game Art	ゲームの画像
+Your Picture	自分の画像
+Custom	カスタム
+Theme	テーマ
+Delete {}	{} を削除
+Sign In With Google	Googleでログイン
+Sync All Now	今すぐすべて同期
+Sign Out	ログアウト
+Keep This Device's	この端末のものを残す
+Keep The Cloud's	クラウドのものを残す
+Sync Now	今すぐ同期
+Cloud saves are not set up.	クラウドセーブは設定されていません。
+Could not reach {}	{} に接続できませんでした
+Synced.	同期しました。
+This build of Fulldex has no Google sign-in built in.	このバージョンのFulldexにはGoogleログインがありません。
+Could not reach Google. Check the internet connection and try again.	Googleに接続できませんでした。ネット接続を確認してもう一度お試しください。
+Signed in. Syncing your saves...	ログインしました。セーブを同期しています...
+Sign-in was turned down on the phone.	スマホ側でログインが拒否されました。
+The code ran out. Choose Sign In again for a new one.	コードの期限が切れました。もう一度ログインを選んで新しいコードを取得してください。
+Sign-in did not work. Try again.	ログインできませんでした。もう一度お試しください。
+Sign-in cancelled.	ログインをキャンセルしました。
+Asking Google for a code...	Googleにコードを要求中...
+Signed out. Your saves stay here, and in your Drive.	ログアウトしました。セーブはここと、あなたのDriveに残ります。
+Could not save the cloud settings.	クラウド設定を保存できませんでした。
+Syncing...	同期中...
+Not Synced Yet	未同期
+Only Here	ここだけ
+Up To Date	最新
+Sent Up	送信済み
+Brought Down	取得済み
+No Save Yet	セーブなし
+Changed On Both	両方で変更
+Could Not Reach	接続不可
+Enjoying Fulldex?	Fulldexは楽しめていますか？
+You've played for over 20 hours. Fulldex is free, made by one dude in his spare time: if it's given you some good hours, consider buying me a beer. Scan the code with your phone. Cheers, James	20時間以上プレイしてくれました。Fulldexは無料で、1人の男が空き時間に作っています。楽しい時間を過ごせたなら、ビールをおごってもらえると嬉しいです。スマホでコードを読み取ってください。James
+Done	完了
+Buy Me A Beer	ビールをおごる
+Maybe Later	あとで
+Quit Fulldex?	Fulldexを終了しますか？
+Are you sure you want to quit?	本当に終了しますか？
+Quit	終了
+Support Fulldex	Fulldexを応援
+Thank you! Which would you like to open in your browser?	ありがとう！ブラウザでどちらを開きますか？
+What's new in this update	このアップデートの新機能
+Updates	アップデート
+Move Pokémon	ポケモンを移動
+Cloud Saves	クラウドセーブ
+Trade	交換
+Settings	設定
+Theme Editor	テーマエディター
+My Themes	マイテーマ
+Theme Library	テーマライブラリ
+Launcher	ランチャー
+About	情報
+Hidden	非表示
+Not Playable	プレイ不可
+Needs Decrypting	復号が必要
+Still Encrypted: Use A Decrypted Copy	まだ暗号化されています: 復号済みのコピーを使ってください
+Ready	準備完了
+No ROMs found yet. Put your ROMs in the roms folder beside Fulldex.	ROMが見つかりません。Fulldexの横のromsフォルダにROMを入れてください。
+Size	サイズ
+Found	見つかった
+None Yet	まだなし
+Game Code	ゲームコード
+Save File	セーブファイル
+File	ファイル
+Folder	フォルダ
+Show In List Again	リストに再表示
+Hide From List	リストから隠す
+Open Folder	フォルダを開く
+Not Linked	未接続
+Same Wi-Fi	同じWi-Fi
+Room {}	ルーム {}
+Waiting	待機中
+Looking For Rooms	ルームを検索中
+Linked With {}	{} とリンク中
+Code {}	コード {}
+Waiting Online	オンライン待機中
+Game	ゲーム
+Link	リンク
+Egg	タマゴ
+Lv {}	Lv {}
+Sending	送信中
+Offered	オファー済み
+Nothing yet	まだなし
+Trade with a friend, or send Pokémon to another of your own devices, on the same Wi-Fi.	友達と交換するか、同じWi-Fi上の自分の別の端末へポケモンを送れます。
+Same Wi-Fi: one device chooses Open A Room, the other Join A Room. Online: one makes a code, the other enters it. Then each offers a Pokémon, or sends one as a gift.	同じWi-Fi：一方がルームを開く、もう一方がルームに参加を選びます。オンライン：一方がコードを作り、もう一方が入力します。その後、お互いにポケモンを出すか、贈り物として送ります。
+Your code:	あなたのコード：
+The other player chooses Hub, Trade, Enter An Online Code, and types it. Share it on Discord or in a message. It works for a few minutes.	相手はハブ、交換、オンラインコードを入力を選んで入力します。Discordやメッセージでコードを共有してください。数分間有効です。
+This device: {}	この端末：{}
+Looking for rooms on this network. Open one on the other device.	このネットワークでルームを検索中。もう一方の端末で開いてください。
+Rooms on this network are listed below: choose one to join.	このネットワークのルームを下に表示しています。参加するものを選んでください。
+Waiting for {}	{} を待っています
+Their game can't take it: {}	相手のゲームでは受け取れません：{}
+Your game can't take it: {}	あなたのゲームでは受け取れません：{}
+You Send	送る
+You Offer	出す
+You said yes. {}	「はい」と答えました。{}
+Leave the link to change the game.	ゲームを変えるにはリンクを解除してください。
+The game to trade from and into.	交換元と交換先のゲーム。
+Next Box and Previous Box go through its boxes; Party shows the Pokémon with you.	次のボックスと前のボックスでボックスを切り替え、手持ちは一緒にいるポケモンを表示します。
+Link with the other device first: the Link row above.	先に上のリンク行でもう一方の端末とリンクしてください。
+Offer it for a trade (one each way, both say yes), or send it as a gift.	交換に出す（お互い1匹ずつ、両方が承諾）か、贈り物として送ります。
+No Picture	画像なし
+Page {} Of {}	{} / {} ページ
+No Themes Yet	テーマはまだありません
+Save This Look on My Themes makes one.	マイテーマの「この見た目を保存」で作れます。
+Press A to apply it or delete it.	Aで適用または削除します。
+Choose it to apply it, show its file, or delete it.	選んで適用、ファイル表示、または削除します。
+Colours, pictures, blur and the rest of the launcher's look	色、画像、ぼかしなど、ランチャーの見た目すべて
+Save this look, switch between your looks, share them as files	この見た目を保存し、切り替え、ファイルで共有します
+Theme Gallery	テーマギャラリー
+Themes other players have shared, ready to try	他のプレイヤーが共有したテーマを試せます
+Soon	近日公開
+Change the launcher's look: the accent, the panels, the sidebar and the top bar, the buttons, the background, its blur and dim, and the glass's grain. Each can be a colour or a picture.	ランチャーの見た目を変えます：アクセント、パネル、サイドバーと上部バー、ボタン、背景、そのぼかしと暗さ、ガラスのざらつき。それぞれ色か画像にできます。
+Keep the look you have now as a theme, with its pictures, and switch between your themes. Each is one .zip file you can send to a friend.	今の見た目を画像ごとテーマとして保存し、テーマを切り替えます。それぞれ1つの.zipファイルで、友達に送れます。
+Save This Look	この見た目を保存
+Keep the look you have now as a theme	今の見た目をテーマとして保存
+Import A Theme	テーマを読み込む
+From the themes folder on the SD card	SDカードのテーマフォルダから
+A .zip theme someone sent you	誰かから送られた.zipテーマ
+All your saved themes, as pictures	保存したテーマを画像で一覧
+Keeps your accent, panels, bars, buttons, background, blur, dim and grain, with their pictures (up to 4K), as one .zip in the themes folder, with a picture of your Home screen wearing it.	アクセント、パネル、バー、ボタン、背景、ぼかし、暗さ、ざらつきを画像（最大4K）ごと、テーマフォルダの1つの.zipに保存します。その見た目のホーム画面の画像も付きます。
+You name it next. A theme can be up to 20 MB.	次に名前を付けます。テーマは最大20 MBです。
+Put .zip themes in /switch/pokemon-ds-wide/themes/ on the SD card and they show in this list.	.zipテーマをSDカードの /switch/pokemon-ds-wide/themes/ に入れると、このリストに表示されます。
+Choose a .zip theme someone sent you. It is copied into your themes folder and shows in this list.	誰かから送られた.zipテーマを選んでください。テーマフォルダにコピーされ、このリストに表示されます。
+All your saved themes as pictures of Home wearing them, a page at a time. Choose one to apply it.	保存したテーマを、その見た目のホーム画面の画像で1ページずつ表示します。選んで適用します。
+No themes yet: Save This Look makes one.	テーマはまだありません：この見た目を保存で作れます。
+Accent	アクセント
+Panels	パネル
+Sidebar	サイドバー
+Top Bar	上部バー
+Buttons	ボタン
+Background	背景
+Grain	ざらつき
+Cloud Badges	クラウドバッジ
+The frame round what is chosen, and its glow	選択中のものを囲む枠と、その輝き
+The glass panels: a colour or a picture, see-through to solid	ガラスのパネル：色か画像、透明から不透明まで
+The bar down the left: a colour or a picture	左側のバー：色か画像
+The bar along the top: a colour or a picture	上側のバー：色か画像
+Play, Continue, the chosen tab and the button marks at the bottom	プレイ、続ける、選択中のタブ、下のボタンの記号
+Game art, your own picture or a colour; its blur and dim	ゲームの画像、自分の画像、または色。ぼかしと暗さ
+The fine speckle in the glass panels	ガラスパネルの細かいざらつき
+A cloud on the cards of games whose saves sync	セーブが同期されるゲームのカードに付く雲
+Picture	画像
+The fine speckle in the frosted glass panels: 0% makes them smooth, 25% is as they were, 100% is four times as strong.	すりガラスパネルの細かいざらつき：0%でなめらか、25%で従来どおり、100%で4倍の強さ。
+Show	表示
+Preset	プリセット
+Hue	色相
+Saturation	彩度
+Brightness	明るさ
+Opacity {}	不透明度 {}
+Blur {}	ぼかし {}
+Dim {}	暗さ {}
+Grain {}	ざらつき {}
+None	なし
+Up and down choose a row, left and right change it.	上下で行を選び、左右で変更します。
+Arrows choose and change, or click.	矢印で選択と変更、またはクリックします。
+The colour of the frame round what is chosen, and its glow, on every page of the launcher.	ランチャーのすべてのページで、選択中のものを囲む枠の色と輝き。
+A colour or a picture over every glass panel. Opacity sets how much: low lets the background through, 100% makes them solid.	すべてのガラスパネルにかける色か画像。不透明度で強さを決めます：低いと背景が透け、100%で不透明になります。
+A colour or a picture for the sidebar, see-through to solid.	サイドバーの色か画像、透明から不透明まで。
+A colour or a picture for the bar along the top, see-through to solid.	上部バーの色か画像、透明から不透明まで。
+Used for Play and Continue, the chosen tab, and the button marks along the bottom (Choose, Back and the rest). Their words and marks turn dark or light to stay readable.	プレイと続ける、選択中のタブ、下のボタンの記号（選ぶ、戻るなど）に使われます。文字や記号は読みやすいよう暗くなるか明るくなります。
+Game Art: the chosen game's picture. Your Picture: one of your own. Colour: one colour. Plain: a calm blue. Its page also sets how blurred and how dim it is.	ゲームの画像：選択中のゲームの画像。自分の画像：自分で選んだもの。色：単色。無地：落ち着いた青。そのページでぼかしと暗さも設定できます。
+The fine speckle in the frosted glass panels: 0% makes them smooth, 25% is as they were.	すりガラスパネルの細かいざらつき：0%でなめらか、25%で従来どおり。
+With Cloud Saves on, a cloud shows in the corner of each game whose save syncs. Amber: it changed on two devices and needs a choice.	クラウドセーブがオンだと、セーブが同期されるゲームの隅に雲が表示されます。琥珀色：2台の端末で変更されたので選択が必要です。
+Press A to change it.	Aで変更します。
+Press A to open its page.	Aでそのページを開きます。
+Choose it to change it.	選んで変更します。
+Choose it to open its page.	選んでそのページを開きます。
+Keep your saves the same on every device	すべての端末でセーブを同じに保ちます
+Signing In	ログイン中
+Syncing	同期中
+With a friend online or on the same Wi-Fi, or to another of your devices	オンラインやWi-Fi上の友達と、または自分の別の端末へ
+Linked	リンク中
+Room Open	ルーム公開中
+Looking	検索中
+Fulldex Discord	Fulldex Discord
+Find people to trade with, get help and hear what's coming	交換相手を探し、ヘルプを受け、今後の予定を知ろう
+Between your own games, as a trade would	交換のように、自分のゲーム間で
+Saved To	保存先
+This Device	この端末
+Saves sync when a game starts and when it closes, and the DS games after each save too. Open it to sync now, see each game, or choose which save to keep.	セーブはゲームの開始時と終了時に同期され、DSのゲームはセーブのたびにも同期されます。開くと今すぐ同期、各ゲームの確認、残すセーブの選択ができます。
+Keep your saves the same on every device: play on your PC, then carry on on the Switch.	すべての端末でセーブを同じに保ちます：PCで遊んで、Switchで続きから。
+Open it to sign in with Google. Your saves go to your own Drive, in a folder called Fulldex Cloud Saves.	開いてGoogleでログインします。セーブはあなたのDriveの「Fulldex Cloud Saves」フォルダに保存されます。
+Trade with a friend, online or on the same Wi-Fi, or send Pokémon to another of your own devices: a PC and a Switch, say.	友達とオンラインや同じWi-Fiで交換するか、自分の別の端末（PCとSwitchなど）へポケモンを送れます。
+Trades follow the real games' rules: one each way, both say yes, and those that evolve by trading evolve, Karrablast and Shelmet too. Each save is backed up before it is written.	交換は本物のゲームのルールに従います：お互い1匹ずつ、両方が承諾、通信交換で進化するポケモンはちゃんと進化します（カブルモとチョボマキも）。各セーブは書き込み前にバックアップされます。
+Join the Fulldex Discord: find someone to trade with, get help with a game, report a bug and see what's coming next.	Fulldex Discordに参加：交換相手を探し、ゲームのヘルプを受け、バグを報告し、今後の予定を知ろう。
+Scan the code with your phone's camera.	スマホのカメラでコードを読み取ってください。
+Choose it to open Discord in your browser, or scan the code with your phone.	選んでブラウザでDiscordを開くか、スマホでコードを読み取ってください。
+Move a Pokémon from one of your games to another, as a trade between them would.	交換のように、自分のゲームから別のゲームへポケモンを移動します。
+They can go to a newer game, never an older one. Fulldex says first what one would lose on the way, and backs up both saves before it writes them.	新しいゲームへは行けますが、古いゲームへは行けません。途中で失うものを先にお知らせし、書き込む前に両方のセーブをバックアップします。
+Games With A Save	セーブのあるゲーム
+That game's save could not be read.	そのゲームのセーブを読み込めませんでした。
+Choose two different games.	異なる2つのゲームを選んでください。
+From	移動元
+To	移動先
+Swap In	交換で入れる
+Put In	入れる先
+Swapping {}	{} を交換中
+Can Swap, Evolves	交換可能、進化します
+Can Swap	交換可能
+Can Move, Evolves	移動可能、進化します
+Can Move	移動可能
+Can't Swap	交換できません
+Can't Move	移動できません
+Take From	取り出し元
+Send To	送り先
+This save could not be read. {}	このセーブを読み込めませんでした。{}
+Trainer	トレーナー
+Generation	世代
+Pokémon can be looked at in this game but not moved in or out yet.	このゲームではポケモンを見ることはできますが、まだ出し入れはできません。
+Choose the game to take Pokémon from.	ポケモンを取り出すゲームを選んでください。
+Choose the game to send them to. They can go to a newer game, never an older one, as in the real games.	送り先のゲームを選んでください。新しいゲームへは行けますが、古いゲームへは行けません。本物のゲームと同じです。
+Choose the box in {}	{} のボックスを選ぶ
+Where it goes in {}	{} のどこに入るか
+Level	レベル
+Swap For {}	{} と交換
+To {}	{} へ
+They can swap, and keep everything.	交換でき、すべて引き継がれます。
+It can move, and keeps everything.	移動でき、すべて引き継がれます。
+They can swap, but on the way:	交換できますが、途中で：
+It can move, but on the way:	移動できますが、途中で：
+It can't go to that game.	そのゲームへは送れません。
+Moving Pokémon is not in this build of Fulldex.	ポケモンの移動はこのバージョンのFulldexにはありません。
+Chosen	選択済み
+Account	アカウント
+On your phone or computer, go to	スマホかパソコンで、次へ
+Fulldex is waiting for you to say yes. It only sees the saves it puts in your Drive.	Fulldexは「はい」と言うまで待ちます。Driveに置いたセーブだけが見えます。
+Saves go to your own Google Drive, in a folder called Fulldex Cloud Saves. Fulldex sees only the files it made there.	セーブはあなたのGoogle Driveの「Fulldex Cloud Saves」フォルダに保存されます。Fulldexはそこで作ったファイルだけを見ます。
+If a save changed on two devices, Fulldex asks which one to keep, and puts the other in the backups.	2台の端末でセーブが変わった場合、Fulldexはどちらを残すか尋ね、もう一方をバックアップに入れます。
+Synced Folder	同期フォルダ
+Choose a game in the list to sync it on its own, or to choose which save to keep.	リストからゲームを選ぶと、個別に同期したり、残すセーブを選べます。
+Cloud saves are off. Sign in on the Cloud Saves row first.	クラウドセーブはオフです。先にクラウドセーブの行でログインしてください。
+Not synced yet. Choose Sync Now to send it up, or bring down a newer one.	まだ同期されていません。今すぐ同期を選ぶと送信、またはより新しいものを取得します。
+This save is the same here and in the cloud.	このセーブはここでもクラウドでも同じです。
+This save was sent up to the cloud.	このセーブをクラウドに送信しました。
+There is no save for this game yet, here or in the cloud.	このゲームのセーブは、ここにもクラウドにもまだありません。
+Could not reach the cloud. The save here is kept, and syncs next time.	クラウドに接続できませんでした。ここのセーブは残り、次回同期されます。
+Unknown	不明
+Not Checked Yet	まだ確認していません
+This Version: {}	このバージョン：{}
+Checking...	確認中...
+Fulldex Is Up To Date	Fulldexは最新です
+Version {}	バージョン {}
+A New Version Is Ready	新しいバージョンの準備ができました
+You Have {}	現在 {}
+Downloading...	ダウンロード中...
+New: {}	新バージョン：{}
+Installed	インストール済み
+The new version starts when you close the list	リストを閉じると新バージョンが起動します
+Could Not Check	確認できませんでした
+Check For Updates	アップデートを確認
+Fulldex looks for a new version on GitHub	FulldexはGitHubで新しいバージョンを探します
+What's New	新機能
+The changes in each version are listed on its release page on GitHub.	各バージョンの変更点は、GitHubのリリースページにあります。
+Your ROMs, saves and settings stay when Fulldex updates.	Fulldexをアップデートしても、ROM、セーブ、設定は残ります。
+The version before is kept, in case you need to go back.	念のため前のバージョンも残されます。
+On this device, Open Download takes you to the release page to get it.	この端末では、ダウンロードを開くとリリースページへ移動して入手できます。
+The rest, and the downloads, are on the release page.	その他とダウンロードはリリースページにあります。
+Working...	処理中...
+Install Now	今すぐインストール
+Open Download	ダウンロードを開く
+Check Now	今すぐ確認
+Release Page	リリースページ
+Fulldex checks once each time it starts. Your ROMs, saves and settings stay when it updates, and the version before is kept.	Fulldexは起動するたびに1回確認します。アップデートしてもROM、セーブ、設定は残り、前のバージョンも保存されます。
+Fulldex checks once each time it starts.	Fulldexは起動するたびに1回確認します。
+Support	サポート
+Credits	クレジット
+Report A Bug	不具合を報告
+Found something wrong? Copy the details, then paste them into Discord or a GitHub issue. Say which game, which device, and what happened just before.	不具合がありますか？詳細をコピーして、Discord または GitHub の Issue に貼り付けてください。どのゲーム、どの端末で、直前に何が起きたかを書いてください。
+A screenshot helps too. Nothing is sent until you paste it.	スクリーンショットもあると助かります。貼り付けるまで何も送信されません。
+Version, device, settings and the last 200 lines of game.log	バージョン、デバイス、設定、game.log の最後の200行
+Open the GitHub issues page	GitHub の Issue ページを開く
+DIAGNOSTICS COPIED	診断情報をコピーしました
+SAVED TO diagnostics.txt	diagnostics.txt に保存しました
+COULD NOT SAVE DIAGNOSTICS	診断情報を保存できませんでした
+Paste it into your report.	報告に貼り付けてください。
+Attach diagnostics.txt to your report.	diagnostics.txt を報告に添付してください。
+Licences	ライセンス
+Website	ウェブサイト
+Fulldex doesn't include any games. Play with ROMs from games you own.	Fulldexにはゲームは含まれていません。お持ちのゲームのROMで遊んでください。
+Open it on your phone or PC	スマホかPCで開く
+Choose it to open it in your browser	選んでブラウザで開きます
+Hi, I'm James, AKA Mamesj, the mind behind Fulldex. I'm just a dude who wanted to play some Pokémon and got a bit carried away.	こんにちは、Fulldexの生みの親のJames、通称Mamesjです。ポケモンを遊びたかっただけなのに、ちょっと熱中してしまったただの男です。
+Fulldex is free and always will be. If it's given you some good hours, a coffee or a beer is always appreciated, never expected.	Fulldexは無料で、これからもずっとそうです。楽しい時間になったなら、コーヒーやビールはいつでも嬉しいですが、期待はしていません。
+Scan a code with your phone's camera.	スマホのカメラでコードを読み取ってください。
+Choose Support to open Buy Me A Coffee, or scan a code with your phone.	サポートを選んでBuy Me A Coffeeを開くか、スマホでコードを読み取ってください。
+Credits And Acknowledgements	クレジットと謝辞
+The single-screen and widescreen view Fulldex grew from	Fulldexの元になった、1画面・ワイド表示
+The DS emulation	DSエミュレーション
+Companion readers and text decoders	補助リーダーとテキストデコーダー
+Function names from their decompilations	逆コンパイル由来の関数名
+The built-in DS cheats, via libretro-database	libretro-database経由で内蔵されたDSチート
+How the HOME Menu icons are made	HOMEメニューのアイコンの作り方
+Cheats menu ideas (PR #16)	チートメニューのアイデア（PR #16）
+Everyone who reported bugs and helped test	バグを報告し、テストを手伝ってくれたみなさん
+Thank you	ありがとう
+Copy Diagnostics	診断情報をコピー
+Not affiliated with or endorsed by Nintendo, Game Freak, The Pokémon Company or the melonDS project. Pokémon is a trademark of its owners. The full licence texts are on the GitHub page.	任天堂、ゲームフリーク、株式会社ポケモン、melonDSプロジェクトとは提携・承認関係にありません。ポケモンは各権利者の登録商標です。ライセンス全文はGitHubのページにあります。
+Downloads, the latest changes and the full instructions are on the GitHub page.	ダウンロード、最新の変更、詳しい手順はGitHubのページにあります。
+Tips are welcome but never expected: see Support, at the top of this page.	投げ銭は嬉しいですが期待はしていません：このページ上部のサポートをご覧ください。
+Coming Soon	近日公開
+Continue	続ける
+Play	プレイ
+Continue Playing	続きから遊ぶ
+Ready To Play	プレイ準備完了
+Cloud Save: Changed On Both	クラウドセーブ：両方で変更
+Cloud Save	クラウドセーブ
+Save Found	セーブが見つかりました
+New Game	新しいゲーム
+Your Games	あなたのゲーム
+Results For "{}"	「{}」の結果
+No Games Match "{}"	「{}」に一致するゲームはありません
+Add Games To This Tab From A Game's Menu (A On A Game)	ゲームのメニュー（ゲーム上でA）から、このタブにゲームを追加できます
+Add Games To Home From A Game's Menu (A On A Game)	ゲームのメニュー（ゲーム上でA）から、ホームにゲームを追加できます
+No Romhacks Yet	ROMハックはまだありません
+No {} Games Yet	{}のゲームはまだありません
+No Games Yet: Add Your ROMs On The ROMs Page	ゲームがまだありません: ROMページでROMを追加してください
+Sort: {}	並び順：{}
+Remove {}	{} を外す
+Remove From List hides it here and keeps the ROM in your folder. Your saves are never deleted.	リストから外すとここでは見えなくなりますが、ROMはフォルダに残ります。セーブは削除されません。
+Remove From List	リストから外す
+Delete ROM File	ROMファイルを削除
+Delete The ROM File?	ROMファイルを削除しますか？
+This deletes {}	{} を削除します
+Change Picture	画像を変更
+Pictures stay on this device. Only use pictures you have permission to use.	画像はこの端末に保存されます。使用を許可された画像だけを使ってください。
+Import A Picture	画像を読み込む
+Find Artwork Online	オンラインで画像を探す
+Plain Card	無地のカード
+Restore Original	元に戻す
+Rename {}	{} の名前を変更
+Type a new name. Leave it empty to go back to the game's own name.	新しい名前を入力してください。空にするとゲーム本来の名前に戻ります。
+Home	ホーム
+All	すべて
+Romhacks	ROMハック
+Plain	無地
+Colour	色
+Choose	選ぶ
+Back	戻る
+Quit	終了
+Tabs	タブ
+Play	プレイ
+Sort	並べ替え
+Favourite	お気に入り
+Rename	名前を変更
+Manage Saves	セーブを管理
+Add To Home	ホームに追加
+Remove From Home	ホームから削除
+Add To Phone Home Screen	スマホのホーム画面に追加
+Remove Game	ゲームを外す
+Choose a theme	テーマを選ぶ
+# The notes along the bottom.
+COULD NOT SAVE THE TABS	タブを保存できませんでした
+TAKEN OUT OF {}	{} から外しました
+ADDED TO {}	{} に追加しました
+TAB SHOWN AGAIN	タブを再表示しました
+AS FAR LEFT AS IT GOES	これ以上左へは行けません
+AS FAR RIGHT AS IT GOES	これ以上右へは行けません
+ONE TAB MUST STAY SHOWN	タブは1つ以上表示しておく必要があります
+TAB HIDDEN. + SHOWS IT AGAIN	タブを隠しました。+ で再表示します
+TAB DELETED. ITS GAMES ARE KEPT	タブを削除しました。ゲームは残ります
+TAB MADE	タブを作成しました
+SEARCH CLEARED	検索を消去しました
+TAB RENAMED	タブ名を変更しました
+THE THEME GALLERY IS COMING SOON	テーマギャラリーは近日公開
+TYPE A NAME FOR THE THEME (LETTERS AND NUMBERS)	テーマの名前を入力してください（文字と数字）
+SAVING...	保存中...
+OVER 20 MB: USE SMALLER PICTURES	20 MBを超えています：小さい画像を使ってください
+COULD NOT SAVE THE THEME	テーマを保存できませんでした
+SAVED: {}	保存しました：{}
+COULD NOT READ THAT THEME	そのテーマを読み込めませんでした
+THAT IS NOT A FULLDEX THEME	Fulldexのテーマではありません
+THEME ON: {}	テーマを適用しました：{}
+COULD NOT COPY THE THEME	テーマをコピーできませんでした
+IMPORTED: {}	読み込みました：{}
+COULD NOT DELETE IT	削除できませんでした
+DELETED: {}	削除しました：{}
+ADDED TO HOME	ホームに追加しました
+REMOVED FROM HOME	ホームから外しました
+COULD NOT SAVE HOME	ホームを保存できませんでした
+COULD NOT SAVE THE LIST	リストを保存できませんでした
+BACK IN THE LIST	リストに戻しました
+HIDDEN FROM THE LIST	リストから隠しました
+COULD NOT USE THAT PICTURE	その画像は使えません
+{}: COMING SOON	{}：近日公開
+THIS GAME'S SAVES CANNOT BE MANAGED HERE YET	このゲームのセーブはまだここでは管理できません
+THIS DOWNLOAD DOES NOT HAVE THIS GAME	このダウンロードにはこのゲームが含まれていません
+THIS GAME IS NOT ONE THAT THIS PLAYS	このゲームは、これで実行できる種類ではありません
+REMOVED FROM THE LIST. THE ROM IS STILL IN YOUR FOLDER	リストから外しました。ROMはフォルダに残っています
+COULD NOT DELETE THE ROM FILE	ROMファイルを削除できませんでした
+ROM FILE DELETED. ITS SAVES ARE KEPT	ROMファイルを削除しました。セーブは残っています
+SAVES FOLDER OPENED	セーブフォルダを開きました
+SAVE RESTORED. THE ONE BEFORE IS KEPT AS A .BEFORE-RESTORE COPY	セーブを復元しました。前のセーブは .BEFORE-RESTORE のコピーとして残っています
+THAT PICTURE COULD NOT BE READ: PNG OR JPG ONLY	その画像を読み込めません：PNGまたはJPGのみ
+PICTURE CHANGED	画像を変更しました
+COULD NOT KEEP THE PICTURE	画像を保持できませんでした
+OPENED IN YOUR BROWSER: SAVE A PICTURE, THEN IMPORT IT HERE	ブラウザで開きました：画像を保存して、ここに読み込んでください
+COULD NOT SAVE THE PICTURE	画像を保存できませんでした
+PLAIN CARD	無地のカード
+ORIGINAL PICTURE BACK	元の画像に戻しました
+COULD NOT SAVE THE NAME	名前を保存できませんでした
+NAME RESET	名前を元に戻しました
+RENAMED	名前を変更しました
+OPEN THE DOWNLOAD IN YOUR BROWSER	ブラウザでダウンロードを開いてください
+REMOVED FROM THE LIST. THE ROM IS STILL ON THE SD CARD	リストから外しました。ROMはSDカードに残っています
+FIND ARTWORK ON YOUR PHONE OR PC	スマホかPCで画像を探してください
+SCAN THE CODE WITH YOUR PHONE	スマホでコードを読み取ってください
+OPEN IT ON YOUR PHONE OR PC	スマホかPCで開いてください
+COULD NOT SAVE THE SETTINGS	設定を保存できませんでした
+# Counts, and the colours' names.
+{#} Games	{#} 本のゲーム
+{#} Game	{#} 本のゲーム
+{#} Saves	{#} 件のセーブ
+{#} Save	{#} 件のセーブ
+{#} Themes	{#} 件のテーマ
+{#} Theme	{#} 件のテーマ
+{#} of {#} up to date	{#} / {#} が最新
+{#} of {#}	{#} / {#}
+Clear	透明
+Dark	ダーク
+White	白
+Red	赤
+Blue	青
+Green	緑
+Purple	紫
+Gold	金
+Pink	ピンク
+Teal	ターコイズ
+Your Picture	自分の画像
+Default Look	デフォルトの見た目
+Frosted glass over the game's art, as Fulldex starts	ゲームの画像にすりガラス、Fulldex起動時の見た目
+Go back to frosted glass over the game's art, as Fulldex starts? Your themes stay in the library: save this look first to keep it.	ゲームの画像にすりガラスのFulldex起動時の見た目に戻しますか？テーマはライブラリに残ります。残したい場合は先にこの見た目を保存してください。
+Use The Default Look	デフォルトの見た目を使う
+Puts back the look Fulldex starts with: frosted glass over the chosen game's art, white highlights, the usual blur and dim.	Fulldex起動時の見た目に戻します：選んだゲームの画像にすりガラス、白いハイライト、いつものぼかしと暗さ。
+Your saved themes and pictures stay. Save This Look first if you want to come back to the look you have now.	保存したテーマと画像は残ります。今の見た目に戻りたい場合は先に保存してください。
+THE DEFAULT LOOK IS BACK	デフォルトの見た目に戻しました
+Font	フォント
+Text Size	文字サイズ
+The letters everywhere in the launcher	ランチャー全体の文字
+How big the writing is	文字の大きさ
+How big the writing is in the launcher, from 85% to 120%. Each font is already sized to fill a line as the others do.	ランチャーの文字の大きさ、85%から120%。各フォントは1行にほぼ同じ幅で収まるよう調整済みです。
+The letters everywhere in the launcher: 30 to choose from, clean, rounded, bold, retro, fun, handwritten and easy to read. The pause menu keeps its own.	ランチャー全体の文字：シンプル、丸み、太字、レトロ、楽しい、手書き、読みやすいなど30種類から選べます。ポーズメニューは独自のフォントのままです。
+How big the writing is in the launcher, from 85% to 120%.	ランチャーの文字の大きさ、85%から120%。
+Size {}	サイズ {}
+In Use	使用中
+Clean	シンプル
+Rounded	丸み
+Bold	太字
+Retro	レトロ
+Fun	楽しい
+Handwritten	手書き
+Easy To Read	読みやすい
+Serif	セリフ
+Press A to use a font. B goes back to the Theme Editor.	Aでフォントを使います。Bでテーマエディターに戻ります。
+Choose a font to use it. Back goes to the Theme Editor.	フォントを選んで使います。戻るでテーマエディターに戻ります。
+FONT: {}	フォント：{}
+Enter A Theme Code	テーマコードを入力
+Share A Theme	テーマを共有
+Share	共有
+Try It	試す
+Keep	残す
+Go Back	元に戻す
+Keep This Theme?	このテーマを残しますか？
+Choose a theme to try it on. You keep it or go back.	テーマを選んで試します。残すか、元に戻せます。
+LOADING...	読み込み中...
+NO GALLERY ADDRESS IS SET UP IN THIS BUILD	このバージョンにはギャラリーのアドレスがありません
+COULD NOT REACH THE GALLERY	ギャラリーに接続できませんでした
+NOTHING SHARED YET. BE THE FIRST: SHARE A THEME	まだ共有されたものはありません。最初の1人になって、テーマを共有しましょう
+A CODE IS 8 LETTERS AND NUMBERS, LIKE K7QM-X2RD	コードは英数字8文字です。例：K7QM-X2RD
+DOWNLOADING...	ダウンロード中...
+THAT CODE DOES NOT WORK	そのコードは使えません
+THAT THEME IS WAITING TO BE APPROVED. TRY AGAIN LATER.	そのテーマは承認待ちです。あとでもう一度お試しください。
+THAT THEME WAS NOT APPROVED	そのテーマは承認されませんでした
+THAT THEME WAS TAKEN DOWN	そのテーマは取り下げられました
+THE GALLERY GAVE AN ANSWER IT SHOULD NOT	ギャラリーから想定外の応答がありました
+COULD NOT SAVE IT	保存できませんでした
+TRYING: {}	お試し中：{}
+BACK TO YOUR OWN LOOK	元の見た目に戻しました
+KEPT IN MY THEMES: {}	マイテーマに保存しました：{}
+SHARING...	共有中...
+SHARED. YOUR CODE: {}. IT SHOWS FOR EVERYONE ONCE APPROVED.	共有しました。あなたのコード：{}。承認されるとみんなに表示されます。
+TOO MANY SHARES FOR NOW. TRY AGAIN LATER.	現在、送信が多すぎます。あとでもう一度お試しください。
+NOT ACCEPTED: {}	受け付けられませんでした：{}
+THE GALLERY DID NOT TAKE IT ({})	ギャラリーに受け付けられませんでした（{}）
+SAVE A THEME FIRST: LAUNCHER, MY THEMES, SAVE THIS LOOK	先にテーマを保存してください：ランチャー、マイテーマ、この見た目を保存
+Pick one of your themes. It is looked at before it shows for others. Share only pictures that are yours.	自分のテーマを1つ選んでください。他の人に表示される前に確認されます。自分の画像だけを共有してください。
+By {}. Try It puts it on your launcher; then you keep it or go back.	作者：{}。試すとあなたのランチャーに適用され、そのあと残すか元に戻せます。
+{} is on. Keep it in My Themes, or go back to your own look.	{} を適用中です。マイテーマに残すか、元の見た目に戻せます。
+THEME CODE	テーマコード
+A Theme Code	テーマコード
+Get It	取得
+Online	オンライン
+Browse themes other players have shared, try one on before you keep it, enter a theme code from a friend, or share one of your own.	他のプレイヤーが共有したテーマを見たり、残す前に試したり、友達のテーマコードを入力したり、自分のテーマを共有したりできます。
+The launcher's fonts	ランチャーのフォント
+Each font's copyright notice and the full licence text are in FONT-LICENSES.txt, in the fonts folder of the download and on the GitHub page.	各フォントの著作権表示とライセンス全文は、ダウンロードのfontsフォルダ内とGitHubのページにあるFONT-LICENSES.txtにあります。
+Display	表示
+Sound	サウンド
+Graphics	グラフィック
+Controls	操作
+Optional Features	オプション機能
+Release Notes	リリースノート
+Game Save	ゲームのセーブ
+Restore A Backup	バックアップを戻す
+Export Save	セーブを書き出す
+Import Save	セーブを読み込む
+Play From Quick Save	クイックセーブから遊ぶ
+Undo Delete	削除を取り消す
+Open Saves Folder	セーブフォルダを開く
+Delete Save	セーブを削除
+Delete Slot	スロットを削除
+Save States	ステートセーブ
+They stay on this device	この端末に残ります
+Healthy	正常
+Problem	問題あり
+Synced	同期済み
+Different	不一致
+Not Synced	未同期
+Not Reached	接続できません
+Cloud Off	クラウドオフ
+A copy in the exports folder	exports フォルダにコピー
+A file you choose, or from the import folder	選んだファイル、または import フォルダから
+From the import folder beside your saves	セーブの隣の import フォルダから
+The slot deleted last comes back	最後に削除したスロットが戻ります
+None yet: the game makes it	まだありません：ゲームが作ります
+None yet: one is made each time the game starts	まだありません：起動のたびに作られます
+Empty	空き
+A: play from it or delete it	A：ここから遊ぶ／削除
+Save to it from the game's menu	ゲームのメニューから保存します
+Choose a slot to play from it, or delete it. Save to the slots from the game's menu.	スロットを選ぶとそこから遊ぶか削除できます。保存はゲームのメニューから。
+Fulldex backs up this save every time the game starts and before anything here changes it. Your ROM is never changed.	Fulldex は起動のたびと、ここで変更する前にこのセーブをバックアップします。ROM は変更されません。
+The GBA games keep one save state each, made and loaded from the game's menu. Save state slots are for the DS games.	GBA のゲームはステートを一つずつ持ち、ゲームのメニューで保存・読み込みします。スロットは DS のゲーム用です。
+3DS games have no save states: they save from the game's own menu. Save state slots are for the DS games.	3DS のゲームにはステートセーブがありません。ゲームのメニューでセーブします。スロットは DS のゲーム用です。
+Keep This One	こちらを残す
+Choose A File...	ファイルを選ぶ...
+Restore Backup	バックアップを戻す
+Play Anyway	このまま遊ぶ
+This Save Has A Problem	このセーブには問題があります
+Fulldex backs up this save every time the game starts, and before anything here changes it. Choose one to go back to it.	Fulldex は起動のたびと、ここで変更する前にこのセーブをバックアップします。戻したいものを選んでください。
+Asks first. A backup is kept	確認します。バックアップが残ります
+Slot {}	スロット {}
+Play From Slot {}	スロット {} から遊ぶ
+Saved {}	保存 {}
+SAVES FOLDER	セーブフォルダ
+BESIDE THE ROMS	ROM の隣
+COULD NOT CREATE THE PICTURE FOLDER	画像フォルダを作成できませんでした
+COULD NOT KEEP THE SAVE FOLDER	セーブフォルダを保持できませんでした
+COULD NOT OPEN THIS ROM	このROMを開けませんでした
+COULD NOT SAVE THE PICTURE CHOICE	選んだ画像を保存できませんでした
+COULD NOT SAVE THE ROM FOLDER	ROMフォルダを保存できませんでした
+Choose A Picture	画像を選ぶ
+Choose ROMs Folder	ROMフォルダを選ぶ
+Choose the folder containing your ROMs	ROMが入っているフォルダを選んでください
+Choose the folder for your saves (they are copied there)	セーブデータのフォルダを選んでください(そこにコピーされます)
+DS GAMES: A RETRO LOOK OVER THE PICTURE. LCD GRID ADDS A FAINT PIXEL GRID. THE SAME CHOICE IS AVAILABLE IN THE GAME'S DISPLAY MENU.	DSゲーム：画面にレトロな見た目を重ねます。LCDグリッドは薄いピクセルの格子を加えます。同じ設定はゲーム中の画面メニューにもあります。
+DS SCREEN FILTER	DS画面フィルター
+FAST FORWARD BUTTON	早送りボタン
+FILE NOT IMPORTED	ファイルを取り込めませんでした
+GBA GAMES: A FAINT GRID BETWEEN THE PIXELS. AUTO KEEPS YOUR EXISTING GBA SETTING. CHANGES IN THE GAME'S DISPLAY MENU ARE REMEMBERED HERE.	GBAゲーム：ピクセルの間に薄い格子を入れます。自動は今のGBA設定をそのまま使います。ゲーム中の画面メニューでの変更はここに反映されます。
+GBA LCD EFFECT	GBA LCD効果
+Grid Only	グリッドのみ
+HOLD	長押し
+HOLD: RELEASE TO STOP. TOGGLE: PRESS ONCE TO START AND AGAIN TO STOP. APPLIES TO KEYBOARD, CONTROLLER AND ON-SCREEN FAST FORWARD.	長押し：離すと止まります。切り替え：一度押すと開始、もう一度押すと停止。キーボード、コントローラー、画面上の早送りに適用されます。
+HOLD: RELEASE TO STOP. TOGGLE: PRESS ONCE TO START AND AGAIN TO STOP. FOR THE KEYBOARD AND A CONTROLLER; THE >> BUTTON ON THE SCREEN IS ALWAYS A TAP ON, A TAP OFF.	長押し：離すと止まります。切り替え：一度押すと開始、もう一度押すと停止。キーボードとコントローラー用です。画面上の >> ボタンは常にタップでオン、もう一度タップでオフです。
+LCD GRID	LCDグリッド
+LOAD	ロード
+More Files	ほかのファイル
+More Folders	ほかのフォルダ
+NOT FOR THIS VERSION OF THE GAME.	このバージョンのゲームでは使えません。
+No ROMs found yet. Choose the folder containing your ROMs.	ROMがまだ見つかりません。ROMが入っているフォルダを選んでください。
+Parent Folder	上のフォルダ
+Previous Files	前のファイル
+Previous Folders	前のフォルダ
+QUIT GAME?	ゲームを終了しますか？
+RESET GAME?	ゲームをリセットしますか？
+ROM FOLDER CANNOT BE READ	ROMフォルダを読み込めません
+ROM FOLDER CHANGED	ROMフォルダを変更しました
+ROM FOLDER IS NOT AVAILABLE	ROMフォルダを利用できません
+SCANLINES	スキャンライン
+THE WIDESCREEN PATCH DOESN'T FIT	ワイドスクリーンパッチが合いません
+TOGGLE	切り替え
+Use This Folder	このフォルダを使う
+# 3DS: Put On My Switch, Put On My Phone
+Put On My Switch	Switchに入れる
+Put On My Phone	スマホに入れる
+# 3DS: Put On My iPhone
+Put On My iPhone	iPhoneに入れる
+Copy To Your iPhone	iPhoneにコピー
+Building {} For Your iPhone	iPhone用の{}を作成中
+Adding it to FullDex for iPhone	iPhone版FullDexに追加中
+{} For Your iPhone Is Ready	iPhone用の{}ができました
+It is in the folder that opens: {}, FullDex for iPhone and iPad with the game built in.	開いたフォルダにあります：{}（ゲーム入りのiPhone・iPad版FullDex）。
+Install it on your iPhone or iPad the way you installed FullDex, over the one you have: your games and saves stay.	FullDexを入れたときと同じ方法で、今のFullDexに上書きしてiPhoneかiPadに入れてください。ゲームとセーブはそのまま残ります。
+Then {} runs at full speed.	これで{}がフルスピードで動きます。
+Couldn't find FullDex for iPhone. Download the iPhone version of FullDex (the .ipa file) to this PC's Downloads folder and try again.	iPhone版FullDexが見つかりません。iPhone版FullDex（.ipaファイル）をこのPCのダウンロードフォルダに保存して、もう一度試してください。
+This FullDex for iPhone has no 3DS games yet. Download the newer one to this PC's Downloads folder and try again.	このiPhone版FullDexにはまだ3DSのゲームがありません。新しい版をこのPCのダウンロードフォルダに保存して、もう一度試してください。
+Couldn't add it to FullDex for iPhone. Try again; if it fails again, please report it with this PC's log.	iPhone版FullDexに追加できませんでした。もう一度試してください。また失敗したら、このPCのログを添えて報告してください。
+{} IS READY FOR YOUR IPHONE	iPhone用の{}ができました
+MAKING {} FOR YOUR IPHONE: THE GAME'S OPTIONS SHOW HOW IT IS GOING	iPhone用の{}を作成中：ゲームのオプションで進み具合がわかります
+Pick Where It Goes	入れ先を選ぶ
+Build	作成
+Copy To Your Phone	スマホにコピー
+Put {} On Your Switch	{}をSwitchに入れる
+Take the SD card out of your Switch and put it in this PC: FullDex finds it and does the rest. It uses your own dump and takes 5 to 10 minutes.	SwitchからSDカードを抜いてこのPCに入れてください。FullDexが見つけて残りをやります。あなた自身のダンプを使い、5〜10分かかります。
+The first time, FullDex also downloads the Switch tools (about 90 MB).	初回はSwitch用のツール（約90 MB）もダウンロードします。
+The first time, FullDex also downloads the Switch tools (about 110 MB).	初回はSwitch用のツール（約110 MB）もダウンロードします。
+The first time, FullDex also downloads the Switch tools (about 35 MB).	初回はSwitch用のツール（約35 MB）もダウンロードします。
+No SD card found yet: put it in and it shows up here.	まだSDカードが見つかりません。入れるとここに表示されます。
+SD Card ({})	SDカード（{}）
+Save To A Folder Instead	フォルダに保存する
+Keep Using FullDex	FullDexを使い続ける
+Open The Folder	フォルダを開く
+Try Again	もう一度
+Building {} For Your Switch	Switch用の{}を作成中
+Building {} For Your Phone	スマホ用の{}を作成中
+Leave the SD card in. You can keep using FullDex: the game's options show how it is going.	SDカードは入れたままにしてください。FullDexは使い続けられます。進み具合はゲームのオプションで見られます。
+You can keep using FullDex: the game's options show how it is going.	FullDexは使い続けられます。進み具合はゲームのオプションで見られます。
+Getting the Switch tools (once)	Switch用ツールを取得中（初回のみ）
+Getting the tools (once)	ツールを取得中（初回のみ）
+Building the game from your dump	ダンプからゲームを作成中
+Making the shaders	シェーダーを作成中
+Saving it in a folder	フォルダに保存中
+Copying it to the SD card ({})	SDカードにコピー中（{}）
+About a minute left	残り約1分
+About {#} minutes left	残り約{}分
+{} Is On Your SD Card	{}をSDカードに入れました
+{} Is Ready For Your Switch	Switch用の{}ができました
+{} For Your Phone Is Ready	スマホ用の{}ができました
+Now, on your Switch: put the SD card back in, open FullDex and pick {} in the 3DS Beta tab.	次はSwitchで：SDカードを戻し、FullDexを開いて3DS Betaタブの{}を選んでください。
+Also added {#} shaders your Switch found while you played, so those spots no longer stutter.	プレイ中にSwitchが見つけたシェーダー{}個も追加したので、その場面でカクつかなくなります。
+Next time you put the card in this PC, Put On My Switch picks up any new shaders.	次にこのPCにカードを入れた時、Switchに入れるで新しいシェーダーも取り込めます。
+Copy the folder {} into /switch/ on your Switch's SD card (it has the game and your dump in it).	フォルダ{}をSwitchのSDカードの/switch/にコピーしてください（ゲームとダンプが入っています）。
+Then open FullDex on your Switch and pick {} in the 3DS Beta tab.	それからSwitchでFullDexを開き、3DS Betaタブの{}を選んでください。
+# DS: Put On This PC, the native Windows programs (Platinum, HeartGold, SoulSilver, Black, White)
+Put On This PC	このPCに入れる
+Building {} For This PC	このPC用の{}を作成中
+Making the PC program	PC用プログラムを作成中
+{} Is Ready On This PC	このPC用の{}ができました
+Play {} as usual: it now runs as a native PC game.	いつも通り{}を遊んでください。PCのネイティブゲームとして動きます。
+{} IS READY ON THIS PC	このPC用の{}ができました
+MAKING {} FOR THIS PC: THE GAME'S OPTIONS SHOW HOW IT IS GOING	このPC用の{}を作成中：ゲームのオプションで進み具合がわかります
+# DS: Put On My Switch for the native Switch programs (English Black, HeartGold, SoulSilver)
+Take the SD card out of your Switch and put it in this PC: FullDex makes {} a native Switch game from your own ROM and puts it on the card. It takes about 10 minutes.	SwitchからSDカードを抜いてこのPCに入れてください。FullDexがあなた自身のROMから{}をSwitchのネイティブゲームにして、カードに入れます。約10分かかります。
+The first time, FullDex also downloads the tools it needs (about 800 MB).	初回は必要なツール（約800 MB）もダウンロードします。
+Building the game from your ROM	ROMからゲームを作成中
+Making the Switch program	Switch用プログラムを作成中
+Now, on your Switch: put the SD card back in, open FullDex and play {} as usual: it now runs as a native Switch game.	次はSwitchで：SDカードを戻し、FullDexを開いていつも通り{}を遊んでください。Switchのネイティブゲームとして動きます。
+Copy the folder {} into /switch/ on your Switch's SD card.	フォルダ{}をSwitchのSDカードの/switch/にコピーしてください。
+Then open FullDex on your Switch and play {} as usual: it now runs as a native Switch game.	それからSwitchでFullDexを開き、いつも通り{}を遊んでください。Switchのネイティブゲームとして動きます。
+This ROM can't be used: it needs a clean dump of {} in English.	このROMは使えません。英語版{}のクリーンなダンプが必要です。
+This ROM can't be used: it needs a clean, unmodified dump of {}.	このROMは使えません。改造されていない{}のクリーンなダンプが必要です。
+Copy {}.so to your phone (USB cable, Google Drive, anything).	{}.soをスマホにコピーしてください（USBケーブル、Googleドライブなど何でも）。
+Then in FullDex on your phone, open {}'s Game Options and choose Use Game Code From PC.	それからスマホのFullDexで{}のゲームオプションを開き、PCのゲームコードを使うを選んでください。
+Couldn't Finish	完了できませんでした
+Couldn't download the tools. Check the internet connection and try again.	ツールをダウンロードできませんでした。インターネット接続を確認して、もう一度試してください。
+Couldn't unpack the tools.	ツールを展開できませんでした。
+The tools download was not complete. Try again.	ツールのダウンロードが完全ではありません。もう一度試してください。
+Couldn't put the tools in place.	ツールを配置できませんでした。
+Not enough space: it needs {} GB free and there is {} GB.	空き容量が足りません：{} GB必要で、{} GBしかありません。
+Couldn't copy it. Is the SD card still in, and not locked?	コピーできませんでした。SDカードは入ったままで、ロックされていませんか？
+The tools are missing. Try again to download them.	ツールがありません。もう一度試してダウンロードしてください。
+Building it didn't work. Try again; if it fails again, please report it with this PC's log.	作成できませんでした。もう一度試してください。また失敗したら、このPCのログを添えて報告してください。
+Stopped. Nothing was finished.	中止しました。何も完了していません。
+Nothing else on your SD card was changed.	SDカードのほかの部分は変わっていません。
+{} IS READY FOR YOUR SWITCH	SWITCH用の{}ができました
+{} IS READY FOR YOUR PHONE	スマホ用の{}ができました
+COULDN'T FINISH {}: CHOOSE IT AGAIN IN THE GAME'S OPTIONS	{}を完了できませんでした：ゲームのオプションでもう一度選んでください
+Set Up {} On A Windows PC	Windows PCで{}を準備する
+The Switch can't build 3DS games itself. FullDex on a Windows PC does it in 5 to 10 minutes, from your own dump.	Switchは3DSのゲームを自分で作成できません。Windows PCのFullDexなら、あなた自身のダンプから5〜10分で作成できます。
+1. Put this SD card in your PC.	1. このSDカードをPCに入れる。
+2. In FullDex on the PC, open {}'s Game Options and choose Put On My Switch.	2. PCのFullDexで{}のゲームオプションを開き、Switchに入れるを選ぶ。
+3. Put the card back here: {} is ready to play.	3. カードをここに戻せば、{}を遊べます。
+OK	OK
+Needs A One-Time Setup	一度だけ準備が必要
+# 3DS on phones: getting a game ready
+Get {} Ready	{}を準備する
+A one-time step so it runs at full speed.	フルスピードで動かすための一度だけの準備です。
+A Windows PC does it in 5 to 10 minutes; this phone in about 25 (keep it plugged in, it gets warm).	Windows PCなら5〜10分、このスマホなら約25分です（充電したままに。熱くなります）。
+Until then it plays through an emulator: slower, and busy scenes can stutter.	それまではエミュレーターで遊べます。遅く、込み入った場面でカクつくことがあります。
+With A Windows PC (Recommended)	Windows PCで（おすすめ）
+On This Phone (About 25 Minutes)	このスマホで（約25分）
+Play Now With The Emulator	今すぐエミュレーターで遊ぶ
+Get {} Ready On A Windows PC	Windows PCで{}を準備する
+1. In FullDex on your PC, open {}'s Game Options and choose Put On My Phone.	1. PCのFullDexで{}のゲームオプションを開き、スマホに入れるを選ぶ。
+2. Copy the file it makes into your ROMs folder here.	2. できたファイルをこのスマホのROMフォルダにコピーする。
+3. FullDex finds it by itself and {} runs at full speed.	3. FullDexが自動で見つけ、{}がフルスピードで動きます。
+Copy {}.so to your phone, into the same folder as your ROMs (USB cable, Google Drive, anything).	{}.soをスマホのROMと同じフォルダにコピーしてください（USBケーブル、Googleドライブなど何でも）。
+Copy the folder {} to your phone, into the same folder as your ROMs (USB cable, Google Drive, anything).	フォルダー {}をスマホのROMと同じフォルダにコピーしてください（USBケーブル、Googleドライブなど何でも）。
+FullDex on your phone finds it by itself and the game runs at full speed.	スマホのFullDexが自動で見つけ、ゲームがフルスピードで動きます。
+ADDING {} TO FULLDEX (ONE TIME, ABOUT 2 GB): THEN IT BUILDS	{}をFULLDEXに追加中（初回のみ、約2 GB）：その後作成します
+{}: NOT A 3DS GAME FULLDEX PLAYS (X, Y, OMEGA RUBY, ALPHA SAPPHIRE, SUN, MOON, ULTRA SUN, ULTRA MOON)	{}: FULLDEX で遊べる 3DS ソフトではありません（X、Y、オメガルビー、アルファサファイア、サン、ムーン、ウルトラサン、ウルトラムーン）
+THAT FILE IS NOT A 3DS GAME FULLDEX PLAYS	そのファイルは FULLDEX で遊べる 3DS ソフトではありません
+ADDING {} TO FULLDEX (ONE TIME, ABOUT 4 GB): THEN IT BUILDS	{}をFULLDEXに追加中（初回のみ、約4 GB）：その後作成します
+ADDING {} TO FULLDEX (ONE TIME, ABOUT 2 GB): IT STARTS WHEN READY	{}をFULLDEXに追加中（初回のみ、約2 GB）：準備ができたら始まります
+ADDING {} TO FULLDEX (ONE TIME, ABOUT 4 GB): IT STARTS WHEN READY	{}をFULLDEXに追加中（初回のみ、約4 GB）：準備ができたら始まります
+Add ROM	ROMを追加
+ADD ROM	ROMを追加
+{}: ADD YOUR .3DS DUMP TO YOUR ROMS FOLDER	{}：自分の .3DS ダンプを ROM フォルダに入れてください
+{}: ADD YOUR DS ROM TO YOUR ROMS FOLDER	{}：自分の DS ROM を ROM フォルダに入れてください
+ROMS FOLDER	ROMフォルダ
+WHERE FULLDEX LOOKS FOR YOUR ROMS, AND IN THE FOLDERS INSIDE IT.	FULLDEXがROMを探す場所（中のフォルダも含む）。
+CHOOSE TO PICK ANOTHER FOLDER.	選ぶと別のフォルダにできます。
+THE ROMS PAGE HAS THIS TOO.	ROMページでも変更できます。
+# 1.7.1: file, shortcut, 3DS setup and cloud messages
+A FILE IS BLOCKED BY {}	{} がファイルをふさいでいます
+CANNOT CHECK {}	{} を確認できません
+CANNOT COPY INTO LINKED PATH {}	リンクされたパス {} にはコピーできません
+CANNOT COPY LINKED PATH {}	リンクされたパス {} はコピーできません
+CANNOT COPY LINKED OR UNREADABLE PATH {}	リンクされた、または読めないパス {} はコピーできません
+CANNOT MAKE {}	{} を作成できません
+CANNOT READ {}	{} を読み込めません
+CANNOT READ THE CURRENT SAVES FOLDER	現在のセーブフォルダを読み込めません
+CANNOT READ THE CURRENT FOLDER	現在のフォルダを読み込めません
+CANNOT RESOLVE THAT FOLDER	そのフォルダを特定できません
+CHOOSE A FOLDER OUTSIDE THE CURRENT FOLDER	現在のフォルダの外にあるフォルダを選んでください
+COULD NOT COPY {}	{} をコピーできませんでした
+NOT MOVED: CANNOT READ ALL CURRENT FILES	移動していません: 現在のファイルをすべて読み込めません
+NOT MOVED: SOURCE AND DESTINATION ARE THE SAME FILE: {}	移動していません: 移動元と移動先が同じファイルです: {}
+NO DESKTOP SHORTCUT FOR THIS GAME	このゲームのデスクトップショートカットはありません
+COULD NOT REMOVE THE APP SHORTCUT	アプリのショートカットを削除できませんでした
+COULD NOT REMOVE THE APPS MENU SHORTCUT	アプリメニューのショートカットを削除できませんでした
+COULD NOT REMOVE THE DESKTOP SHORTCUT	デスクトップのショートカットを削除できませんでした
+COULD NOT REMOVE THE SHORTCUT	ショートカットを削除できませんでした
+REMOVED FROM YOUR APPS MENU	アプリメニューから削除しました
+REMOVED FROM YOUR APPS MENU AND DESKTOP	アプリメニューとデスクトップから削除しました
+COULDN'T CHECK ITS PREPARATION RESULT	準備の結果を確認できませんでした
+COULDN'T READ ITS PREPARATION OUTPUT	準備の出力を読み込めませんでした
+CANNOT READ THE SAVE IN THE SYNC FOLDER	同期フォルダのセーブを読み込めません
+CLOUD SAVES ARE STILL BUSY: THIS GAME WILL NOT SYNC THIS SESSION	クラウドセーブはまだ処理中です: このゲームは今回同期されません
+# 1.7.1: first start setup and Add ROMs
+Welcome To FullDex	FullDexへようこそ
+A few quick questions to set FullDex up for this device. Every answer can be changed later in Settings.	このデバイス向けにFullDexを設定するための簡単な質問です。答えはあとから設定でいつでも変えられます。
+Start	はじめる
+Skip For Now	今はスキップ
+Your Screens	画面
+Does this device have a second screen, like the AYN Thor or the Ayaneo Flip DS?	このデバイスにはAYN ThorやAyaneo Flip DSのような2つ目の画面がありますか？
+One Screen	画面は1つ
+Two Screens	画面は2つ
+The DS Screens	DSの画面
+How should a DS game's two screens be shown?	DSゲームの2つの画面をどう表示しますか？
+One Widescreen Picture (Recommended)	1枚のワイド画面（おすすめ）
+Side By Side	横に並べる
+One Above The Other	上下に並べる
+Your Screen	あなたの画面
+DS games can fill your screen, or keep the DS's own shape with bars at the sides.	DSゲームは画面いっぱいに表示するか、両側に帯を付けてDSの形のままにできます。
+Fill My Screen (Recommended)	画面いっぱい（おすすめ）
+Keep The DS Shape (4:3)	DSの形のまま（4:3）
+How You Play	遊び方
+What will you mostly play with? With a controller, the right stick can move a cursor on the touch screen.	主に何で遊びますか？コントローラーなら右スティックでタッチ画面のカーソルを動かせます。
+Touch Screen	タッチ画面
+Controller	コントローラー
+Keyboard And Mouse	キーボードとマウス
+Add Your Games	ゲームを追加
+Done	完了
+Add ROMs	ROMを追加
+Put your ROMs (.nds, .gba and .3ds files) in a folder on this device, then choose that folder. They show up here by themselves.	ROM（.nds・.gba・.3dsファイル）をこのデバイスのフォルダーに入れて、そのフォルダーを選んでください。ここに自動で表示されます。
+Put your ROMs in the roms folder beside FullDex on your SD card. They show up here by themselves.	ROMをSDカードのFullDexの横にあるromsフォルダーに入れてください。ここに自動で表示されます。
+Put your ROMs (.nds, .gba and .3ds files) in your ROMs folder, or choose another. They show up here by themselves.	ROM（.nds・.gba・.3dsファイル）をROMフォルダーに入れるか、別のフォルダーを選んでください。ここに自動で表示されます。
+SET UP AGAIN	もう一度設定
+THE FIRST START'S QUESTIONS AGAIN: YOUR SCREENS, THE PICTURE'S SHAPE, HOW YOU PLAY AND WHERE YOUR ROMS GO.	最初の起動時の質問をもう一度：画面、画像の形、遊び方、ROMの場所。
+Game Info	ゲーム情報
+File, size, CRC32 and SHA-1, for a question or a bug report	ファイル、サイズ、CRC32、SHA-1。質問やバグ報告に
+Save As A Text File	テキストファイルに保存
+Saved as {}, in the exports folder beside your saves.	{} として、セーブの横の exports フォルダに保存しました。
+Could not save it in the exports folder.	exports フォルダに保存できませんでした。
+Not found	見つかりません
+Backups	バックアップ
+Quick Save	クイックセーブ
+Saves Location	セーブの場所
+A Word: Turbo, Rebind, Language...	ひとこと: ターボ、キー割り当て、言語...
+Search Settings	設定を検索
+# Spotlight and Handheld layouts
+Spotlight	スポットライト
+Handheld	ハンドヘルド
+Tiles	タイル
+Last Played	最後のプレイ
+Today	今日
+Yesterday	昨日
+{#} Days Ago	{#}日前
+Trainer {}	トレーナー {}
+{#} Caught	{#}匹つかまえた
+1 Hour Played	1時間プレイ
+1 Minute Played	1分プレイ
+{#} Hours Played	{#}時間プレイ
+{#} Minutes Played	{#}分プレイ
+{#} Caught In All Games	全ゲームで{#}匹つかまえた
+Library	ライブラリ
+Add And Manage ROMs	ROMの追加と管理
+Controls, Screens And Sound	操作・画面・サウンド
+Layout And Themes	レイアウトとテーマ
+Help And Credits	ヘルプとクレジット
+Trade And Move Pokémon	ポケモンの交換と移動
+All Games	すべてのゲーム
+How the home screen is set out. Sidebar has Continue Playing above the games. Grid Only hides that banner and uses the space for more rows. Tiles has a game carousel. Spotlight has your games in a row along the top, the chosen one filling the screen. Handheld has two rows of games and round buttons, with All Games for the rest. Choose it to switch, or use left and right.	ホーム画面の並べ方です。サイドバーはゲームの上に「続きから遊ぶ」を表示します。グリッドのみはそのバナーを隠し、その分ゲームを多く並べます。タイルはゲームのカルーセルです。スポットライトはゲームを上部に一列に並べ、選んだゲームが画面いっぱいに表示されます。ハンドヘルドはゲーム2列と丸いボタンで、残りは「すべてのゲーム」にあります。選んで切り替えるか、左右で変更します。
+Last Played {}	最後のプレイ: {}
+Time Played	プレイ時間
+{#} Hours	{#}時間
+1 Hour	1時間
+{#} Minutes	{#}分
+Pokédex	ポケモン図鑑
+Finding a cover on SteamGridDB	SteamGridDBでカバーを検索中
+Loading the Theme Gallery	テーマギャラリーを読み込み中
+Today, {}	今日 {}
+Yesterday, {}	昨日 {}
+To add an HD texture pack, drag its folder or zip file onto this window.	HDテクスチャパックを追加するには、そのフォルダーかzipファイルをこのウィンドウにドラッグしてください。
+Remove The Texture Packs	テクスチャパックを外す
+HD texture pack {}: checking it	HDテクスチャパック {}：確認中
+HD texture pack {}: no pictures in it	HDテクスチャパック {}：画像がありません
+HD texture pack {}: {#} pictures	HDテクスチャパック {}：画像{}枚
+Adding the HD texture packs	HDテクスチャパックを追加中
+Also added the HD texture packs: {#} pictures.	HDテクスチャパックも追加しました：画像{}枚。
+Copy the folder {}-hd-textures beside it: the game finds its HD textures there.	フォルダー {}-hd-textures も横にコピーしてください：ゲームはそこでHDテクスチャを見つけます。
+Couldn't add the HD texture pack. Is there room for it?	HDテクスチャパックを追加できませんでした。空き容量は足りていますか？
+Preparing {}	{}を準備中
+Couldn't Prepare {}	{}を準備できませんでした
+{} Is Ready	{}の準備ができました
+The one-time setup is done. The game is starting.	一度だけの準備が終わりました。ゲームを起動しています。
+A one-time setup so the game runs at full speed. It starts by itself when it is done.	ゲームを最高速度で動かすための一度だけの準備です。終わると自動で始まります。
+Copying the dump	ダンプをコピー中
+Unpacking the compiler	コンパイラーを展開中
+Getting ready	準備中
+Translating the game's code	ゲームのコードを変換中
+Building the game's code	ゲームのコードをビルド中
+Finishing	仕上げ中
+Working out the time left	残り時間を計算中
+About {#} hours left	残り約{}時間
+{#} of {#} files	{}/{}ファイル
+Elapsed {}	経過時間：{}
+# 3DS: an HD texture pack for playing here (game options, HD Texture Pack), and Put On My Switch / Phone's drop line
+HD Texture Pack	HDテクスチャパック
+HD Texture Pack For {}	{} のHDテクスチャパック
+An HD texture pack swaps the game's textures for sharper ones made by fans.	HDテクスチャパックは、ゲームのテクスチャをファンが作ったより鮮明なものに置き換えます。
+It is optional: {} plays as normal without one.	使うかどうかは自由です：{} はパックがなくても普通に遊べます。
+To add one, drag the pack's folder or zip file onto this window.	追加するには、パックのフォルダーかzipファイルをこのウィンドウにドラッグしてください。
+Turn it off at any time in the game's menu: 3DS, HD textures.	ゲームのメニューの 3DS、HDテクスチャ からいつでもオフにできます。
+Looking for an installed pack	入っているパックを確認中
+No HD texture pack installed	HDテクスチャパックは入っていません
+Installed: {#} pictures	入っているパック：画像{}枚
+Add The Pack	パックを追加
+Remove The Installed Pack	入っているパックを外す
+Clear The Dropped Packs	ドロップしたパックを取り消す
+Removing The HD Texture Pack	HDテクスチャパックを外しています
+Adding The HD Texture Pack	HDテクスチャパックを追加しています
+A big pack takes a minute or two.	大きなパックだと1、2分かかります。
+{#} of {#} pictures	画像 {} / {} 枚
+HD Texture Pack Removed	HDテクスチャパックを外しました
+{} plays with its own textures again.	{} は元のテクスチャに戻りました。
+{} Has Its HD Textures	{} にHDテクスチャが入りました
+Added {#} pictures. You see them the next time you play {}.	画像を{}枚追加しました。次に {} を遊ぶときに表示されます。
+Couldn't remove the HD texture pack. Is the game still open?	HDテクスチャパックを外せませんでした。ゲームがまだ開いていませんか？
+Optional: drag an HD texture pack's folder or zip file onto this window to add it.	使うかどうかは自由です：HDテクスチャパックのフォルダーかzipファイルをこのウィンドウにドラッグすると追加できます。
+# Android, a 3DS game: Launch With OpenGL (#323), and the notes its start gives
+Launch With OpenGL	OpenGLで起動
+THIS VERSION OF THE 3DS GAMES CANNOT LAUNCH WITH OPENGL	このバージョンの3DSゲームはOpenGLで起動できません
+STARTING WITH OPENGL	OpenGLで起動中
+WAIT FOR THE GAME TO FINISH	ゲームが終わるまで待ってください
+CHOOSE THE GAME ONCE FIRST: THAT ADDS IT TO FULLDEX	まず一度ゲームを選んでください: それでFULLDEXに追加されます
+Christmas Snow	クリスマスの雪
+Snow on the game list in December, with a snowflake button beside Search	12月はゲームリストに雪が降り、検索の横に雪の結晶のボタンが出ます
+In December, snow falls on the game list's background and slowly builds up behind the cards.	12月はゲームリストの背景に雪が降り、カードの後ろに少しずつ積もります。
+On: a snowflake button sits beside Search to stop the snow and start it again. Off: no snow and no button, all year. Choose it to switch.	オン: 検索の横の雪の結晶のボタンで、雪を止めたりまた降らせたりできます。オフ: 一年中、雪もボタンもありません。選ぶと切り替わります。
+Saves	セーブデータ
+Regions	地方
+View	表示方法
+Unseen	未発見
+Seen	見つけた
+Caught	捕まえた
+Grid	グリッド
+List	リスト
+Counted	カウントする
+Not Counted	カウントしない
+A ROM hack	改造ROM
+Can't be read	読み込めません
+None to show	表示するものがありません
+Not seen yet	まだ見つけていない
+Caught in	捕まえたゲーム
+Seen in	見つけたゲーム
+HP	HP
+Attack	こうげき
+Defense	ぼうぎょ
+Sp. Atk	とくこう
+Sp. Def	とくぼう
+Speed	すばやさ
+type:Normal	ノーマル
+type:Fighting	かくとう
+type:Flying	ひこう
+type:Poison	どく
+type:Ground	じめん
+type:Rock	いわ
+type:Bug	むし
+type:Ghost	ゴースト
+type:Steel	はがね
+type:Fire	ほのお
+type:Water	みず
+type:Grass	くさ
+type:Electric	でんき
+type:Psychic	エスパー
+type:Ice	こおり
+type:Dragon	ドラゴン
+type:Dark	あく
+type:Fairy	フェアリー
+dex:caught	匹捕まえた
+dex:seen	匹見つけた
+dex:in all	匹中
+Partial	一部のみ
+From:	対象:
+Left out:	対象外:
+Combined Pokédex ideas (PR #169)	まとめた図鑑のアイデア (PR #169)
+No saves found yet	セーブデータがまだありません
+Choose which saves count in the Pokédex. A save that isn't yours, or a test, can be left out.	図鑑に数えるセーブデータを選びます。自分のものでないデータやテスト用のデータは外せます。
+A save found later counts until you say otherwise.	あとで見つかったセーブデータは、外すまで数えられます。
+A counted save can't be read, so the counts are partial.	数えるセーブデータが読み込めないため、数は一部のみです。
+Choose which regions count in the National total. A region left out is still shown on its own.	全国の合計に数える地方を選びます。外した地方も個別には表示されます。
+None caught yet	まだ捕まえていない
+Play (Native)	プレイ（ネイティブ）
+Play (Emulator)	プレイ（エミュレーター）
+Delete Native Build	ネイティブ版を削除
+Delete {}'s Native Build?	{} のネイティブ版を削除しますか？
+FullDex goes back to playing {} in the emulator, as it did before it was built. Your save stays. Put On This PC builds it again whenever you like.	FullDex は {} をビルド前と同じくエミュレーターでプレイするように戻ります。セーブデータは残ります。「このPCに入れる」でいつでも再ビルドできます。
+THE PATCH IS TOO LARGE	パッチが大きすぎます
+NONE OF YOUR ROMS IS THE DUMP THIS PATCH WAS MADE FOR	このパッチの元になったダンプがROMの中にありません
+Patch: {}	パッチ: {}
+Choose your ROMs (.nds, .gba, .gb or .zip) from Files, iCloud Drive or another app, or open one with FullDex. They can also go in the Files app: On My iPhone (or iPad) > Pokemon Fulldex > roms.	ROM（.nds、.gba、.gb、.zip）をファイル、iCloud Drive、または他のアプリから選ぶか、FullDexで開いてください。ファイルアプリの「このiPhone内（またはiPad内）> Pokemon Fulldex > roms」に入れることもできます。
+Choose ROMs	ROMを選ぶ
+Add Games To This Tab From A Game's Menu (Tap A Game)	ゲームのメニュー（ゲームをタップ）から、このタブにゲームを追加できます
+Add Games To Home From A Game's Menu (Tap A Game)	ゲームのメニュー（ゲームをタップ）から、ホームにゲームを追加できます
+A link that starts this game is copied. In the Shortcuts app, make a new shortcut with the Open URLs action, paste the link, then choose Add to Home Screen from the shortcut's menu.	このゲームを始めるリンクをコピーしました。ショートカットAppで「URLを開く」アクションの新しいショートカットを作り、リンクを貼り付けて、ショートカットのメニューから「ホーム画面に追加」を選んでください。
+Open Shortcuts	ショートカットを開く
+Tap a row to change it, or drag its slider.	行をタップして変更するか、スライダーをドラッグします。
+Tap Picture to choose one of your photos.	「画像」をタップして写真を選びます。
+The code is copied and Google's page is open: paste the code there, allow Fulldex, then come back.	コードをコピーし、Googleのページを開きました。そこにコードを貼り付けてFulldexを許可し、戻ってきてください。
+Save Folder	セーブフォルダ
+No Other Game Folders	ほかのゲームフォルダがありません
+Not For This Game	このゲームには使えません
+Save Folder Changed	セーブフォルダを変更しました
+Bank	バンク
+Boxes	ボックス
+The Bank keeps your Pokémon outside your games, in the saves folder. A Pokémon leaves it only for a game of its own generation or a newer one.	バンクはゲームの外、セーブフォルダにポケモンを預かります。ポケモンは同じ世代か、より新しい世代のゲームにだけ移せます。
+{} moved to {} ({}). The game's save was backed up first.	{}を{}({})に移しました。先にゲームのセーブをバックアップしました。
+{} moved to {} ({}). Both saves were backed up first.	{}を{}({})に移しました。先に両方のセーブをバックアップしました。
+THERE IS NO ROOM IN THE BANK	バンクに空きがありません
+POKEMON EVOLVE IN A GAME, NOT IN THE BANK	ポケモンはバンクではなくゲームの中で進化します
+THE BANK KEEPS POKEMON: IT DOES NOT TRADE THEM	バンクはポケモンを預かるだけで、交換はしません
+Summary	ようす
+Close Summary	ようすを閉じる
+Copy As Showdown Text	Showdown形式でコピー
+Nature	せいかく
+Ability	とくせい
+Item	もちもの
+Met	であった場所
+Stats	ステータス
+Moves	わざ
+IV	個体値
+EV	努力値
+Lv	Lv
+Shiny	色違い
+Sort By Number	番号順に並べる
+Sort By Level	レベル順に並べる
+Sort By IVs	個体値順に並べる
+Sort By Type	タイプ順に並べる
+The box is sorted.	ボックスを並べ替えました。
+The box is sorted. The save was backed up first.	ボックスを並べ替えました。先にセーブをバックアップしました。
+Could not sort the box. {}	ボックスを並べ替えられませんでした。{}
+Copied as Showdown text, and saved in the showdown folder.	Showdown形式でコピーし、showdownフォルダに保存しました。
+Saved as Showdown text in the showdown folder.	Showdown形式でshowdownフォルダに保存しました。
+Could not save the Showdown text.	Showdown形式で保存できませんでした。
+An egg has no Showdown text.	タマゴはShowdown形式にできません。
+CHOOSE A BOX TO SORT	並べ替えるボックスを選んでください
+IVs / EVs	個体値 / 努力値
+Sort This Box	このボックスを並べ替える
+Select	えらぶ
+Unselect	えらぶのをやめる
+Clear Selection	選択をすべて解除
+Selected	選択中
+Move {} Selected To {}	選んだ{}匹を{}へ移す
+{} Pokémon moved to {}. Both saves were backed up first.	ポケモン{}匹を{}に移しました。先に両方のセーブをバックアップしました。
+{} Pokémon moved to {}. The game's save was backed up first.	ポケモン{}匹を{}に移しました。先にゲームのセーブをバックアップしました。
+{} could not move.	{}匹は移せませんでした。
+None of them could move there.	どれも移せませんでした。
+Could not move them. {}	移せませんでした。{}
+Owned	持っている
+Not Owned	持っていない
+Edit	へんしゅう
+Turn On Editing	へんしゅうをオンにする
+Turn Off Editing	へんしゅうをオフにする
+Max IVs	個体値を最大に
+Clear EVs	努力値をリセット
+Level 100	レベル100
+Max Friendship	なつき度を最大に
+Next Nature	次のせいかく
+Other Ability	ほかのとくせい
+Nothing Looks Wrong	おかしな所はありません
+Changed.	変更しました。
+Changed. The save was backed up first.	変更しました。先にセーブをバックアップしました。
+Could not change it. {}	変更できませんでした。{}
+Editing is off. Pokémon changed here may not be allowed in online battles or trades.	へんしゅうはオフです。ここで変えたポケモンは、通信対戦や交換で使えないことがあります。
+Editing is on. The save is backed up before each change.	へんしゅうはオンです。変更のたびに先にセーブをバックアップします。
+Editing is off.	へんしゅうはオフです。
+An IV above 31	31を超える個体値
+An EV above 255	255を超える努力値
+More than 510 EVs in all	努力値の合計が510を超えています
+A level outside 1 to 100	1から100の外のレベル
+A level below the one it was met at	出会ったときより低いレベル
+The same move twice	同じわざが2つ
+No first move	1つめのわざがありません
+A Pokémon this game does not have	このゲームにいないポケモン
+Mystery Gift	ふしぎなおくりもの
+Wonder Cards from the mystery-gift folder beside your saves	セーブの横のmystery-giftフォルダのふしぎなカード
+Open Mystery Gift Folder	ふしぎなおくりものフォルダを開く
+There is no save for {} yet: play it and save once, then add a gift.	{}のセーブがまだありません。一度遊んでセーブしてから、おくりものを追加してください。
+There is no Wonder Card for this game in the mystery-gift folder beside your saves. Put Wonder Card files there (.pcd or .wc4 for Diamond, Pearl, Platinum, HeartGold and SoulSilver; .pgf for Black, White, Black 2 and White 2), then choose Mystery Gift again.	セーブの横のmystery-giftフォルダに、このゲームのふしぎなカードがありません。ふしぎなカードのファイル(ダイヤモンド・パール・プラチナ・ハートゴールド・ソウルシルバーは.pcdか.wc4、ブラック・ホワイト・ブラック2・ホワイト2は.pgf)を入れてから、もう一度ふしぎなおくりものを選んでください。
+Choose a Wonder Card. {} gets it as Mystery Gift gives it: the deliveryman hands it over. Your save is backed up first.	ふしぎなカードを選んでください。{}にふしぎなおくりものと同じように届き、はいたついんが渡してくれます。先にセーブをバックアップします。
+Choose a Wonder Card. {} gets it as Mystery Gift gives it: the deliveryman hands it over. Your save is backed up first, and goes up to the cloud.	ふしぎなカードを選んでください。{}にふしぎなおくりものと同じように届き、はいたついんが渡してくれます。先にセーブをバックアップし、クラウドにも送ります。
+{} is waiting for you: the deliveryman hands it over. Your save before it is in the backups.	{}が届いています。はいたついんから受け取ってください。前のセーブはバックアップにあります。
+No gift added: {}	おくりものを追加できませんでした: {}
+Rename Box	ボックスの名前を変える
+Nickname	ニックネーム
+BOX NAME	ボックスの名前
+The Box's Name	ボックスの名前
+The Pokémon's Nickname	ポケモンのニックネーム
+The box is renamed.	ボックスの名前を変えました。
+Could not rename it. {}	名前を変えられませんでした。{}
+Next Box and Previous Box go through the Bank's boxes; there is always an empty one at the end.	次のボックスと前のボックスでバンクのボックスを見られます。最後にはいつも空のボックスがあります。
+Nuzlocke Report	ナズロック記録
+Where each Pokémon was met: the first in each place, and the rest	ポケモンと出会った場所: 場所ごとの最初の1匹と、そのほか
+Saved as {}	{}として保存しました
+Could not save the report.	記録を保存できませんでした。
+The Hub cannot read this save's Pokémon, or it has none yet.	Hubはこのセーブのポケモンを読めないか、まだポケモンがいません。
+{} Pokémon met in {} places.	{}匹のポケモンと{}か所で出会いました。
+Trainer Card	トレーナーカード
+Name, ID, money, badges and time played; money and items with editing on	名前・ID・おこづかい・バッジ・プレイ時間。へんしゅうがオンならおこづかいと道具も
+ID {}	ID {}
+Money {}	おこづかい {}
+Badges {}	バッジ {}
+Played {}	プレイ時間 {}
+{} items of {} kinds	道具{}個（{}種類）
+To change money or items, turn on editing: Move Pokémon, a Pokémon's Summary, Edit.	おこづかいや道具を変えるには、へんしゅうをオンにしてください: ポケモンを移動、ポケモンのようす、へんしゅう。
+Max Money	おこづかいを最大に
+Refill Items	道具を補充
+Money set to the most. Your save before it is in the backups.	おこづかいを最大にしました。前のセーブはバックアップにあります。
+{} items refilled to 99. Your save before it is in the backups.	道具{}個を99にしました。前のセーブはバックアップにあります。
+Every item is at 99 already.	道具はすべて99です。
+Not changed: {}	変更していません: {}
+The Hub cannot read this save's trainer card.	Hubはこのセーブのトレーナーカードを読めません。
+Pick Up	つかむ
+Put Here	ここにおく
+Put Back	もとにもどす
+Holding {}: choose where it goes.	{}をつかんでいます。おく場所を選んでください。
+{} moved.	{}を移しました。
+{} moved. The saves were backed up first.	{}を移しました。先にセーブをバックアップしました。
+Enter: put it here	Enter: ここにおく
+Esc: put it back	Esc: もとにもどす
+Enter: pick up	Enter: つかむ
+Right: more	右: そのほか
+Right Box	右のボックス
+Left Box	左のボックス
+An Empty Place	あいている場所
+Enter puts {} here.	Enterで{}をここにおきます。
+Pick a Pokémon up with Enter and put it down here, in this game or the other.	Enterでポケモンをつかみ、ここにおけます。このゲームでも、もう一方でも。
+THE PARTY IS ARRANGED IN THE GAME	てもちは ゲームの中で ならべかえてください
+Looks Right	問題なし
+Check It	要確認
+Game Tools	ゲームのツール
+Mystery Gift, Trainer Card, Nuzlocke Report and backups	ふしぎなおくりもの・トレーナーカード・ナズロック記録・バックアップ
+{} Games	{}本のゲーム
+{} Game	{}本のゲーム
+Each game's own tools: give it a Mystery Gift from your Wonder Card files, see its Trainer Card, make a Nuzlocke Report of where every Pokémon was met, and go back to a backup.	ゲームごとのツール: ふしぎなカードのファイルからふしぎなおくりものを届け、トレーナーカードを見て、ポケモンと出会った場所のナズロック記録を作り、バックアップにもどせます。
+Open it to choose a game.	開いてゲームを選んでください。
+No game has a save yet	まだセーブのあるゲームがありません
+Choose a game for its tools: Mystery Gift, the Trainer Card, the Nuzlocke Report, and its backups, exports and imports.	ツールを使うゲームを選んでください: ふしぎなおくりもの、トレーナーカード、ナズロック記録、バックアップ・書き出し・読み込み。
+Changing money or items needs editing turned on (Move Pokémon, a Pokémon, Edit). Each save is backed up before anything is written.	おこづかいや道具を変えるには、へんしゅうをオンにしてください(ポケモンを移動、ポケモン、へんしゅう)。書きこむ前にセーブをバックアップします。
+A ROM hack's save is only read here: its items and data can be its own.	改造ROMのセーブはここでは読むだけです。道具やデータが独自のことがあります。
+Your Pokémon in every game and the Bank: move, sort, check and edit	すべてのゲームとバンクのポケモン: 移動・並べ替え・確認・へんしゅう
+Your Pokémon in every game and the Bank, box by box: pick one up and put it down in another game, the Bank or another box; see its summary; sort and edit.	すべてのゲームとバンクのポケモンをボックスごとに: つかんで、ほかのゲーム・バンク・ボックスにおけます。ようすを見て、並べ替え、へんしゅうもできます。
+Changing money or items needs editing turned on (Bank, a Pokémon, Edit). Each save is backed up before anything is written.	おこづかいや道具を変えるには、へんしゅうをオンにしてください(バンク、ポケモン、へんしゅう)。書きこむ前にセーブをバックアップします。
+To change money or items, turn on editing: Bank, a Pokémon, Edit.	おこづかいや道具を変えるには、へんしゅうをオンにしてください: バンク、ポケモン、へんしゅう。
+A ROM hack's save is only looked at here: its Pokémon can't be picked up.	改造ROMのセーブはここでは見るだけです。ポケモンはつかめません。
+The save did not read back as written, so it was put back as it was	セーブデータが書いたとおりに読み戻せなかったため、元に戻しました
+The save did not read back as written: restore its backup	セーブデータが書いたとおりに読み戻せませんでした。バックアップを復元してください
+Snapshots	スナップショット
+None yet: copies you keep until you delete them	まだありません：削除するまで残るコピー
+1 kept	1 件保存
+{} kept	{} 件保存
+Take A Snapshot	スナップショットを作る
+Go Back To {}	{} に戻る
+Go Back To {}?	{} に戻りますか？
+A snapshot is a copy of this save that stays until you delete it, while backups come and go. Take one before a big choice and go back to it at any time.	スナップショットは、削除するまで残るこのセーブデータのコピーです。バックアップは入れ替わっていきます。大きな選択の前に作っておけば、いつでもそこに戻れます。
+There is no save to take a snapshot of yet.	スナップショットを作るセーブデータがまだありません。
+Could not take a snapshot.	スナップショットを作れませんでした。
+Snapshot taken. It stays in the snapshots folder beside your saves until you delete it.	スナップショットを作りました。削除するまで、セーブフォルダの snapshots に残ります。
+That snapshot is not there any more.	そのスナップショットはもうありません。
+The snapshot cannot be read.	スナップショットを読み込めません。
+Your save as it is now goes to the backups first, so Restore A Backup can bring it back.	今のセーブデータは先にバックアップに入るので、「バックアップを復元」で戻せます。
+Not restored: your save could not be backed up first.	復元していません：先にセーブデータをバックアップできませんでした。
+Not restored: {}	復元していません：{}
+Back to the snapshot from {}. Your save before it is in the backups.	{} のスナップショットに戻しました。それまでのセーブデータはバックアップにあります。
+Copy {} Selected To {}	選んだ {} 匹を {} にコピー
+{} Pokémon copied to {}.	{} 匹のポケモンを {} にコピーしました。
+{} Pokémon copied to {}. The save there was backed up first.	{} 匹のポケモンを {} にコピーしました。コピー先のセーブデータは先にバックアップしました。
+Could not copy them. {}	コピーできませんでした。{}
+None of them could be copied there.	どれもそこにはコピーできませんでした。
+{} could not be copied.	{} 匹はコピーできませんでした。
+Release {} Selected	選んだ {} 匹を逃がす
+Yes, Release {}	はい、{} 匹を逃がす
+Keep Them	逃がさない
+Leaves its {} behind	{} は置いていきます
+Forgets {}	{} を忘れます
+Move it anyway?	それでも移動しますか？
+Yes, Move It	はい、移動する
+Keep It Here	ここに残す
+Released Pokémon are gone from the save for good. It is backed up first.	逃がしたポケモンはセーブデータから完全にいなくなります。先にバックアップします。
+{} Pokémon released.	{} 匹のポケモンを逃がしました。
+{} Pokémon released. The save was backed up first.	{} 匹のポケモンを逃がしました。セーブデータは先にバックアップしました。
+{} could not be released.	{} 匹は逃がせませんでした。
+Could not release them. {}	逃がせませんでした。{}
+None of them could be released. {}	どれも逃がせませんでした。{}
+The last Pokémon in the party cannot be released	手持ちの最後のポケモンは逃がせません
+Lock This Box	このボックスをロック
+Unlock This Box	このボックスのロックを解除
+Box locked. Nothing in it can be moved, released, edited or sorted, and nothing new goes in, until you unlock it.	ボックスをロックしました。ロックを解除するまで、中のポケモンは移動・逃がす・編集・並べ替えができず、新しく入れることもできません。
+Box unlocked.	ボックスのロックを解除しました。
+That box is locked	そのボックスはロックされています
+{} (Locked)	{}（ロック中）
+Next Wallpaper	次の壁紙
+Previous Wallpaper	前の壁紙
+Wallpaper {} of {}. The save was backed up first.	壁紙 {}/{}。セーブデータは先にバックアップしました。
+Could not change the wallpaper. {}	壁紙を変えられませんでした。{}
+Choose A Game On The Main Screen	メイン画面でゲームを選んでください
+Ball	ボール
+Never	まだ
+Import Showdown Text	Showdownのテキストを読み込む
+From The Clipboard	クリップボードから
+{} added to {}. The save was backed up first.	{}を{}に追加しました。先にセーブデータをバックアップしました。
+Could not import it. {}	読み込めませんでした。{}
+Could not import it: {} is not known.	読み込めませんでした: {}が分かりません。
+Could not import it: {} is not in this game.	読み込めませんでした: {}はこのゲームにありません。
+Could not import it: {} is not one of its abilities.	読み込めませんでした: {}はこのポケモンの特性ではありません。
+Choose one of your games to import into	読み込み先のゲームを選んでください
+No Pokémon is named in that text	そのテキストにポケモンの名前がありません
+No Showdown text found. Copy a set first, or put .txt files in the showdown folder.	Showdownのテキストが見つかりません。先にセットをコピーするか、showdownフォルダーに.txtファイルを入れてください。
+Change A Move	わざを変える
+Held Item	持たせる道具
+Set Level	レベルを決める
+No Held Item	持たせない
+Search Again	もう一度探す
+Move {}: {}	わざ{}: {}
+Nothing matches {}.	{}に合うものがありません。
+Move	わざ
+Part Of A Move's Name	わざの名前の一部
+Part Of An Item's Name	道具の名前の一部
+A Level From 1 To 100	1から100のレベル
+It already knows that move	そのわざはもう覚えています
+A level is 1 to 100	レベルは1から100です
+That move is not in this game	そのわざはこのゲームにありません
+That item is not in this game	その道具はこのゲームにありません
+Set IVs	個体値を決める
+Set EVs	努力値を決める
+IVs	個体値
+EVs	努力値
+Six Numbers In Stat Order, Or One For All	能力の順に6つの数字、または全部に1つ
+Type one number or six	数字を1つか6つ入力してください
+Each number is 0 to 31	各数字は0から31です
+Each number is at most 255	各数字は最大255です
+Each number is at most 252	各数字は最大252です
+The six add up to at most 510	6つの合計は最大510です
+IVs And EVs	個体値と努力値
+Space	スペース
+Shiny, Ball And More	色違い・ボールなど
+Make It Shiny	色違いにする
+Make It Not Shiny	色違いをやめる
+Next Ball	次のボール
+Give Pokérus	ポケルスにする
+Remove Pokérus	ポケルスを消す
+Trainer Name	おやの名前
+Met Level	出会ったレベル
+The Original Trainer's Name	おやの名前
+The Level It Was Met At, 0 To 100	出会ったときのレベル（0から100）
+A name is 1 to 7 letters	名前は1から7文字です
+A name is 1 to 12 letters	名前は1から12文字です
+A met level is 0 to 100	出会ったレベルは0から100です
+This game has no balls to choose	このゲームには選べるボールがありません
+Met Place	出会った場所
+Met Date	出会った日
+Part Of A Place's Name	場所の名前の一部
+Year, Month And Day, Like 2008-03-15	年・月・日（例: 2008-03-15）
+That place is not in this game	その場所はこのゲームにありません
+This game keeps no met date	このゲームは出会った日を記録しません
+A date is a real day from 2000 to 2099	日付は2000年から2099年の実在する日です
+Check Its Moves	わざをチェック
+The Bank has no game to check its moves against. Check it in a game's box.	バンクにはわざを確かめるゲームがありません。ゲームのボックスで確かめてください。
+The Bank has no game to check its moves against.	バンクにはわざを確かめるゲームがありません。
+Check it in a game's box.	ゲームのボックスで確かめてください。
+The move check reads a DS game of Gen 4 or 5 for now.	わざのチェックは今のところ第4・第5世代のDSのゲームだけです。
+Could not read the game's data from its ROM.	ROMからゲームのデータを読めませんでした。
+Every move it knows can be learned in this game.	覚えているわざはすべてこのゲームで覚えられます。
+No way found to learn {}. An event or a trade may have taught it.	{}を覚える方法が見つかりません。イベントや交換で覚えた可能性があります。
+No way found to learn {}.	{}を覚える方法が見つかりません。
+An event or a trade may have taught it.	イベントや交換で覚えた可能性があります。
+Held Item: {}	持ち物: {}
+Level: {}	レベル: {}
+Ball: {}	ボール: {}
+Trainer Name: {}	おや: {}
+Met Place: {}	出会った場所: {}
+Met Date: {}	出会った日: {}
+Met Level: {}	出会ったレベル: {}
+IVs: {}	個体値: {}
+EVs: {}	努力値: {}
+No way found to learn {}	{}を覚える方法が見つかりません
+HP, Atk, Def, SpA, SpD, Spe, Or One For All	HP・攻撃・防御・特攻・特防・素早さ、または全部に1つ
+An ability this Pokémon cannot have	このポケモンが持てない特性
+A gender this Pokémon cannot have	このポケモンにありえない性別
+A gender its personality value does not give	性格値と合わない性別
+A ball its game does not have	元のゲームにないボール
+A met place its game does not have	元のゲームにない出会った場所
+Fix It	直す
+Fixed 1 thing.	1つ直しました。
+Fixed {} things.	{}つ直しました。
+Nothing here can be fixed for you	ここには自動で直せるものがありません
+About It	基本
+Where It Came From	出会い
+Friendship	なつき度
+Pokérus	ポケルス
+Move 1	わざ1
+Move 2	わざ2
+Move 3	わざ3
+Move 4	わざ4
+Yes	はい
+No	いいえ
+Type a new nickname.	新しいニックネームを入力します。
+Type a new value. What it can be is shown beside the box.	新しい値を入力します。入力できる値は欄の横に出ます。
+Type a new value.	新しい値を入力します。
+What it can be is shown beside the box.	入力できる値は欄の横に出ます。
+The next nature. In Gen 3 and 4 the nature comes from the personality value, so it is not changed there.	次のせいかく。第3・第4世代では性格値で決まるため変わりません。
+Its other ability, from Gen 5 on.	もう一つの特性（第5世代から）。
+Search by part of its name, then choose one of those found.	名前の一部で探し、見つかったものから選びます。
+Sets friendship to the most, 255.	なつき度を最大の255にします。
+Turns shininess on or off, keeping its nature, gender and ability.	色違いを切り替えます。せいかく・性別・特性はそのままです。
+Gives Pokérus or takes it away.	ポケルスにする、または消します。
+The next ball its game has.	そのゲームの次のボール。
+Every IV to 31.	個体値をすべて31にします。
+Every EV to 0.	努力値をすべて0にします。
+Fixes the ability, the gender and the ball. Moves and the rest stay for you to decide.	特性・性別・ボールを直します。わざなどはあなたが決めます。
+Stops changes until you turn editing on again.	編集をもう一度オンにするまで変更できなくします。
+Back to the Summary.	サマリーに戻ります。
+Change Many	まとめて変更
+Max IVs For Each	全員の個体値を最大に
+Clear EVs For Each	全員の努力値をリセット
+Max Friendship For Each	全員のなつき度を最大に
+Set Level For Each	全員のレベルを決める
+Fix Each One It Can	直せるものをすべて直す
+Changes go to every Pokémon in this box.	このボックスのすべてのポケモンを変更します。
+Changes go to the {} selected.	選んだ{}匹を変更します。
+Changed 1 Pokémon.	1匹を変更しました。
+Changed {} Pokémon.	{}匹を変更しました。
+Nothing needed changing.	変更が必要なものはありませんでした。
+{} could not change.	{}匹は変更できませんでした。
+The move check reads a GBA or DS game for now.	わざのチェックは今のところGBAとDSのゲームだけです。
+Find A Pokémon	ポケモンを探す
+Find A Pokemon	ポケモンを探す
+A Name, A Move, A Trainer Or Shiny	名前・わざ・おや・色違い
+Found it.	見つかりました。
+shiny	色違い
+Open The Bag	バッグを開く
+Items	どうぐ
+Key Items	たいせつなもの
+TMs And HMs	わざマシン
+Mail	メール
+Medicine	くすり
+Berries	きのみ
+Poké Balls	モンスターボール
+Battle Items	せんとうよう
+Candies	アメ
+Z-Crystals	Zクリスタル
+Treasures	おたから
+PC Items	パソコンのどうぐ
+Other Items	そのほか
+Items Bank	どうぐバンク
+Next Page	次のページ
+Previous Page	前のページ
+Add An Item	どうぐを加える
+Change The Number	数を変える
+Put In The Items Bank	どうぐバンクに入れる
+HOW MANY	いくつ
+How Many	いくつ
+A Number; 0 Takes It Away	数（0で取りのぞく）
+Added.	加えました。
+Put in the Items Bank.	どうぐバンクに入れました。
+Taken into this game.	このゲームに入れました。
+Could not write the Items Bank.	どうぐバンクを書き込めませんでした。
+Turn on editing to change the bag.	バッグを変えるには編集をオンにしてください。
+That is more than the pocket holds	ポケットに入る数を超えています
+That pocket is full	そのポケットはいっぱいです
+There is nothing there	そこには何もありません
+Type a number	数字を入力してください
+Bag	バッグ
+Pockets	ポケット
+Items kept here can go into any of your games that has them.	ここのどうぐは、その道具があるどのゲームにも入れられます。
+Choose a pocket, then an item to change how many or to put it in the Items Bank.	ポケットを選び、どうぐを選んで数を変えるか、どうぐバンクに入れます。
+Lay Out A Living Dex	リビング図鑑に並べる
+Yes, Lay It Out	はい、並べる
+This puts the whole Bank in Pokédex order: one of each kind in its own place, every other one after. The Bank is backed up first.	バンク全体を図鑑順に並べます。各種1匹をそれぞれの場所に、ほかはその後ろに。先にバンクをバックアップします。
+Laid out {} kinds in Pokédex order.	{}種を図鑑順に並べました。
+Nothing is missing.	足りないものはありません。
+Missing {}: {}.	足りない{}種：{}。
+{} more after them.	その後ろにほか{}匹。
+Could not lay it out.	並べられませんでした。
+The Bank is empty	バンクは空です
+The move check reads a GBA, DS or 3DS game for now.	わざのチェックは今のところGBA・DS・3DSのゲームだけです。
+Missing {}: {} and more.	足りない{}種：{}など。
+The save was backed up first.	先にセーブをバックアップしました。
+Both saves were backed up first.	先に両方のセーブをバックアップしました。
+The saves were backed up first.	先にセーブをバックアップしました。
+The game's save was backed up first.	先にゲームのセーブをバックアップしました。
+Placed {} Pokémon in Pokédex order.	{}匹を図鑑の順に並べました。
+{} did not fit and are still in the Items Bank.	{}個は入りきらず、道具バンクに残っています。
+THE POCKET HOLDS NO MORE OF IT	ポケットにこれ以上入りません
+Most In A Stack	最大数
+This pocket is empty.	このポケットは空です。
+Nothing is in the Items Bank yet.	道具バンクにはまだ何もありません。
+Nothing matches.	見つかりません。
+Change The Number sets how many (0 takes it out). Put In The Items Bank keeps it for your other games.	個数を変えるで数を決めます（0で取り出し）。道具バンクに入れるとほかのゲームで使えます。
+Items kept here can go into any of your games that has them. A: take it into this game.	ここの道具は、その道具があるゲームならどれにでも入れられます。A：このゲームに入れる。
+A: add one to its pocket.	A：ポケットに1つ入れる。
+Choose a pocket, or the Items Bank.	ポケットか道具バンクを選んでください。
+A: change how many, or put it in the Items Bank. B: back to the pockets.	A：個数を変えるか道具バンクに入れる。B：ポケットにもどる。
+Turn on editing to change the bag. B: back to the pockets.	バッグを変えるには編集をオンにしてください。B：ポケットにもどる。
+Saves found in other emulators are listed first, the newest at the top.	ほかのエミュレーターで見つかったセーブが先に、新しい順に並びます。
+A file you choose, the import folder, or another emulator's save	選んだファイル、インポートフォルダー、ほかのエミュレーターのセーブ
+From the import folder, or another emulator's save	インポートフォルダー、またはほかのエミュレーターのセーブから
+Import {}?	{}をインポートしますか？
+It replaces {}'s save.	{}のセーブと入れ替わります。
+Yours is backed up first, so Restore A Backup can bring it back.	今のセーブは先にバックアップされ、「バックアップを戻す」で戻せます。
+Yours is backed up first, so Restore A Backup can bring it back, and the new one goes up to the cloud.	今のセーブは先にバックアップされ、「バックアップを戻す」で戻せます。新しいセーブはクラウドに送られます。
+Imported {}.	{}をインポートしました。
+Not imported: {}.	インポートしませんでした：{}。
+It cannot be read.	読み込めません。
+Not imported: your save could not be backed up first.	インポートしませんでした：今のセーブを先にバックアップできませんでした。
+Choose the save to bring in.	取り込むセーブを選んでください。
+Your save as it is now is backed up first.	今のセーブは先にバックアップされます。
+Your save as it is now is backed up first, and the new one goes up to the cloud.	今のセーブは先にバックアップされ、新しいセーブはクラウドに送られます。
+Put a .sav (or a DeSmuME .dsv) in the import folder beside your saves, then choose it here.	.sav（またはDeSmuMEの.dsv）をセーブの横のインポートフォルダーに入れて、ここで選んでください。
+Your save before it is in the backups.	前のセーブはバックアップにあります。
+Where To Catch	つかまえられる場所
+Reading your games...	ゲームを読み込み中...
+Not in the wild in your games.	あなたのゲームでは野生で出ません。
+Grass	くさむら
+Dark Grass	こいくさむら
+Rustling Grass	ゆれるくさむら
+Surf	なみのり
+Rippling Water	ゆれるみなも
+Fishing	つり
+Rippling Fishing	ゆれるみなもでつり
+Morning Grass	くさむら（朝）
+Day Grass	くさむら（昼）
+Night Grass	くさむら（夜）
+Rock Smash	いわくだき
+Old Rod	ボロのつりざお
+Good Rod	いいつりざお
+Super Rod	すごいつりざお
+Grass / Cave	くさむら／どうくつ
+Night Fishing Replacement	夜のつり
+Poké Radar	ポケトレ
+With A GBA Game	GBAソフトを差して
+Swarm	大量発生
+more place	か所ほか
+more places	か所ほか
+Met at {} at Lv {}, where it lives in this game.	{}でLv.{}で出会ったことにしました（このゲームですむ場所）。
+It is not in the wild in this game, so its met place was left as it was.	このゲームでは野生で出ないので、出会った場所はそのままです。
+{} added to {}.	{}を{}に入れました。
+Its personality and IVs were set as a wild one's would be (IVs lowered by {} points in all).	性格値と個体値を野生のポケモンと同じ形にしました(個体値は合計{}下がりました)。
+Its personality was set as a wild one's would be; its IVs stayed the same.	性格値を野生のポケモンと同じ形にしました。個体値はそのままです。
+Hatch Eggs Soon	タマゴをすぐかえす
+Eggs ready to hatch: {}.	もうすぐかえるタマゴ: {}こ。
+There are no eggs in your boxes to hatch.	ボックスにかえせるタマゴがありません。
+Its personality and IVs were set as a wild one's would be (IVs lowered by 1 point).	性格値と個体値を野生のポケモンと同じ形にしました(個体値は1下がりました)。
+Horde	群れ
+Wild	野生
+SOS Battle	助けを呼ぶバトル
+Hall Of Fame	殿堂入り
+The teams that became Champion	チャンピオンになったチーム
+No team has entered the Hall of Fame yet.	殿堂入りしたチームはまだありません。
+Teams in the Hall of Fame: {}.	殿堂入りしたチーム: {}。
+The latest: {}.	最新: {}。
+The first: {}.	最初: {}。
+Roaming Pokémon	徘徊ポケモン
+The legendary Pokémon that roams the region	地方を駆け回る伝説のポケモン
+No Pokémon roams in this game yet.	このゲームではまだポケモンが駆け回っていません。
+{} roams the region at Lv {}.	{}がレベル{}で地方を駆け回っています。
+{} no longer roams: it was caught or defeated.	{}はもう駆け回っていません。捕まえたか倒しました。
+Day Care	そだてや
+Who is in the Day Care, and its egg; an egg made ready with editing on	そだてやにいるポケモンとタマゴ。へんしゅうをオンにするとタマゴを用意できます
+Event Flags	イベントフラグ
+Story, gifts and legendary Pokémon, as PKHeX names them; changed with editing on	ストーリー、もらいもの、伝説のポケモン（PKHeXの名前）。へんしゅうをオンにすると変更できます
+Nobody is in the Day Care.	そだてやには誰もいません。
+{} Lv {}, left at Lv {}	{} Lv.{}（預けたときLv.{}）
+{} Lv {}	{} Lv.{}
+An egg is waiting at the Day Care.	そだてやでタマゴが待っています。
+These two can have an egg.	この2匹はタマゴをつくれます。
+These two cannot have an egg together.	この2匹はタマゴをつくれません。
+Egg Ready Now	今すぐタマゴを用意
+To make an egg ready, turn on editing: Bank, a Pokémon, Edit.	タマゴを用意するには、へんしゅうをオンにしてください: バンク、ポケモン、へんしゅう。
+An egg is waiting: take it from the Day Care man.	タマゴが待っています：そだてやのおじいさんから受け取ってください。
+Legendary Pokémon	伝説のポケモン
+Story	ストーリー
+Gifts And Trades	もらいものと交換
+Events	イベント
+Useful	便利なもの
+Named flags: {#}, {#} of them on.	名前のあるフラグ：{}個、オンは{}個。
+Choose one to turn it on or off.	選ぶとオン・オフが切り替わります。
+Changing one can confuse the story: your save is backed up first.	変更するとストーリーがおかしくなることがあります：先にセーブのバックアップを作ります。
+To change one, turn on editing: Bank, a Pokémon, Edit.	変更するには、へんしゅうをオンにしてください: バンク、ポケモン、へんしゅう。
+Page {#} of {#}.	{} / {} ページ。
+Turned on: {}.	オンにしました：{}。
+Turned off: {}.	オフにしました：{}。
+These two cannot have an egg together	この2匹はタマゴをつくれません
+No such flag in this game	このゲームにはそのフラグがありません
+Teams: {#}, the newest first.	チーム：{}、新しい順。
+Entry {#}	{}回目
+Newest	最新
+Roaming	うろつき中
+Caught Or Defeated	捕まえたか倒した
+Left at Lv {}	預けたときLv {}
+Male	オス
+Female	メス
+Leave a second Pokémon to have an egg.	タマゴをつくるには2匹目を預けてください。
+A: turn it on or off.	A：オン・オフを切り替え。
+This game has no named flags.	このゲームには名前のあるフラグがありません。
+Find A Flag	フラグを探す
+Part Of A Flag's Name, Or Nothing For All	フラグの名前の一部（空ならすべて）
+Route 117	117ばんどうろ
+Battle Resort	バトルリゾート
+POKEMON FROM THE FIRST TWO GENERATIONS ONLY MOVE ON TO GENERATION 7 GAMES, AS IN THE ORIGINAL GAMES	第1・第2世代のポケモンは、元のゲームと同じく第7世代のゲームにだけ送れます
+Each number is 0 to 15	各数字は0から15です
+Each number is at most 65535	各数字は最大65535です
+This game keeps no friendship	このゲームはなつき度を記録しません
+Making the 3D world	3Dの世界を作成中
+# 3DS on PC: a game not built yet, or the emulator
+This PC does it in 5 to 10 minutes.	このPCなら5〜10分で終わります。
+Until then it can play through the emulator, without widescreen or 60 fps.	それまではエミュレーターで遊べます（ワイド画面と60fpsはなし）。
+Get It Ready Now (5 To 10 Minutes)	今すぐ準備する（5〜10分）
+AN HD TEXTURE PACK: CHOOSE ITS 3DS GAME IN THE LIST, THEN DROP IT AGAIN	HDテクスチャパックです：リストで3DSゲームを選んでから、もう一度ドロップしてください

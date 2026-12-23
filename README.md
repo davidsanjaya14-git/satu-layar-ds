@@ -11,6 +11,7 @@ What is different here:
 - Five cheats for Boundless Black 2 built in, all off (`frontend/builtin_cheats.h`).
 - A Boundless Black 2 ROM whose header says Black 2 (`IREO`) is recognised as the hack.
 - Its own name, icon and app id; FullDex's updates are not offered.
+- No access to notifications (the pause menu shows no music-app songs) and no right to install other apps.
 - Built without any ROM, so SoulSilver and HeartGold are not playable in this build.
 
 No ROM, save or game code is included. GNU GPL version 3 (`LICENSE`); see `NOTICE` for everyone whose

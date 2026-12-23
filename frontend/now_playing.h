@@ -506,7 +506,8 @@ inline void Stop() { Watcher& w = Get(); w.quit = true; if (w.thread.joinable())
 inline void Want(int how) { Get().wanted = how; }
 inline Info Now() { Watcher& w = Get(); std::lock_guard<std::mutex> g(w.lock); return w.info; }
 inline void Command(int c) { Get().command = c; }
-inline bool Supported() { return true; }
+// (Satu Layar DS: off. The songs' names need notification access, which this app does not ask for.)
+inline bool Supported() { return false; }
 // SHOW SONG NAMES: Android's notification access settings (from SDL's thread, where it is asked).
 inline void OpenSettings()
 {

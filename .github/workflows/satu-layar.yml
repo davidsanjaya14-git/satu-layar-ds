@@ -30,6 +30,9 @@ jobs:
           tools/android/build_all.sh none
           cp build-android-dist/pokemon-ds-wide-android.apk Satu-Layar-DS.apk
           "$ANDROID_HOME/build-tools/34.0.0/aapt2" dump badging Satu-Layar-DS.apk | head -20
+          "$ANDROID_HOME/build-tools/34.0.0/aapt2" dump permissions Satu-Layar-DS.apk
+          # Never access to notifications, SMS or accessibility, nor to install other apps.
+          ! "$ANDROID_HOME/build-tools/34.0.0/aapt2" dump xmltree --file AndroidManifest.xml Satu-Layar-DS.apk | grep -E "NOTIFICATION_LISTENER|_SMS|ACCESSIBILITY|REQUEST_INSTALL"
       - name: Release
         env:
           GH_TOKEN: ${{ github.token }}
